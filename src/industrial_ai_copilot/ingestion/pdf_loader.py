@@ -19,9 +19,11 @@ def load_pdf(file_path: Path) -> list[DocumentPage]:
         FileNotFoundError: If the PDF file does not exist.
         PdfReadError: If the PDF file cannot be parsed.
     """
-    document_name = file_path.name
-    reader = PdfReader(file_path)
+    if not file_path.exists():
+        raise FileNotFoundError(f"The specified file '{file_path}' does not exist.")
 
+    reader = PdfReader(file_path)
+    document_name = file_path.name
     pages: list[DocumentPage] = []
 
     for page_number, page in enumerate(reader.pages, start=1):
