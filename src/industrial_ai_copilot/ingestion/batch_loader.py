@@ -6,7 +6,6 @@ from pypdf.errors import PdfReadError
 from industrial_ai_copilot.ingestion.models import DocumentPage
 from industrial_ai_copilot.ingestion.pdf_loader import load_pdf
 
-
 logger = logging.getLogger(__name__)
 
 

@@ -1,0 +1,942 @@
+[
+  {
+    "chunk_id": "00490ee44d5b56a374b93885b90d247ad1f67e3f75c4d2839bc79aed6d441241",
+    "document_name": "LinuxCNC_Getting_Started.pdf",
+    "page_number": 1,
+    "chunk_index": 0,
+    "text": "Getting Started V2.9.7-9-gd435482ad1, 22 Oct 2025",
+    "word_start": 0,
+    "word_end": 6,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "299677c41c3a1cd074a4c511be3c4e992cadd76fe440465aa453c53a2a27d014",
+    "document_name": "LinuxCNC_Getting_Started.pdf",
+    "page_number": 2,
+    "chunk_index": 0,
+    "text": "GettingStartedV2.9.7-9-gd435482ad1,22Oct2025 ii Contents 1 About LinuxCNC 1 1.1 TheSoftware. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1 1.2 TheOperatingSystem . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2 1.3 GettingHelp . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2 1.3.1 IRC. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2 1.3.2 MailingList. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2 1.3.3 WebForum .",
+    "word_start": 0,
+    "word_end": 250,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "0f9d6e2136a2fc121e704fe6c8047e7f60e0c2e0c33e585f3392ea134a39afce",
+    "document_name": "LinuxCNC_Getting_Started.pdf",
+    "page_number": 2,
+    "chunk_index": 1,
+    "text": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2 1.3.3 WebForum . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3 1.3.4 LinuxCNCWiki . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3 1.3.5 BugReports . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3 2 System Requirements 4 2.1 MinimumRequirements . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4 2.2 KernelandVersionrequirements . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+    "word_start": 210,
+    "word_end": 460,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "b61cdce4c0a54561bd5aeb2bdca5484a45a79458cf78021cc5c97195c91d3da5",
+    "document_name": "LinuxCNC_Getting_Started.pdf",
+    "page_number": 2,
+    "chunk_index": 2,
+    "text": ". . . . . . . . . . 4 2.2 KernelandVersionrequirements . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5 2.2.1 Preempt-RTwith linuxcnc-uspace package. . . . . . . . . . . . . . . . . . . . . . . . . 5 2.2.2 RTAIwith linuxcnc package. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5 2.2.3 Xenomaiwith linuxcnc-uspace package. . . . . . . . . . . . . . . . . . . . . . . . . . . 5 2.2.4 RTAIwith linuxcnc-uspace package . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5 2.3 ProblematicHardware . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5 2.3.1 Laptops . . . . . . . . . . . . . . . . . . . . . . . .",
+    "word_start": 420,
+    "word_end": 670,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "fae0c19383f90fe4abcded361e858934f9285f805e01dec0638fe8cd3d18ac48",
+    "document_name": "LinuxCNC_Getting_Started.pdf",
+    "page_number": 2,
+    "chunk_index": 3,
+    "text": ". . . . . . . . . . . . . 5 2.3.1 Laptops . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5 2.3.2 VideoCards . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6 3 Getting LinuxCNC 7 3.1 Downloadtheimage . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7 3.1.1 NormalDownload . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7 3.1.2 Downloadusingzsync . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8 3.1.3 Verifytheimage . . . . . . .",
+    "word_start": 630,
+    "word_end": 880,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "44dc9b53463239cb70243992286098d35059d7853c616dffcb9053d8f62aace3",
+    "document_name": "LinuxCNC_Getting_Started.pdf",
+    "page_number": 2,
+    "chunk_index": 4,
+    "text": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8 3.1.3 Verifytheimage . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8 3.2 Writetheimagetoabootabledevice . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8 3.2.1 RaspberryPiImage. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9 3.2.2 AMD-64(x86-64,PC)ImageusingGUItools . . . . . . . . . . . . . . . . . . . . . . . 9 3.2.3 Commandline-Linux . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9",
+    "word_start": 840,
+    "word_end": 1057,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "dc707f783766634b4c98d60627d0f986e074fb10e4b231aa609d77528d50955b",
+    "document_name": "LinuxCNC_Getting_Started.pdf",
+    "page_number": 3,
+    "chunk_index": 0,
+    "text": "GettingStartedV2.9.7-9-gd435482ad1,22Oct2025 iii 3.2.4 Commandline-MacOS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9 3.3 TestingLinuxCNC. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10 3.4 InstallingLinuxCNC . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10 3.5 UpdatestoLinuxCNC . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11 3.6 InstallProblems . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11 3.7 AlternateInstallMethods . . . . . . . . . . . . . . . . . . . . . . . .",
+    "word_start": 0,
+    "word_end": 250,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "139beb93d2521becb2ecac1d664f339127168a7d9dc30cb0810640358c1cbe8a",
+    "document_name": "LinuxCNC_Getting_Started.pdf",
+    "page_number": 3,
+    "chunk_index": 1,
+    "text": ". . . . . . . . . . . . . 11 3.7 AlternateInstallMethods . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11 3.7.1 InstallingonDebianBookworm(withPreempt-RTkernel) . . . . . . . . . . . . . . . 12 3.7.2 InstallingonDebianBookworm(withexperimentalRTAIkernel) . . . . . . . . . . . 13 3.7.3 InstallingonRaspbian12 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 13 4 Running LinuxCNC 14 4.1 InvokingLinuxCNC. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14 4.2 ConfigurationLauncher . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14 4.3 Nextstepsinconfiguration . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+    "word_start": 210,
+    "word_end": 460,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "6e30327a90a2ff51959344612448430c3d5864b1c1a6e0270b4142a761f73aba",
+    "document_name": "LinuxCNC_Getting_Started.pdf",
+    "page_number": 3,
+    "chunk_index": 2,
+    "text": ". . . . . . . 14 4.3 Nextstepsinconfiguration . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17 4.4 SimulatorConfigurations . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17 4.5 ConfigurationResources . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17 5 Updating LinuxCNC 18 5.1 Upgradetothenewversion. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 18 5.1.1 AptSourcesConfiguration . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 19 5.1.2 Upgradingtothenewversion . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20 5.1.2.1",
+    "word_start": 420,
+    "word_end": 670,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "f4f5de234a01b6784a7721485579c362392e276c5992fb25c87337754c9b8bbe",
+    "document_name": "LinuxCNC_Getting_Started.pdf",
+    "page_number": 3,
+    "chunk_index": 3,
+    "text": ". . . 19 5.1.2 Upgradingtothenewversion . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20 5.1.2.1 DebianBuster,BullseyeandBookworm . . . . . . . . . . . . . . . . . . . . . 20 5.1.3 Ubuntu . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 21 5.2 UpdatingwithoutNetwork . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 21 5.3 UpdatingConfigurationFilesfor2.9 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 21 5.3.1 Stricterhandlingofpluggableinterpreters . . . . . . . . . . . . . . . . . . . . . . . . 21 5.3.2 Canterp . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+    "word_start": 630,
+    "word_end": 880,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "93a0d242d91f53654af1927a1808bb824d42e674da1d950b95f6fc3f612590bc",
+    "document_name": "LinuxCNC_Getting_Started.pdf",
+    "page_number": 3,
+    "chunk_index": 4,
+    "text": ". . . . 21 5.3.2 Canterp . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 22 5.4 UpdatingConfigurationFiles(for2.9.y) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 22 5.4.1 SpindlelimitsintheINI . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 22 5.5 NewHALcomponents . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 22 5.5.1 Non-Realtime . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 22 5.5.2 Realtime . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+    "word_start": 840,
+    "word_end": 1090,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "7f99a61a8bc551f0c79dcad121f5ed9cc92ad46db1431e48c9f85bf747978a92",
+    "document_name": "LinuxCNC_Getting_Started.pdf",
+    "page_number": 3,
+    "chunk_index": 5,
+    "text": ". . . . 22 5.5.2 Realtime . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 22 5.6 NewDrivers . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 23 6 Glossary 24 7 Legal Section 30 7.1 CopyrightTerms . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 30 7.2 GNUFreeDocumentationLicense . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 30",
+    "word_start": 1050,
+    "word_end": 1243,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "021929312f1ec08b7aff276a8a3c92242ad06d13d25686e8512b82e40512eb6d",
+    "document_name": "LinuxCNC_Getting_Started.pdf",
+    "page_number": 4,
+    "chunk_index": 0,
+    "text": "GettingStartedV2.9.7-9-gd435482ad1,22Oct2025 iv TheLinuxCNCTeam Thishandbookisaworkinprogress. Ifyouareabletohelpwithwriting,editing,orgraphicprepara- tionpleasecontactanymemberofthewritingteamorjoinandsendanemailtoemc-users@lists.sourceforge.net. Copyright©2000-2020LinuxCNC.org Permissionisgrantedtocopy,distributeand/ormodifythisdocumentunderthetermsoftheGNUFree DocumentationLicense,Version1.1oranylaterversionpublishedbytheFreeSoftwareFoundation; withnoInvariantSections,noFront-CoverTexts,andnoBack-CoverTexts. Acopyofthelicenseis includedinthesectionentitled”GNUFreeDocumentationLicense”. Ifyoudonotfindthelicenseyoumayorderacopyfrom: Free Software Foundation, Inc. 51 Franklin Street Fifth Floor Boston, MA 02110-1301 USA. (TheEnglishlanguageversionisauthoritative) LINUX®istheregisteredtrademarkofLinusTorvaldsintheU.S.andothercountries. Theregistered trademarkLinux®isusedpursuanttoasublicensefromLMI,theexclusivelicenseeofLinusTorvalds, ownerofthemarkonaworld-widebasis. The LinuxCNC project is not affiliated with Debian®. Debian is a registered trademark owned by SoftwareinthePublicInterest,Inc. TheLinuxCNCprojectisnotaffiliatedwithUBUNTU®. UBUNTU isaregisteredtrademarkowned byCanonicalLimited.",
+    "word_start": 0,
+    "word_end": 51,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "76a627655ea1c8f91cfbf4aab968e37090cffaf62a5dda54924263175df6ec82",
+    "document_name": "LinuxCNC_Getting_Started.pdf",
+    "page_number": 5,
+    "chunk_index": 0,
+    "text": "GettingStartedV2.9.7-9-gd435482ad1,22Oct2025 1 / 34 Chapter 1 About LinuxCNC 1.1 The Software • LinuxCNC(theEnhancedMachineControl)isasoftwaresystemforcomputercontrolofmachine tools such as milling machines and lathes, robots such as puma and scara and other computer controlledmachinesupto9axes. • LinuxCNCisfreesoftwarewithopensourcecode. CurrentversionsofLinuxCNCareentirelyli- censedundertheGNUGeneralPublicLicenseandLesserGNUGeneralPublicLicense(GPLand LGPL) • LinuxCNCprovides: – easydiscoveryandtestingwithoutinstallationwiththeLiveCD – easyinstallationfromtheLiveCD – easytousegraphicalconfigurationwizardstorapidlycreateaconfigurationspecifictothema- chine – directlyavailableasregularpackagesofrecentreleasesofDebian(sinceBookworm)andUbuntu (sinceKineticKudu) – agraphicaluserinterface(actuallyseveralinterfacestochoosefrom) – agraphicalinterfacecreationtool(Glade) – aninterpreterfor G-code (theRS-274machinetoolprogramminglanguage) – arealtimemotionplanningsystemwithlook-ahead – operationoflow-levelmachineelectronicssuchassensorsandmotordrives – aneasytouse breadboard layerforquicklycreatingauniqueconfigurationforyourmachine – asoftwarePLCprogrammablewithladderdiagrams • Itdoesnotprovidedrawing(CAD-ComputerAidedDesign)orG-codegenerationfromthedrawing (CAM-ComputerAutomatedManufacturing)functions. • Itcansimultaneouslymoveupto9axesandsupportsavarietyofinterfaces. • Thecontrolcanoperatetrueservos(analogorPWM)withthefeedbackloopclosedbytheLinuxCNC softwareatthecomputer,oropenloopwithstep-servosorsteppermotors. • Motioncontrolfeaturesinclude: cutterradiusandlengthcompensation,pathdeviationlimitedto aspecifiedtolerance,lathethreading,synchronizedaxismotion,adaptivefeedrate,operatorfeed override,andconstantvelocitycontrol.",
+    "word_start": 0,
+    "word_end": 78,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "ed2d94d4a8afc86cf97984512499deccd3c1dafcc5992f58c7c852504b4fab6c",
+    "document_name": "LinuxCNC_Getting_Started.pdf",
+    "page_number": 6,
+    "chunk_index": 0,
+    "text": "GettingStartedV2.9.7-9-gd435482ad1,22Oct2025 2 / 34 • Support for non-Cartesian motion systems is provided via custom kinematics modules. Available architecturesincludehexapods(Stewartplatformsandsimilarconcepts)andsystemswithrotary jointstoprovidemotionsuchasPUMAorSCARArobots. • LinuxCNCrunsonLinuxusingrealtimeextensions. 1.2 The Operating System LinuxCNCisavailableasready-to-usepackagesfortheUbuntuandDebiandistributions. 1.3 Getting Help 1.3.1 IRC IRCstandsforInternetRelayChat. ItisaliveconnectiontootherLinuxCNCusers. TheLinuxCNC IRCchannelis#linuxcnconlibera.chat. ThesimplestwaytogetontheIRCistousetheembeddedclientonthispage. Some IRC etiquette • Askspecificquestions…Avoidquestionslike”Cansomeonehelpme?”. • Ifyou’rereallynewtoallthis,thinkabitaboutyourquestionbeforetypingit. Makesureyou giveenoughinformationsosomeonecansolveyourquestion. • Havesomepatiencewhenwaitingforananswer,sometimesittakesawhiletoformulatean answeroreveryonemightbebusyworkingorsomething. • SetupyourIRCaccountwithyouruniquenamesopeoplewillknowwhoyouare. Ifyouuse thejavaclient,usethesamenameeverytimeyoulogin. Thishelpspeoplerememberwhoyou areandifyouhavebeenonbeforemanywillrememberthepastdiscussionswhichsavestime onbothends. Sharing Files ThemostcommonwaytosharefilesontheIRCistouploadthefiletooneofthefollowingora similarserviceandpastethelink: • For text: https://pastebin.com/,http://pastie.org/,https://gist.github.com/ • For pictures: https://imagebin.org/,https://imgur.com/,https://bayimg.com/ • For files: https://filedropper.com/,https://filefactory.com/,https://1fichier.com/ 1.3.2 Mailing List AnInternetMailingListisawaytoputquestionsoutforeveryoneonthatlisttoseeandanswerat theirconvenience. YougetbetterexposuretoyourquestionsonamailinglistthanontheIRCbut answers take longer. In a nutshell you e-mail a message to the list and either get daily digests or individualrepliesbackdependingonhowyousetupyouraccount. Youcansubscribetotheemc-usersmailinglistat:https://lists.sourceforge.net/lists/listinfo/emc-users",
+    "word_start": 0,
+    "word_end": 98,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "af8ea9ad3fe60382d6c2d17d5a715f8bdbf33b84cadad080a979c1b1389a6903",
+    "document_name": "LinuxCNC_Getting_Started.pdf",
+    "page_number": 7,
+    "chunk_index": 0,
+    "text": "GettingStartedV2.9.7-9-gd435482ad1,22Oct2025 3 / 34 1.3.3 Web Forum A web forum can be found at https://forum.linuxcnc.org or by following the link at the top of the linuxcnc.orghomepage. Thisisquiteactivebutthedemographicismoreuser-biasedthanthemailinglist. Ifyouwanttobe surethatyourmessageisseenbythedevelopersthenthemailinglististobepreferred. 1.3.4 LinuxCNC Wiki AWikisiteisausermaintainedwebsitethatanyonecanaddtooredit. TheusermaintainedLinuxCNCWikisitecontainsawealthofinformationandtipsat:https://wiki.linuxcnc.org 1.3.5 Bug Reports ReportbugstotheLinuxCNCgithubbugtracker.",
+    "word_start": 0,
+    "word_end": 38,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "594f1b55b3d45b6b6fd08d1435401d1f481d8f28237ae65088fd9fc58551c295",
+    "document_name": "LinuxCNC_Getting_Started.pdf",
+    "page_number": 8,
+    "chunk_index": 0,
+    "text": "GettingStartedV2.9.7-9-gd435482ad1,22Oct2025 4 / 34 Chapter 2 System Requirements 2.1 Minimum Requirements TheminimumsystemtorunLinuxCNCandDebian/Ubuntumayvarydependingontheexactusage. Steppersystemsingeneralrequirefasterthreadstogeneratesteppulsesthanservosystems. You canusetheLiveCDtotestthesoftwarebeforecommittingtoapermanentinstallationonacomputer. KeepinmindthattheLatencyTestnumbersaremoreimportantthantheprocessorspeedforsoftware stepgeneration. MoreinformationontheLatencyTestishere. InadditionLinuxCNCneedstoberun onanoperatingsystemthatusesaspeciallymodifiedkernel,seeKernelandVersionRequirements. AdditionalinformationisontheLinuxCNCWikisite: HardwareRequirements LinuxCNCandDebianLinuxshouldrunreasonablywellonacomputerwiththefollowingminimum hardwarespecification. Thesenumbersarenottheabsoluteminimumbutwillgivereasonableper- formanceformoststeppersystems. • 700MHzx86processor(1.2GHzx86processorrecommended)orRaspberryPi4orbetter. • LinuxCNC2.8orlaterfromtheLiveCDexpectsa64-bitcapablesystem. • 512MBofRAM,4GBwithGUItoavoidsurprises • NoharddiskforLiveCD,8GBormoreforpermanentinstallation • Graphicscardcapableofatleast1024x768resolution,whichisnotusingtheNVidiaorATIfglrx proprietarydrivers. ModernonboardgraphicchipsetsseemtogenerallybeOK. • Internetconnection(notstrictlyneeded,butveryusefulforupdatesandforcommunicatingwith theLinuxCNCcommunity) MinimumhardwarerequirementschangeasLinuxdistributionsevolvesochecktheDebianwebsite fordetailsontheLiveCDyou’reusing. Olderhardwaremaybenefitfromselectinganolderversion oftheLiveCDwhenavailable. Ifyouplannottorelyonthedistributionofreadilyexecutableprograms(”binaries”)butaimatcon- tributingtothesourcetreeofLinuxCNC,thenthereisagoodchanceyouwantasecondcomputerto performthecompilation. EventhoughLinuxCNCandyourdevelopmentscouldlikelybeexecutedat thesametimewithrespecttodiskspace,RAMandevenCPUspeed,amachinethatisbusywillhave worselatencies,soyouareunlikelytocompileyoursourcetreeandproducechipsatthesametime.",
+    "word_start": 0,
+    "word_end": 51,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "154792f743c84e8295c1ceff8917a17fc8ac2f230608a0ce0aad21381303aa1b",
+    "document_name": "LinuxCNC_Getting_Started.pdf",
+    "page_number": 9,
+    "chunk_index": 0,
+    "text": "GettingStartedV2.9.7-9-gd435482ad1,22Oct2025 5 / 34 2.2 Kernel and Version requirements LinuxCNC requires a kernel modified for realtime use to control real machine hardware. It can, howeverrunonastandardkernelinsimulationmodeforpurposessuchascheckingG-code,testing config files and learning the system. To work with these kernel versions there are two versions of LinuxCNCdistributed. Thepackagenamesare”linuxcnc”and”linuxcnc-uspace”. Therealtimekerneloptionsarepreempt-rt,RTAIandXenomai. Youcandiscoverthekernelversionofyoursystemwiththecommand: uname -a Ifyousee(asabove) -rt- inthekernelnamethenyouarerunningthepreempt-rtkernelandshould install the ”uspace” version of LinuxCNC. You should also install uspace for ”sim” configs on non- realtimekernels Ifyousee -rtai- inthekernelnamethenyouarerunningRTAIrealtime. SeebelowfortheLinuxCNC versiontoinstall. 2.2.1 Preempt-RT with linuxcnc-uspace package Preempt-RTisthenewestoftherealtimesystems,andisalsotheversionthatisclosesttoamainline kernel. Preempt-RTkernelsareavailableasprecompiledpackagesfromthemainrepositories. The searchterm”PREEMPT_RT”willfindthem, andonecanbedownloadedandinstalledjustlikeany other package. Preempt-RT will generally have the best driver support and is the only option for systems using the Mesa ethernet-connected hardware driver cards. In general preempt-rt has the worstlatencyoftheavailablesystems,butthereareexceptions. 2.2.2 RTAI with linuxcnc package RTAI has been the mainstay of LinuxCNC distributions for many years. It will generally give the bestrealtimeperformanceintermsoflowlatency,butmighthavepoorerperipheralsupportandnot asmanyscreenresolutions. AnRTAIkernelisavailablefromtheLinuxCNCpackagerepository. If youinstalledfromtheLive/InstallimagethenswitchingkernelandLinuxCNCflavourisdescribedin [Installing-RTAI]. 2.2.3 Xenomai with linuxcnc-uspace package Xenomaiisalsosupported,butyouwillhavetofindorbuildthekernelandcompileLinuxCNCfrom sourcetoutiliseit. 2.2.4 RTAI with linuxcnc-uspace package ItisalsopossibletorunLinuxCNCwithRTAIinuser-spacemode. AswithXenomaiyouwillneedto compilefromsourcetodothis. 2.3 Problematic Hardware 2.3.1 Laptops Laptopsarenotgenerallysuitedtorealtimesoftwarestepgeneration. AgainaLatencyTestrunfor anextendedtimewillgiveyoutheinfoyouneedtodeterminesuitability.",
+    "word_start": 0,
+    "word_end": 164,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "ea512ca55c48dcf928542ec7cf0e419877ae09cdc33d9f894ab6c65fe35ccd2a",
+    "document_name": "LinuxCNC_Getting_Started.pdf",
+    "page_number": 10,
+    "chunk_index": 0,
+    "text": "GettingStartedV2.9.7-9-gd435482ad1,22Oct2025 6 / 34 2.3.2 Video Cards Ifyourinstallationpopsupwith800x600screenresolutionthenmostlikelyDebiandoesnotrecognize yourvideocardormonitor. Thiscansometimesbeworked-aroundbyinstallingdriversorcreating/ editingXorg.conffiles.",
+    "word_start": 0,
+    "word_end": 11,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "f1aa1a5d12625e0d5ee8cdf52e9bce2889069a177d1eebef5ab607361726a055",
+    "document_name": "LinuxCNC_Getting_Started.pdf",
+    "page_number": 11,
+    "chunk_index": 0,
+    "text": "GettingStartedV2.9.7-9-gd435482ad1,22Oct2025 7 / 34 Chapter 3 Getting LinuxCNC This section describes the recommended way to download and make a fresh install of LinuxCNC. TherearealsoAlternateInstallMethodsfortheadventurous. Ifyouhaveanexistinginstallthatyou wanttoupgrade,gototheUpdatingLinuxCNCsectioninstead. Note To operate machinery LinuxCNC requires a special kernel with real-time extensions. There are three possibilities here: preempt-rt, RTAI or Xenomai. In addition there are two versions of LinuxCNC which work with these kernels. See the table below for details. However for code testing and simulation it is possible to run the linuxcnc-uspace application on a stock kernel. FreshinstallsofLinuxCNCaremosteasilycreatedusingtheLive/InstallImage. ThisisahybridISO filesystemimagethatcanbewrittentoaUSBstoragedeviceoraDVDandusedtobootacomputer.At boottimeyouwillbegivenachoiceofbootingthe”Live”system(torunLinuxCNCwithoutmakingany permanentchangestoyourcomputer)orbootingtheInstaller(toinstallLinuxCNCanditsoperating systemontoyourcomputer’sharddrive). Theoutlineoftheprocesslookslikethis: 1. DownloadtheLive/InstallImage. 2. WritetheimagetoaUSBstoragedeviceorDVD. 3. BoottheLivesystemtotestoutLinuxCNC. 4. BoottheInstallertoinstallLinuxCNC. 3.1 Download the image ThissectiondescribessomemethodsfordownloadingtheLive/Installimage. 3.1.1 Normal Download Software for LinuxCNC to download is presented on the project’s Downloads page. Most users willaimforthediskimageforIntel/AMDPCs,theURLwillresemblehttps://www.linuxcnc.org/iso/- linuxcnc_2.9.4-amd64.hybrid.iso. FortheRaspberryPi,multipleimagesareprovidedtoaddressdifferencesbetweentheRPi4andRPi5.",
+    "word_start": 0,
+    "word_end": 124,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "dcc1b1bcae98a31cfad18cbcebb6327b1e7966f0f6c5bc905288809a9d06a932",
+    "document_name": "LinuxCNC_Getting_Started.pdf",
+    "page_number": 12,
+    "chunk_index": 0,
+    "text": "GettingStartedV2.9.7-9-gd435482ad1,22Oct2025 8 / 34 Note Do not use the regular Raspbian distribution for LinuxCNC that may have shipped with your RPi starter kit - that will not have the real-time kernel and you cannot migrate from Raspbian to Debian’s kernel image. 3.1.2 Download using zsync zsyncisadownloadapplicationthatefficientlyresumesinterrupteddownloadsandefficientlytrans- ferslargefileswithsmallmodifications(ifyouhaveanolderlocalcopy). Usezsyncifyouhavetrouble downloadingtheimageusingtheNormalDownloadmethod. zsyncinLinux 1. InstallzsyncusingSynapticor,byrunningthefollowinginaterminal sudo apt-get install zsync 2. Thenrunthiscommandtodownloadtheisotoyourcomputer zsync https://www.linuxcnc.org/iso/linuxcnc_2.9.4-amd64.hybrid.iso zsync in Windows ThereisaWindowsportofzsync. Itworksasaconsoleapplicationandcanbe downloadedfromhttps://www.assembla.com/spaces/zsync-windows/documents. 3.1.3 Verify the image (Thisstepisunnecessaryifyouusedzsync) 1. Afterdownloading,verifythechecksumoftheimagetoensureintegrity. md5sum linuxcnc-2.9.4-amd64.iso or sha256sum linuxcnc-2.9.4-amd64.iso 1. Thencomparetothesechecksums amd64 (PC) md5sum: 1815aceaac0e7861747aa34d61846e79 sha256sum: 08b3f59233e47c91cf1c9a85c41df48542c97b134efefa7446d3060c9a3e644b arm64 (Pi) md5sum: 4547e8a72433efb033f0a5cf166a5cd2 sha256sum: ff3ba9b8dfb93baf1e2232746655f8521a606bc0fab91bffc04ba74cc3be6bf0 Verify md5sum on Windows or Mac WindowsandMacOSXdonotcomewithanmd5sumprogram, buttherearealternatives. Moreinformationcanbefoundat: HowToMD5SUM 3.2 Write the image to a bootable device TheLinuxCNCLive/InstallISOImageisahybridISOimagewhichcanbewrittendirectlytoaUSB storagedevice(flashdrive)oraDVDandusedtobootacomputer. Theimageistoolargetofitona CD.",
+    "word_start": 0,
+    "word_end": 114,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "1d590f79c02b671d5d289f1d813108d9afa868b0dc7495edc863ca7d1e6e3390",
+    "document_name": "LinuxCNC_Getting_Started.pdf",
+    "page_number": 13,
+    "chunk_index": 0,
+    "text": "GettingStartedV2.9.7-9-gd435482ad1,22Oct2025 9 / 34 3.2.1 Raspberry Pi Image TheRaspberyPiimageisacompletesSDcardimageandshouldbewrittentoanSDcardwiththe [RaspberryPiImagerApp](https://www.raspberrypi.com/software/). 3.2.2 AMD-64 (x86-64, PC) Image using GUI tools Download and install [Balena Etcher](https://etcher.balena.io/#download-etcher) (Linux, Windows, Mac)andwritethedownloadedimagetoaUSBdrive. IfyourimagefailstobootthenpleasealsotryRufus. Itlooksmorecomplicatedbutseemstobemore compatiblewithvariousBIOSes. 3.2.3 Command line - Linux 1. ConnectaUSBstoragedevice(forexampleaflashdriveorthumbdrivetypedevice). 2. DeterminethedevicefilecorrespondingtotheUSBflashdrive. Thisinformationcanbefound intheoutputof dmesg afterconnectingthedevice. /proc/partitions mayalsobehelpful. 3. Usethe dd commandtowritetheimagetoyourUSBstoragedevice. Forexample,ifyourstorage deviceshowedupas /dev/sde,thenusethiscommand: dd if=linuxcnc_2.9.4-amd64.hybrid.iso of=/dev/sde 3.2.4 Command line - MacOS 1. Openaterminalandtype diskutil list 2. InserttheUSBandnotethenameofthenewdiskthatappears,eg/dev/disk5 3. unmounttheUSB.ThenumberfoundaboveshouldbesubstituedinplaceoftheN diskutil unmountDisk /dev/diskN 4. Transferthedatawithdd,asforLinuxabove. Notethatthedisknamehasanadded”r”atthe begining sudo dd if=linuxcnc_2.9.4-amd64.hybrid.iso of=/dev/rdiskN bs=1m 5. Notethatthismaytakealongtimetocompleteandtherewillbenofeedbackduringtheprocess. WritingtheimagetoaDVDinLinux 1. InsertablankDVDintoyourburner. A CD/DVD Creator or Choose Disc Type windowwillpop up. Closethis,aswewillnotbeusingit. 2. Browsetothedownloadedimageinthefilebrowser. 3. RightclickontheISOimagefileandchooseWritetoDisc. 4. Selectthewritespeed. Itisrecommendedthatyouwriteatthelowestpossiblespeed. 5. Starttheburningprocess.",
+    "word_start": 0,
+    "word_end": 103,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "c94c0d6b5d2b72f085f8b4d09cf884d500b81d6ff54a12963fb29da2d48478fd",
+    "document_name": "LinuxCNC_Getting_Started.pdf",
+    "page_number": 14,
+    "chunk_index": 0,
+    "text": "GettingStartedV2.9.7-9-gd435482ad1,22Oct2025 10 / 34 6. Ifa choose a file name for the disc image windowpopsup,justpickOK. WritingtheimagetoaDVDinWindows 1. DownloadandinstallInfraRecorder,afreeandopensourceimageburningprogram:http://infrarecorder.org/- 2. InsertablankCDinthedriveandselectDonothingorCancelifanauto-rundialogpopsup. 3. OpenInfraRecorder,andselectthe Actions menu,then Burn image. WritingtheimagetoaDVDinMacOSX 1. Downloadthe.isofile 2. Right-clickonthefileintheFinderwindowandselect”Burntodisc”(Theoptiontoburntodisc willonlyappearifthemachinehasanopticaldrivefittedorconnected) 3.3 Testing LinuxCNC WiththeUSBstoragedevicepluggedinortheDVDintheDVDdrive,shutdownthecomputerthen turnthecomputerbackon. ThiswillbootthecomputerfromtheLive/InstallImageandchoosethe Livebootoption. Note If the system does not boot from the DVD or USB stick, it may be necessary to change the boot order in the PC BIOS. OncethecomputerhasbootedupyoucantryoutLinuxCNCwithoutinstallingit. Youcannotcreate customconfigurationsormodifymostsystemsettingsinaLivesession,butyoucan(andshould)run thelatencytest. TotryoutLinuxCNC:fromtheApplications/CNCmenupickLinuxCNC.Adialogboxwillopenfrom which you can choose one of many sample configurations. At this point it only really makes sense to pick a ”sim” configuration. Some of the sample configurations include onscreen 3D simulated machines,lookfor”Vismach”toseethese. ToseeifyourcomputerissuitableforsoftwaresteppulsegenerationruntheLatencyTestasshown here. At the time of writing the Live Image is only available with the preempt-rt kernel and a matching LinuxCNC. On some hardware this might not offer good enough latency. There is an experimental versionavailableusingtheRTAIrealtimekernelwhichwilloftengivebetterlatency. 3.4 Installing LinuxCNC ToinstallLinuxCNCfromtheLiveCDselect Install (Graphical) atbootup.",
+    "word_start": 0,
+    "word_end": 145,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "2d7ea225be416eb9daf1d0671dd1802600d466d9ca2f87dcbee6293df1f23198",
+    "document_name": "LinuxCNC_Getting_Started.pdf",
+    "page_number": 15,
+    "chunk_index": 0,
+    "text": "GettingStartedV2.9.7-9-gd435482ad1,22Oct2025 11 / 34 3.5 Updates to LinuxCNC WiththenormalinstalltheUpdateManagerwillnotifyyouofupdatestoLinuxCNCwhenyougoon lineandallowyoutoeasilyupgradewithnoLinuxknowledgeneeded. ItisOKtoupgradeeverything excepttheoperatingsystemwhenaskedto. Warning Do not upgrade the operating system if prompted to do so. You should accept OS updates however, especially security updates. 3.6 Install Problems InrarecasesyoumighthavetoresettheBIOStodefaultsettingsifduringtheLiveCDinstallitcannot recognizetheharddriveduringthebootup. 3.7 Alternate Install Methods Theeasiest, preferredwaytoinstallLinuxCNCistousetheLive/InstallImageasdescribedabove. Thatmethodisassimpleandreliableaswecanmakeit,andissuitablefornoviceusersandexperi- encedusersalike. However,thiswilltypicallyreplaceanyexistingoperatingsystem. Ifyouhavefiles onthetargetPCthatyouwanttokeep,thenuseoneofthemethodsdescribedinthissection. Inaddition,forexperienceduserswhoarefamiliarwithDebiansystemadministration(findinginstall images, manipulating apt sources, changing kernel flavors, etc), new installs are supported on fol- lowingplatforms: (”amd64”means”64-bit”,andisnotspecifictoAMDprocessors,itwillrunonany 64-bitx86system) Distribution Architecture Kernel Package name Typical use Debian Bookworm amd64&arm64 preempt-rt linuxcnc-uspace machinecontrol &simulation Debian Bookworm amd64 RTAI linuxcnc machinecontrol DebianBullseye amd64 preempt-rt linuxcnc-uspace machinecontrol &simulation DebianBuster amd64&arm64 preempt-rt linuxcnc-uspace machinecontrol &simulation DebianBuster amd64 RTAI linuxcnc machinecontrol Any Any Stock linuxcnc-uspace simulationONLY Note LinuxCNC v2.9 is not supported on Debian 9 or older. Preempt-RT kernels ThePreempt-rtkernelsareavailableforDebianfromtheregulardebian.org archive. Thepackageiscalled linux-image-rt-*. Simplyinstallthepackageinthesamewayasany otherpackagefromtheSynapticPackagemanagerorwithapt-getatthecommand-line. RTAI Kernels TheRTAIkernelsareavailablefordownloadfromthelinuxcnc.orgdebianarchive. The aptsourceis:",
+    "word_start": 0,
+    "word_end": 133,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "a1ab186ad49d8341ca0a26d20929079c62afb5298bed49efd3a338c55de08e01",
+    "document_name": "LinuxCNC_Getting_Started.pdf",
+    "page_number": 16,
+    "chunk_index": 0,
+    "text": "GettingStartedV2.9.7-9-gd435482ad1,22Oct2025 12 / 34 • DebianBookworm: deb http://linuxcnc.org bookworm base • DebianBullseye: deb http://linuxcnc.org bullseye base • DebianBuster: deb http://linuxcnc.org buster base LinuxCNCandtheRTAIkernelarenowonlyavailablefor64-bitOSesbutthereareveryfewsurviving systemsthatcannotruna64-bitOS. 3.7.1 Installing on Debian Bookworm (with Preempt-RT kernel) 1. Install Debian Bookworm (Debian 12), amd64 version. You can download the installer here: https://www.debian.org/distrib/ 2. Afterburningtheisoandbootingupifyoudon’twantGnomedesktopselect Advanced Options > Alternative desktop environments andpicktheoneyoulike. Thenselect Install or Graphical Install. Warning Do not enter a root password, if you do sudo is disabled and you won’t be able to complete the following steps. 3. Runthefollowinginaterminaltobringthemachineuptodatewiththelatestpackages. sudo apt-get update sudo apt-get dist-upgrade Note It is possible to download a version of LinuxCNC directly from Debian but this will install an old pre- release version, and is not recommended at this time. 1. InstallthePreempt-RTkernelandmodules sudo apt-get install linux-image-rt-amd64 2. Re-boot,andselecttheLinux6.1.0-10-rt-amd64kernel. Theexactkernelversionmightbedif- ferent,lookforthe”-rt”suffix. Thismightbehiddeninthe”AdvancedoptionsforDebianBook- worm”sub-menuinGrub. Whenyoulogin,verifythat ̀PREEMPTRT ̀isreportedbythefollowing command. uname -v 3. OpenApplicationsMenu>System>SynapticPackageManagersearchfor linux-image andright clickontheoriginalnon-rtandselect Mark for Complete Removal. Reboot. Thisistoforcethe systemtobootfromtheRTkernel. Ifyouprefertoretainbothkernelsthentheotherkernels neednot be deleted, butgrub boot configuration changeswill be needed beyond thescope of thisdocument. 4. AddtheLinuxCNCArchiveSigningKeytoyouraptkeyringbydownloading[theLinuxCNCin- stallerscript](https://www.linuxcnc.org/linuxcnc-install.sh)Youwillneedtomakethescriptexe- cutabletorunit: chmod +x linuxcnc-install.sh Then you can run the installer: sudo ./linuxcnc-install.sh",
+    "word_start": 0,
+    "word_end": 180,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "ccb4e21fa6da60b9ad99cf87e22f58fcb07ce2e4729268adefed0170a55aeee5",
+    "document_name": "LinuxCNC_Getting_Started.pdf",
+    "page_number": 17,
+    "chunk_index": 0,
+    "text": "GettingStartedV2.9.7-9-gd435482ad1,22Oct2025 13 / 34 3.7.2 Installing on Debian Bookworm (with experimental RTAI kernel) 1. ThiskernelandLinuxCNCversioncanbeinstalledontopoftheLiveDVDinstall,oralternatively onafreshInstallofDebianBookworm64-bitasdescribedabove. 2. YoucanaddtheLinuxCNCArchivesigningkeyandrepositoryinformationbydownloadingand runningtheinstallerscriptasdecribedabove. IfanRTAIkernelisdetecteditwillstopbefore installinganypackages. 3. Updatethepackagelistfromlinuxcnc.org sudo apt-get update 4. RemovetheexistinguspaceversionofLinuxCNCandinstallthenewrealtimekernel,RTAIand thertaiversionoflinuxcnc. sudo apt-get purge linuxcnc-uspace sudo apt-get purge linuxcnc-doc* sudo apt-get install linuxcnc Rebootthemachine,ensuringthatthesystembootsfromthenew5.4.258-rtaikernel. 3.7.3 Installing on Raspbian 12 Don’t do that. The latencies are too bad with the default kernel and the PREEMPT_RT (the RT is important)kernelofDebiandoesnotbootonthePi(asof1/2024). Pleaserefertotheimagesprovided online. Youcancreatethemyourselffollowingthescriptsprovidedonline.",
+    "word_start": 0,
+    "word_end": 69,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "ce9c1a6dd796cac8923ec967c87b48bf7f216b3e8fb2ac87d6ed819324110089",
+    "document_name": "LinuxCNC_Getting_Started.pdf",
+    "page_number": 18,
+    "chunk_index": 0,
+    "text": "GettingStartedV2.9.7-9-gd435482ad1,22Oct2025 14 / 34 Chapter 4 Running LinuxCNC 4.1 Invoking LinuxCNC After installation, LinuxCNC starts just like any other Linux program: run it from the terminal by issuingthecommand linuxcnc,orselectitinthe Applications -> CNC menu. 4.2 Configuration Launcher WhenstartingLinuxCNC(fromtheCNCmenuorfromthecommandlinewithoutspecifyinganINI file)theConfigurationSelectordialogstarts. The Configuration Selector dialog allows the user to pick one of their existing configurations (My Configurations) or select a new one (from the Sample Configurations) to be copied to their home directory. CopiedconfigurationswillappearunderMyConfigurationsonthenextinvocationofthe ConfigurationSelector. TheConfigurationSelectoroffersaselectionofconfigurationsorganized: • My Configurations -Userconfigurationslocatedinlinuxcnc/configsinyourhomedirectory. • Sample Configurations -Sampleconfigurations,whenselected,arecopiedtolinuxcnc/configs.Once asampleconfigurationwascopiedtoyourlocaldirectory,thelauncherwillofferitas My Configu- rations. Thenamesunderwhichtheselocalconfigurationsarepresentedcorrespondtothenames ofthedirectorieswithintheconfigs/directory: – sim -Configurationsthatincludesimulatedhardware. Thesecanbeusedfortestingorlearning howLinuxCNCworks. – by_interface -ConfigurationsorganizedbyGUI. – by_machine -Configurationsorganizedbymachine. – apps -Applicationsthatdonotrequirestartinglinuxcncbutmaybeusefulfortestingortrying applicationslikePyVCPorGladeVCP. – attic -Obsoleteorhistoricalconfigurations. Thesimconfigurationsareoftenthemostusefulstartingpointfornewusersandareorganizedaround supportedGUIs: • axis -KeyboardandMouseGUI • craftsman -TouchScreenGUI(nolongermaintained???)",
+    "word_start": 0,
+    "word_end": 113,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "0f5671c9ee56fb570d7dc7db79e70a07e8e7532b103cb82b9b304a11d5e9ec01",
+    "document_name": "LinuxCNC_Getting_Started.pdf",
+    "page_number": 19,
+    "chunk_index": 0,
+    "text": "GettingStartedV2.9.7-9-gd435482ad1,22Oct2025 15 / 34 • gmoccapy -TouchScreenGUI • gscreen -TouchScreenGUI • pyvcp_demo -PythonVirtualControlPanel • qtaxis -TouchScreenGUI,axislookalike • qtdragon -TouchScreenGUI • qtdragon_hd -TouchScreenGUI,highdefinition • qtplasmac -TouchScreenGUI,forplasmatables • qttouchy -TouchScreenGUI • tklinuxcnc -KeyboardandMouseGUI(nolongermaintained) • touchy -TouchScreenGUI • woodpecker - Touch Screen GUI A GUI configuration directory may contain subdirectories with configurationsthatillustratespecialsituationsortheembeddingofotherapplications. The by_interface configurationsareorganizedaroundcommon,supportedinterfaceslike: • generalmechatronics • mesa • parport • pico • pluto • servotogo • vigilant • vitalsystems Relatedhardwaremayberequiredtousetheseconfigurationsasstartingpointsforasystem. The by_machine configurationsareorganizedaroundcomplete,knownsystemslike: • boss • cooltool • scortboterIII • sherline • smithy • tormach Acompletesystemmayberequiredtousetheseconfigurations. The apps items aretypicallyeither: 1. utilitiesthatdon’trequirestartinglinuxcnc 2. demonstrationsofapplicationsthatcanbeusedwithlinuxcnc • info-createsafilewithsysteminformationthatmaybeusefulforproblemdiagnosis.",
+    "word_start": 0,
+    "word_end": 95,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "3ac5d82be485d5157186b89c16619fbfa04a57566eaced93fb1f18c8e82c3976",
+    "document_name": "LinuxCNC_Getting_Started.pdf",
+    "page_number": 20,
+    "chunk_index": 0,
+    "text": "GettingStartedV2.9.7-9-gd435482ad1,22Oct2025 16 / 34 • gladevcp-ExampleGladeVCPapplications. • halrun-Startshalruninanterminal. • latency-Applicationstoinvestigatelatency – latency-histogram-1-histogramforsingleservothread – latency-histogram-histogram – latency-test-standardtest – latency-plot-stripchart • parport-Applicationstotestparport. • pyvcp-Examplepyvcpapplications. • xhc-hb04-Applicationstotestanxhc-hb04USBwirelessMPG Note Under the Apps directory, only applications that are usefully modified by the user are offered for copying to the user’s directory. Figure4.1: LinuxCNCConfigurationSelector Clickanyofthelistedconfigurationstodisplayspecificinformationaboutit. Double-clickaconfigu- rationorclickOKtostarttheconfiguration. Select Create Desktop Shortcut andthenclick OK toaddaniconontheUbuntudesktoptodirectly launchthisconfigurationwithoutshowingtheConfigurationSelectorscreen. WhenyouselectaconfigurationfromtheSampleConfigurationssection,itwillautomaticallyplacea copyofthatconfiginthe~/linuxcnc/configsdirectory.",
+    "word_start": 0,
+    "word_end": 61,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "63e1a68bbfb8dc9c5fd4a606bfc1ec1603123457014b237531bff115e64adf8c",
+    "document_name": "LinuxCNC_Getting_Started.pdf",
+    "page_number": 21,
+    "chunk_index": 0,
+    "text": "GettingStartedV2.9.7-9-gd435482ad1,22Oct2025 17 / 34 4.3 Next steps in configuration Afterfindingthesampleconfigurationthatusesthesameinterfacehardwareasyourmachine(ora simulatorconfiguration),andsavingacopytoyourhomedirectory,youcancustomizeitaccordingto thedetailsofyourmachine. RefertotheIntegratorManualfortopicsonconfiguration. 4.4 Simulator Configurations AllconfigurationslistedunderSampleConfigurations/simareintendedtorunonanycomputer. No specifichardwareisrequiredandreal-timesupportisnotneeded. Theseconfigurationsareusefulforstudyingindividualcapabilitiesoroptions. Thesimconfigurations areorganizedaccordingtothegraphicaluserinterfaceusedinthedemonstration. Thedirectoryfor axiscontainsthemostchoicesandsubdirectoriesbecauseitisthemosttestedGUI.Thecapabilities demonstratedwithanyspecificGUImaybeavailableinotherGUIsaswell. 4.5 Configuration Resources TheConfigurationSelectorcopiesallfilesneededforaconfigurationtoanewsubdirectoryof~/lin- uxcnc/configs(equivalently: /home/username/linuxcnc/configs). Eachcreateddirectorywillinclude atleastoneINIfile(iniflename.ini)thatisusedtodescribeaspecificconfiguration. File resources within the copied directory will typically include one or more INI file (filename.ini) forrelatedconfigurationsandatooltablefile(toolfilename.tbl). Additionally,resourcesmayinclude HALfiles(filename.hal,filename.tcl),aREADMEfilefordescribingthedirectory,andconfiguration specificinformationinatextfilenamedafteraspecificconfiguration(inifilename.txt). Thatlattertwo filesaredisplayedwhenusingtheConfigurationSelector. ThesuppliedsampleconfigurationsmayspecifytheparameterHALFILE(filename.hal)intheconfig- urationINIfilethatarenotpresentinthecopieddirectorybecausetheyarefoundinthesystemHAL filelibrary. Thesefilescanbecopiedtotheuserconfigurationdirectoryandalteredasrequiredby theuserformodificationortest. Sincetheuserconfigurationdirectoryissearchedfirstwhenfinding HALfiles,localmodificationswillthenprevail. TheConfigurationselectormakesasymboliclinkintheuserconfigurationdirectory(namedhallib) thatpointstothesystemHALfilelibrary. Thislinksimplifiescopyingalibraryfile. Forexample,to copythelibrarycore_sim.halfileinordertomakelocalmodifications: cd ~/linuxcnc/configs/name_of_configuration cp hallib/core_sim.hal core_sim.hal",
+    "word_start": 0,
+    "word_end": 71,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "bc315f28ff95ab050052f54a18fb904e104e5c1ab68b4bdf798f1477cfcf420e",
+    "document_name": "LinuxCNC_Getting_Started.pdf",
+    "page_number": 22,
+    "chunk_index": 0,
+    "text": "GettingStartedV2.9.7-9-gd435482ad1,22Oct2025 18 / 34 Chapter 5 Updating LinuxCNC UpdatingLinuxCNCtoanewminorrelease(ietoanewversioninthesamestableseries,forexample from2.9.1to2.9.2)isanautomaticprocessifyourPCisconnectedtotheinternet. Youwillseean updatepromptafteraminorreleasealongwithothersoftwareupdates. Ifyoudon’thaveaninternet connectiontoyourPCseeUpdatingwithoutNetwork. 5.1 Upgrade to the new version ThissectiondescribeshowtoupgradeLinuxCNCfromversion2.8.xtoa2.9.yversion. Itassumes thatyouhaveanexisting2.8installthatyouwanttoupdate. ToupgradeLinuxCNCfromaversionolderthan2.8,youhavetofirstupgradeyouroldinstallto2.8, thenfollowtheseinstructionstoupgradetothenewversion. IfyoudonothaveanoldversionofLinuxCNCtoupgrade,thenyou’rebestoffmakingafreshinstall ofthenewversionasdescribedinthesectionGettingLinuxCNC. Furthermore,ifyouarerunningUbuntuPreciseorDebianWheezyitiswellworthconsideringmaking abackupofthe”linuxcnc”directoryonremovablemediaandperformingacleaninstallofanewerOS andLinuxCNCversionasthesereleaseswereEOLin2017and2018respectively. Ifyouarerunning onUbuntuLucidthenyouwillhavetodothis,asLucidisnolongersupportedbyLinuxCNC(itwas EOLin2013). Toupgrademajorversionslike2.8to2.9whenyouhaveanetworkconnectionatthemachineyouneed todisabletheoldlinuxcnc.orgaptsourcesinthefile/etc/apt/sources.listandaddanewlinuxcnc.org aptsourcefor2.9,thenupgradeLinuxCNC. Thedetailswilldependonwhichplatformyou’rerunningon. Openaterminalthentype lsb_release -ic tofindthisinformationout: lsb_release -ic Distributor ID: Debian Codename: Buster You should be running on Debian Buster, Bullseye or Bookworm or Ubuntu 20.04 ”Focal Fossa” or newer. LinuxCNC2.9.ywillnotrunonolderdistributionsthanthese. Youwillalsoneedtocheckwhichrealtimekernelisbeingused: uname -r 6.1.0-10-rt-amd64",
+    "word_start": 0,
+    "word_end": 70,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "ca1941302d8e2d86ce5b1534e53607f917957ccdc90d01028253903aa28d27df",
+    "document_name": "LinuxCNC_Getting_Started.pdf",
+    "page_number": 23,
+    "chunk_index": 0,
+    "text": "GettingStartedV2.9.7-9-gd435482ad1,22Oct2025 19 / 34 Ifyousee(asabove) -rt- inthekernelnamethenyouarerunningthepreempt-rtkernelandshould install the ”uspace” version of LinuxCNC. You should also install uspace for ”sim” configs on non- realtimekernels Ifyousee -rtai- inthekernelnamethenyouarerunningRTAIrealtime. SeebelowfortheLinuxCNC versiontoinstall.RTAIpackagesareavailableforBookwormandBusterbutnotcurrentlyforBullseye. 5.1.1 Apt Sources Configuration • Openthe Software Sources window. Theprocessfordoingthisdiffersslightlyonthethreesup- portedplatforms: – Debian: ∗ Clickon Applications Menu,then System,then Synaptic Package Manager. ∗ InSynaptic,clickontheSettingsmenu,thenclickRepositoriestoopentheSoftware Sources window. – UbuntuPrecise: ∗ Clickonthe Dash Home iconinthetopleft. ∗ Inthe Search field,type”software”,thenclickonthe Ubuntu Software Center icon. ∗ IntheUbuntuSoftwareCenterwindow,clickontheEditmenu,thenclickonSoftware Sources... toopenthe Software Sources window. – UbuntuLucid: ∗ Clickthe System menu,then Administration,then Synaptic Package Manager. ∗ In Synaptic, click on the Settings menu, then click on Repositories to open the Software Sources window. • Inthe Software Sources window,selectthe Other Software tab. • Deleteorun-checkalltheoldlinuxcnc.orgentries(leaveallnon-linuxcnc.orglinesastheyare). • Click the Add button and add a new apt line. The line will be slightly different on the different platforms: Table5.1: TabularoverviewonvariantsoftheOperating Systemandthecorrespondingconfigurationoftherepos- itory. TheconfigurationcanbeperformedintheGUIof thepackagemanagerorinthefile/etc/apt/sources.list. OS / Realtime Version Repository DebianBuster-preempt deb https://linuxcnc.org buster base 2.9-uspace DebianBuster-RTAI deb https://linuxcnc.org buster base 2.9-rt DebianBullseye-preempt deb https://linuxcnc.org bullseye base 2.9-uspace DebianBookworm-preempt deb https://linuxcnc.org bookworm base 2.9-uspace DebianBookworm-RTAI deb https://linuxcnc.org bookworm base 2.9-rt",
+    "word_start": 0,
+    "word_end": 176,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "d517dfe25e5a6a08ac32192d52c22227528bb88b750c85f74a2dbdcc64c98c98",
+    "document_name": "LinuxCNC_Getting_Started.pdf",
+    "page_number": 24,
+    "chunk_index": 0,
+    "text": "GettingStartedV2.9.7-9-gd435482ad1,22Oct2025 20 / 34 Figure5.1:Figurewithascreenshotoftherepositoryconfigurationofthesynapticpackagemanager. • Click Add Source,then Close intheSoftwareSourceswindow. Ifitpopsupawindowinforming youthattheinformationaboutavailablesoftwareisout-of-date,clickthe Reload button. 5.1.2 Upgrading to the new version Nowyourcomputerknowswheretogetthenewversionofthesoftware,nextweneedtoinstallit. Theprocessagaindiffersdependingonyourplatform. 5.1.2.1 Debian Buster, Bullseye and Bookworm DebianusestheSynapticPackageManager.",
+    "word_start": 0,
+    "word_end": 30,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "c18e3a2fddbf7ed981baa41cb202f6fd49a44bd5cdeb14defd9d8023e32ab9ae",
+    "document_name": "LinuxCNC_Getting_Started.pdf",
+    "page_number": 25,
+    "chunk_index": 0,
+    "text": "GettingStartedV2.9.7-9-gd435482ad1,22Oct2025 21 / 34 • OpenSynapticusingtheinstructionsinSettingaptsourcesabove. • Clickthe Reload button. • UsetheSearchfunctiontosearchfor linuxcnc. • Thepackageiscalled”linuxcnc”forRTAIkernelsand”linuxcnc-uspace”forpreempt-rt. • Clickthecheckboxtomarkthenewlinuxcncandlinuxcnc-doc-*packagesforupgrade.Thepackage managermayselectanumberofadditionalpackagestobeinstalled,tosatisfydependenciesthat thenewlinuxcncpackagehas. • Clickthe Apply button,andletyourcomputerinstallthenewpackage. Theoldlinuxcncpackage willbeautomaticallyupgradedtothenewone. 5.1.3 Ubuntu • Clickonthe Dash Home iconinthetopleft. • Inthe Search field,type”update”,thenclickonthe Update Manager icon. • Clickthe Check buttontofetchthelistofpackagesavailable. • Clickthe Install Updates buttontoinstallthenewversionsofallpackages. 5.2 Updating without Network Toupdatewithoutanetworkconnectionyouneedtodownloadthe.debtheninstallitwithdpkg. The .debscanbefoundinhttps://linuxcnc.org/dists/. Youhavetodrilldownfromtheabovelinktofindthecorrectdebforyourinstallation. Openaterminal andtypein lsb_release -ic tofindthereleasenameofyourOS. > lsb_release -ic Distributor ID: Debian Codename: bullseye PicktheOSfromthelistthenpickthemajorversionyouwantlike2.9-rtforRTAIor2.9-rtpreemptor 2.9-uspaceforpreempt-rt. Next pick the type of computer you have: binary-amd64 for any 64-bit x86, binary-i386 for 32 bit, binary-armhf(32bit)orbinary-arm64(64bit)forRaspberryPi. Next pick the version you want from the bottom of the list like linuxcnc-uspace_2.8.0_amd64.deb (choosethelatestbydate). Downloadthedebandcopyittoyourhomedirectory. Youcanrename thefiletosomethingabitshorterwiththefilemanagerlike linuxcnc_2.9.2.deb thenopenaterminal andinstallitwiththepackagemanagerwiththiscommand: sudo dpkg -i linuxcnc_2.9.2.deb 5.3 Updating Configuration Files for 2.9 5.3.1 Stricter handling of pluggable interpreters IfyoujustrunregularG-codeandyoudon’tknowwhatapluggableinterpreteris,thenthissection doesnotaffectyou.",
+    "word_start": 0,
+    "word_end": 128,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "c32ce9ccdad724e275c16ece0a8c4a5ce100df0bf2587613eab650b598541193",
+    "document_name": "LinuxCNC_Getting_Started.pdf",
+    "page_number": 26,
+    "chunk_index": 0,
+    "text": "GettingStartedV2.9.7-9-gd435482ad1,22Oct2025 22 / 34 Aseldom-usedfeatureofLinuxCNCissupportforpluggableinterpreters,controlledbytheundocu- mented [TASK]INTERPRETER INIsetting. VersionsofLinuxCNCbefore2.9.0usedtohandleanincorrect [TASK]INTERPRETER settingbyauto- maticallyfallingbacktousingthedefaultG-codeinterpreter. Since2.9.0,anincorrect [TASK]INTERPRETER valuewillcauseLinuxCNCtorefusetostartup. Fixthis conditionbydeletingthe [TASK]INTERPRETER settingfromyourINIfile, sothatLinuxCNCwilluse thedefaultG-codeinterpreter. 5.3.2 Canterp IfyoujustrunregularG-codeandyoudon’tusethe canterp pluggableinterpreter,thenthissection doesnotaffectyou. Intheextremelyunlikelyeventthatyouareusing canterp, knowthatthemodulehasmovedfrom /usr/lib/libcanterp.so to /usr/lib/linuxcnc/canterp.so, and the [TASK]INTERPRETER setting correspondinglyneedstochangefrom libcanterp.so to canterp.so. 5.4 Updating Configuration Files (for 2.9.y) Nochangesshouldbenecessarytoconfigurationfileswhenmovingfrom2.8.xto2.9.y. 5.4.1 Spindle limits in the INI Itisnowpossibletoaddsettingstothe[SPINDLE]sectionoftheINIfile MAX_FORWARD_VELOCITY=20000Themaximumspindlespeed(inrpm) MIN_FORWARD_VELOCITY=3000Theminimumspindlespeed(inrpm) MAX_REVERSE_VELOCITY=20000ThissettingwilldefaulttoMAX_FORWARD_VELOCITYifomit- ted. MIN_REVERSE_VELOCITY=3000 ̀ThissettingisequivalenttoMIN_FORWARD_VELOCITYbutfor reversespindlerotation. ItwilldefaulttotheMIN_FORWARD_VELOCITYifomitted. INCREMENT=200Setsthestepsizeforspindlespeedincrement/decrementcommands. Thiscan haveadifferentvalueforeachspindle. ThissettingiseffectivewithAXISandTouchybutnotethat somecontrolscreensmayhandlethingsdifferently. HOME_SEARCH_VELOCITY=100-Acceptedbutcurrentlydoesnothing HOME_SEQUENCE=0-Acceptedbutcurrentlydoesnothing 5.5 New HAL components 5.5.1 Non-Realtime mdromqtt-publisherpi500_vfdpmx485-testqtplasmac-cfg2prefsqtplasmac-materialsqtplasmac-plasmac2qt qtplasmac-setupsim-torchsvd-ps_vfd 5.5.2 Realtime anglejogdiv2enumfilter_kalmanflipflophal_parporthomecomplimit_axismesa_uartmillturnscaled_s32_sums tofton",
+    "word_start": 0,
+    "word_end": 82,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "604fc577915d10c5388fdccd0c2eef1be9ced0c8bccbe2ba344c3a2a22a1aa2d",
+    "document_name": "LinuxCNC_Getting_Started.pdf",
+    "page_number": 27,
+    "chunk_index": 0,
+    "text": "GettingStartedV2.9.7-9-gd435482ad1,22Oct2025 23 / 34 5.6 New Drivers A framework for controlling ModBus devices using the serial ports on many Mesa cards has been introduced. http://linuxcnc.org/docs/2.9/html/drivers/mesa_modbus.html AnewGPIOdriverforanyGPIOwhichissupportedbythegpiodlibraryisnowincluded:http://linuxcnc.org/- docs/2.9/html/drivers/hal_gpio.html",
+    "word_start": 0,
+    "word_end": 27,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "2e1af8ca24dc56fa8bf0bb9b4b86c1a8936fcacae8e9d20d42838e5210b62ed3",
+    "document_name": "LinuxCNC_Getting_Started.pdf",
+    "page_number": 28,
+    "chunk_index": 0,
+    "text": "GettingStartedV2.9.7-9-gd435482ad1,22Oct2025 24 / 34 Chapter 6 Glossary Alistingoftermsandwhattheymean. Sometermshaveageneralmeaningandseveraladditional meaningsforusers,installers,anddevelopers. Acme Screw Atypeoflead-screwthatusesanAcmethreadform. Acmethreadshavesomewhatlowerfriction andwearthansimpletriangularthreads,butball-screwsareloweryet. Mostmanualmachine toolsuseacmelead-screws. Axis One of the computer controlled movable parts of the machine. For a typical vertical mill, the tableistheXaxis,thesaddleistheYaxis,andthequillorkneeistheZaxis. Angularaxeslike rotarytablesarereferredtoasA,B,andC.Additionallinearaxesrelativetothetoolarecalled U,V,andWrespectively. AXIS(GUI) OneoftheGraphicalUserInterfacesavailabletousersofLinuxCNC.Itfeaturesthemodernuse ofmenusandmousebuttonswhileautomatingandhidingsomeofthemoretraditionalLinuxCNC controls. Itistheonlyopen-sourceinterfacethatdisplaystheentiretoolpathassoonasafileis opened. GMOCCAPY (GUI) AGraphicalUserInterfacesavailabletousersofLinuxCNC.Itfeaturestheuseandfeelofan industrialcontrolandcanbeusedwithtouchscreen,mouseandkeyboard. Itsupportembedded tabsandhaldrivenusermessages, itoffersalotofhalbeenstobecontrolledwithhardware. GMOCCAPYishighlycustomizable. Backlash Theamountof”play”orlostmotionthatoccurswhendirectionisreversedinaleadscrew. or othermechanicalmotiondrivingsystem. Itcanresultfromnutsthatarelooseonleadscrews, slippageinbelts,cableslack,”wind-up”inrotarycouplings,andotherplaceswherethemechan- ical system is not ”tight”. Backlash will result in inaccurate motion, or in the case of motion causedbyexternalforces(thinkcuttingtoolpullingontheworkpiece)theresultcanbebroken cuttingtools. Thiscanhappenbecauseofthesuddenincreaseinchiploadonthecutterasthe workpieceispulledacrossthebacklashdistancebythecuttingtool. Backlash Compensation Anytechniquethatattemptstoreducetheeffectofbacklashwithoutactuallyremovingitfrom themechanicalsystem. Thisistypicallydoneinsoftwareinthecontroller. Thiscancorrectthe finalrestingplaceofthepartinmotionbutfailstosolveproblemsrelatedtodirectionchanges while in motion (think circular interpolation) and motion that is caused when external forces (thinkcuttingtoolpullingontheworkpiece)arethesourceofthemotion.",
+    "word_start": 0,
+    "word_end": 101,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "672e696df18f6724db7c61cde2ba2e440dd0bea484cc8dd87365b9dd1afc19c8",
+    "document_name": "LinuxCNC_Getting_Started.pdf",
+    "page_number": 29,
+    "chunk_index": 0,
+    "text": "GettingStartedV2.9.7-9-gd435482ad1,22Oct2025 25 / 34 Ball Screw Atypeoflead-screwthatusessmallhardenedsteelballsbetweenthenutandscrewtoreduce friction. Ball-screwshaveverylowfrictionandbacklash,butareusuallyquiteexpensive. Ball Nut Aspecialnutdesignedforusewithaball-screw. Itcontainsaninternalpassagetore-circulate theballsfromoneendofthescrewtotheother. CNC ComputerNumericalControl. Thegeneraltermusedtorefertocomputercontrolofmachinery. Insteadofahumanoperatorturningcrankstomoveacuttingtool, CNCusesacomputerand motorstomovethetool,basedonapartprogram. Comp Atoolusedtobuild,compileandinstallLinuxCNCHALcomponents. Configuration(n) Adirectorycontainingasetofconfigurationfiles. Customconfigurationsarenormallysavedin theusershome/linuxcnc/configsdirectory.ThesefilesincludeLinuxCNC’straditionalINIfileand HALfiles. Aconfigurationmayalsocontainseveralgeneralfilesthatdescribetools,parameters, andNMLconnections. Configuration(v) ThetaskofsettingupLinuxCNCsothatitmatchesthehardwareonamachinetool. Coordinate Measuring Machine ACoordinateMeasuringMachineisusedtomakemanyaccuratemeasurementsonparts. These machinescanbeusedtocreateCADdataforpartswherenodrawingscanbefound,whenahand- madeprototypeneedstobedigitizedformoldmaking,ortochecktheaccuracyofmachinedor moldedparts. Display units Thelinearandangularunitsusedforonscreendisplay. DRO ADigitalReadOutisasystemofposition-measuringdevicesattachedtotheslidesofamachine tool, which are connected to a numeric display showing the current location of the tool with respect to some reference position. DROs are very popular on hand-operated machine tools becausetheymeasurethetruetoolpositionwithoutbacklash,evenifthemachinehasveryloose Acmescrews. SomeDROsuselinearquadratureencoderstopickuppositioninformationfrom themachine,andsomeusemethodssimilartoaresolverwhichkeepsrollingover. EDM EDMisamethodofremovingmetalinhardordifficulttomachineortoughmetals, orwhere rotating tools would not be able to produce the desired shape in a cost-effective manner. An excellentexampleisrectangularpunchdies,wheresharpinternalcornersaredesired. Milling operationscannotgivesharpinternalcornerswithfinitediametertools. A wire EDMmachine canmakeinternalcornerswitharadiusonlyslightlylargerthanthewire’sradius. A sinker EDM canmakeinternalcornerswitharadiusonlyslightlylargerthantheradiusonthecornerofthe sinkingelectrode. EMC TheEnhancedMachineController. InitiallyaNISTproject. RenamedtoLinuxCNCin2012. EMCIO ThemodulewithinLinuxCNCthathandlesgeneralpurposeI/O,unrelatedtotheactualmotion oftheaxes. EMCMOT The module within LinuxCNC that handles the actual motion of the cutting tool. It runs as a real-timeprogramanddirectlycontrolsthemotors.",
+    "word_start": 0,
+    "word_end": 134,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "a18a1a5e2cfcf67dfcf2b311276d60975e91af724f1dbbc818ec06bc5ac9fa60",
+    "document_name": "LinuxCNC_Getting_Started.pdf",
+    "page_number": 30,
+    "chunk_index": 0,
+    "text": "GettingStartedV2.9.7-9-gd435482ad1,22Oct2025 26 / 34 Encoder Adevicetomeasureposition. Usuallyamechanical-opticaldevice,whichoutputsaquadrature signal. Thesignalcanbecountedbyspecialhardware,ordirectlybytheparportwithLinuxCNC. Feed Relativelyslow,controlledmotionofthetoolusedwhenmakingacut. Feed rate Thespeedatwhichacuttingmotionoccurs. InautoorMDImode,feedrateiscommandedusing anFword. F10wouldmeantenmachineunitsperminute. Feedback Amethod(e.g.,quadratureencodersignals)bywhichLinuxCNCreceivesinformationaboutthe positionofmotors. Feedrate Override Amanual,operatorcontrolledchangeintherateatwhichthetoolmoveswhilecutting. Often usedtoallowtheoperatortoadjustfortoolsthatarealittledull,oranythingelsethatrequires thefeedratetobe”tweaked”. Floating Point Number Anumberthathasadecimalpoint. (12.300)InHALitisknownasfloat. G-code The generic term used to refer to the most common part programming language. There are severaldialectsofG-code,LinuxCNCusesRS274/NGC. GUI GraphicalUserInterface. General Atypeofinterfacethatallowscommunicationsbetweenacomputerandahuman(inmost cases)viathemanipulationoficonsandotherelements(widgets)onacomputerscreen. LinuxCNC Anapplicationthatpresentsagraphicalscreentothemachineoperatorallowingmanipula- tionofthemachineandthecorrespondingcontrollingprogram. HAL HardwareAbstractionLayer. Atthehighestlevel,itissimplyawaytoallowanumberofbuilding blocks to be loaded and interconnected to assemble a complex system. Many of the building blocksaredriversforhardwaredevices.However,HALcandomorethanjustconfigurehardware drivers. Home Aspecificlocationinthemachine’sworkenvelopethatisusedtomakesurethecomputerand theactualmachinebothagreeonthetoolposition. INI file AtextfilethatcontainsmostoftheinformationthatconfiguresLinuxCNCforaparticularma- chine. Instance One can have an instance of a class or a particular object. The instance is the actual object createdatruntime. Inprogrammerjargon,the”Lassie”objectisaninstanceofthe”Dog”class. Joint Coordinates Thesespecifytheanglesbetweentheindividualjointsofthemachine. SeealsoKinematics Jog Manuallymovinganaxisofamachine. Joggingeithermovestheaxisafixedamountforeach key-press,ormovestheaxisataconstantspeedaslongasyouholddownthekey. Inmanual mode,jogspeedcanbesetfromthegraphicalinterface.",
+    "word_start": 0,
+    "word_end": 114,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "6b876280db17e995ef84a38dd550174b570d6fe78b7f2d645fc40fc54f4a3f5a",
+    "document_name": "LinuxCNC_Getting_Started.pdf",
+    "page_number": 31,
+    "chunk_index": 0,
+    "text": "GettingStartedV2.9.7-9-gd435482ad1,22Oct2025 27 / 34 kernel-space Coderunninginsidethekernel, asopposedtocoderunninginuserspace. Somerealtimesys- tems(likeRTAI)runrealtimecodeinthekernelandnon-realtimecodeinuserspace,whileother realtimesystems(likePreempt-RT)runbothrealtimeandnon-realtimecodeinuserspace. Kinematics Thepositionrelationshipbetweenworldcoordinatesandjointcoordinatesofamachine. There aretwotypesofkinematics.Forwardkinematicsisusedtocalculateworldcoordinatesfromjoint coordinates. Inversekinematicsisusedforexactlytheoppositepurpose. Notethatkinematics doesnottakeintoaccount,theforces,momentsetc. onthemachine. Itisforpositioningonly. Lead-screw Anscrewthatisrotatedbyamotortomoveatableorotherpartofamachine. Lead-screwsare usually either ball-screws or acme screws, although conventional triangular threaded screws maybeusedwhereaccuracyandlonglifearenotasimportantaslowcost. Machine units Thelinearandangularunitsusedformachineconfiguration. Theseunitsarespecifiedandused intheINIfile. HALpinsandparametersarealsogenerallyinmachineunits. MDI Manual Data Input. This is a mode of operation where the controller executes single lines of G-codeastheyaretypedbytheoperator. NIST NationalInstituteofStandardsandTechnology. AnagencyoftheDepartmentofCommercein theUnitedStates. NML Neutral Message Language provides a mechanism for handling multiple types of messages in thesamebufferaswellassimplifyingtheinterfaceforencodinganddecodingbuffersinneutral formatandtheconfigurationmechanism. Offsets Anarbitraryamount, addedtothevalueofsomethingtomakeitequaltosomedesiredvalue. Forexample,G-codeprogramsareoftenwrittenaroundsomeconvenientpoint,suchasX0,Y0. FixtureoffsetscanbeusedtoshifttheactualexecutionpointofthatG-codeprogramtoproperly fitthetruelocationoftheviceandjaws.Tooloffsetscanbeusedtoshiftthe”uncorrected”length ofatooltoequalthattool’sactuallength. Part Program Adescriptionofapart, inalanguagethatthecontrollercanunderstand. ForLinuxCNC,that languageisRS-274/NGC,commonlyknownasG-code. Program Units Thelinearandangularunitsusedinapartprogram. Thelinearprogramunitsdonothaveto bethesameasthelinearmachineunits. SeeG20andG21formoreinformation. Theangular programunitsarealwaysmeasuredindegrees. Python General-purpose, veryhigh-levelprogramminglanguage. UsedinLinuxCNCfortheAxisGUI, theStepConfconfigurationtool,andseveralG-codeprogrammingscripts. Rapid Fast,possiblylessprecisemotionofthetool,commonlyusedtomovebetweencuts. Ifthetool meetstheworkpieceorthefixturingduringarapid,itisprobablyabadthing! Rapid rate Thespeedatwhicharapidmotionoccurs. InautoorMDImode,rapidrateisusuallythemax- imumspeedofthemachine. ItisoftendesirabletolimittherapidratewhentestingaG-code programforthefirsttime.",
+    "word_start": 0,
+    "word_end": 116,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "6340942e8398ec03bfca1853cc41a05cd88cb079be43a9b3564e18dece7114fa",
+    "document_name": "LinuxCNC_Getting_Started.pdf",
+    "page_number": 32,
+    "chunk_index": 0,
+    "text": "GettingStartedV2.9.7-9-gd435482ad1,22Oct2025 28 / 34 Real-time Softwarethatisintendedtomeetverystricttimingdeadlines. OnLinux,inordertomeetthese requirementsitisnecessarytoinstallarealtimekernelsuchasRTAIorPreempt-RT,andbuild theLinuxCNCsoftwaretoruninthespecialreal-timeenvironment. Realtimesoftwarecanrun inthekernelorinuserspace,dependingonthefacilitiesofferedbythesystem. RTAI RealTimeApplicationInterface,seehttps://www.rtai.org/,thereal-timeextensionsforLinuxthat LinuxCNCcanusetoachievereal-timeperformance. RTLINUX Seehttps://en.wikipedia.org/wiki/RTLinux,anolderreal-timeextensionforLinuxthatLinuxCNC usedtousetoachievereal-timeperformance. Obsolete,replacedbyRTAI. RTAPI A portable interface to real-time operating systems including RTAI and POSIX pthreads with realtimeextensions. RS-274/NGC TheformalnameforthelanguageusedbyLinuxCNCpartprograms. Servo Motor Generally,anymotorthatisusedwitherror-sensingfeedbacktocorrectthepositionofanactu- ator. Also,amotorwhichisspecially-designedtoprovideimprovedperformanceinsuchappli- cations. Servo Loop Acontrolloopusedtocontrolpositionorvelocityofanmotorequippedwithafeedbackdevice. Signed Integer Awholenumberthatcanhaveapositiveornegativesign. InHALitisknownass32. (Asigned 32-bitintegerhasausablerangeof-2,147,483,647to+2,147,483,647.) Spindle Thepartofamachinetoolthatspinstodothecutting. Onamillordrill,thespindleholdsthe cuttingtool. Onalathe,thespindleholdstheworkpiece. Spindle Speed Override Amanual,operatorcontrolledchangeintherateatwhichthetoolrotateswhilecutting. Often used to allow the operator to adjust for chatter caused by the cutter’s teeth. Spindle Speed OverrideassumesthattheLinuxCNCsoftwarehasbeenconfiguredtocontrolspindlespeed. StepConf AnLinuxCNCconfigurationwizard.Itisabletohandlemanystep-and-directionmotioncommand basedmachines. Itwritesafullconfigurationaftertheuseranswersafewquestionsaboutthe computerandmachinethatLinuxCNCistorunon. Stepper Motor Atypeofmotorthatturnsinfixedsteps. Bycountingsteps,itispossibletodeterminehowfar themotorhasturned. Iftheloadexceedsthetorquecapabilityofthemotor,itwillskiponeor moresteps,causingpositionerrors. TASK ThemodulewithinLinuxCNCthatcoordinatestheoverallexecutionandinterpretsthepartpro- gram. Tcl/Tk A scripting language and graphical widget toolkit with which several of LinuxCNCs GUIs and selectionwizardswerewritten. Traverse Move Amoveinastraightlinefromthestartpointtotheendpoint.",
+    "word_start": 0,
+    "word_end": 111,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "50b5fcda4dceaeaf3ec1d6ec1479e00b90b1d5e3ade3b3b7c337bb98b0ea7157",
+    "document_name": "LinuxCNC_Getting_Started.pdf",
+    "page_number": 33,
+    "chunk_index": 0,
+    "text": "GettingStartedV2.9.7-9-gd435482ad1,22Oct2025 29 / 34 Units See”MachineUnits”,”DisplayUnits”,or”ProgramUnits”. Unsigned Integer Awholenumberthathasnosign. InHALitisknownasu32. (Anunsigned32-bitintegerhasa usablerangeofzeroto4,294,967,296.) World Coordinates Thisistheabsoluteframeofreference. Itgivescoordinatesintermsofafixedreferenceframe thatisattachedtosomepoint(generallythebase)ofthemachinetool.",
+    "word_start": 0,
+    "word_end": 17,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "8d7a2835784381deb6dcee98f204600d8db2806d15b71b54650c66727de7e45b",
+    "document_name": "LinuxCNC_Getting_Started.pdf",
+    "page_number": 34,
+    "chunk_index": 0,
+    "text": "GettingStartedV2.9.7-9-gd435482ad1,22Oct2025 30 / 34 Chapter 7 Legal Section Translationsofthisfileprovidedinthesourcetreearenotlegallybinding. 7.1 Copyright Terms Copyright (c) 2000-2022 LinuxCNC.org Permissionisgrantedtocopy,distributeand/ormodifythisdocumentunderthetermsoftheGNUFree DocumentationLicense,Version1.1oranylaterversionpublishedbytheFreeSoftwareFoundation; withnoInvariantSections,noFront-CoverTexts,andnoBack-CoverTexts. Acopyofthelicenseis includedinthesectionentitled”GNUFreeDocumentationLicense”. 7.2 GNU Free Documentation License GNU Free Documentation License Version 1.1, March 2000 Copyright©2000FreeSoftwareFoundation,Inc. 51FranklinStreet,FifthFloor,Boston,MA02110- 1301USA.Everyoneispermittedtocopyanddistributeverbatimcopiesofthislicensedocument,but changingitisnotallowed. 0. PREAMBLE ThepurposeofthisLicenseistomakeamanual,textbook,orotherwrittendocument”free”inthe senseoffreedom:toassureeveryonetheeffectivefreedomtocopyandredistributeit,withorwithout modifying it, either commercially or noncommercially. Secondarily, this License preserves for the authorandpublisherawaytogetcreditfortheirwork,whilenotbeingconsideredresponsiblefor modificationsmadebyothers. ThisLicenseisakindof”copyleft”,whichmeansthatderivativeworksofthedocumentmustthem- selvesbefreeinthesamesense. ItcomplementstheGNUGeneralPublicLicense,whichisacopyleft licensedesignedforfreesoftware. WehavedesignedthisLicenseinordertouseitformanualsforfreesoftware,becausefreesoftware needsfreedocumentation: afreeprogramshouldcomewithmanualsprovidingthesamefreedoms thatthe softwaredoes. But thisLicense isnot limited tosoftware manuals; itcan beused for any textualwork,regardlessofsubjectmatterorwhetheritispublishedasaprintedbook.Werecommend thisLicenseprincipallyforworkswhosepurposeisinstructionorreference. 1. APPLICABILITY AND DEFINITIONS",
+    "word_start": 0,
+    "word_end": 81,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "2b25f568ff6508492beb233ccbf870c8ddc13a9db032800ce1317c2e0f9be483",
+    "document_name": "LinuxCNC_Getting_Started.pdf",
+    "page_number": 35,
+    "chunk_index": 0,
+    "text": "GettingStartedV2.9.7-9-gd435482ad1,22Oct2025 31 / 34 ThisLicenseappliestoanymanualorotherworkthatcontainsanoticeplacedbythecopyrightholder sayingitcanbedistributedunderthetermsofthisLicense. The”Document”, below, referstoany suchmanualorwork. Anymemberofthepublicisalicensee,andisaddressedas”you”. A”ModifiedVersion”oftheDocumentmeansanyworkcontainingtheDocumentoraportionofit, eithercopiedverbatim,orwithmodificationsand/ortranslatedintoanotherlanguage. A ”Secondary Section” is a named appendix or a front-matter section of the Document that deals exclusively with the relationship of the publishers or authors of the Document to the Document’s overallsubject(ortorelatedmatters)andcontainsnothingthatcouldfalldirectlywithinthatoverall subject. (For example, if the Document is in part a textbook of mathematics, a Secondary Section maynotexplainanymathematics.) Therelationshipcouldbeamatterofhistoricalconnectionwith thesubjectorwithrelatedmatters,oroflegal,commercial,philosophical,ethicalorpoliticalposition regardingthem. The”InvariantSections”arecertainSecondarySectionswhosetitlesaredesignated,asbeingthose ofInvariantSections,inthenoticethatsaysthattheDocumentisreleasedunderthisLicense. The”CoverTexts”arecertainshortpassagesoftextthatarelisted,asFront-CoverTextsorBack-Cover Texts,inthenoticethatsaysthattheDocumentisreleasedunderthisLicense. A”Transparent”copyoftheDocumentmeansamachine-readablecopy,representedinaformatwhose specificationisavailabletothegeneralpublic,whosecontentscanbeviewedandediteddirectlyand straightforwardlywithgenerictexteditorsor(forimagescomposedofpixels)genericpaintprograms or(fordrawings)somewidelyavailabledrawingeditor,andthatissuitableforinputtotextformatters orforautomatictranslationtoavarietyofformatssuitableforinputtotextformatters. Acopymade in an otherwise Transparent file format whose markup has been designed to thwart or discourage subsequent modification by readers is not Transparent. A copy that is not ”Transparent” is called ”Opaque”. ExamplesofsuitableformatsforTransparentcopiesincludeplainASCIIwithoutmarkup,Texinfoinput format,LaTeXinputformat,SGMLorXMLusingapubliclyavailableDTD,andstandard-conforming simpleHTMLdesignedforhumanmodification. OpaqueformatsincludePostScript,PDF,proprietary formatsthatcanbereadandeditedonlybyproprietarywordprocessors,SGMLorXMLforwhichthe DTDand/orprocessingtoolsarenotgenerallyavailable,andthemachine-generatedHTMLproduced bysomewordprocessorsforoutputpurposesonly. The ”Title Page” means, for a printed book, the title page itself, plus such following pages as are neededtohold, legibly, thematerialthisLicenserequirestoappearinthetitlepage. Forworksin formatswhichdonothaveanytitlepageassuch,”TitlePage”meansthetextnearthemostprominent appearanceofthework’stitle,precedingthebeginningofthebodyofthetext. 2. VERBATIM COPYING YoumaycopyanddistributetheDocumentinanymedium,eithercommerciallyornoncommercially, providedthatthisLicense,thecopyrightnotices,andthelicensenoticesayingthisLicenseappliesto theDocumentarereproducedinallcopies,andthatyouaddnootherconditionswhatsoevertothose of this License. You may not use technical measures to obstruct or control the reading or further copyingofthecopiesyoumakeordistribute. However,youmayacceptcompensationinexchange forcopies. Ifyoudistributealargeenoughnumberofcopiesyoumustalsofollowtheconditionsin section3. Youmayalsolendcopies,underthesameconditionsstatedabove,andyoumaypubliclydisplaycopies. 3. COPYING IN QUANTITY IfyoupublishprintedcopiesoftheDocumentnumberingmorethan100,andtheDocument’slicense noticerequiresCoverTexts,youmustenclosethecopiesincoversthatcarry,clearlyandlegibly,all these Cover Texts: Front-Cover Texts on the front cover, and Back-Cover Texts on the back cover. Both covers must also clearly and legibly identify you as the publisher of these copies. The front covermustpresentthefulltitlewithallwordsofthetitleequallyprominentandvisible. Youmayadd othermaterialonthecoversinaddition. Copyingwithchangeslimitedtothecovers,aslongasthey preservethetitleoftheDocumentandsatisfytheseconditions,canbetreatedasverbatimcopying inotherrespects.",
+    "word_start": 0,
+    "word_end": 211,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "6a7ef5b975782120cfbbecc5a23c64c826632f2df2abe30827f42fc2ed501c77",
+    "document_name": "LinuxCNC_Getting_Started.pdf",
+    "page_number": 36,
+    "chunk_index": 0,
+    "text": "GettingStartedV2.9.7-9-gd435482ad1,22Oct2025 32 / 34 Iftherequiredtextsforeithercoveraretoovoluminoustofitlegibly, youshouldputthefirstones listed(asmanyasfitreasonably)ontheactualcover,andcontinuetherestontoadjacentpages. IfyoupublishordistributeOpaquecopiesoftheDocumentnumberingmorethan100,youmustei- therincludeamachine-readableTransparentcopyalongwitheachOpaquecopy,orstateinorwith eachOpaquecopyapublicly-accessiblecomputer-networklocationcontainingacompleteTranspar- entcopyoftheDocument,freeofaddedmaterial,whichthegeneralnetwork-usingpublichasaccess todownloadanonymouslyatnochargeusingpublic-standardnetworkprotocols. Ifyouusethelat- teroption,youmusttakereasonablyprudentsteps,whenyoubegindistributionofOpaquecopiesin quantity,toensurethatthisTransparentcopywillremainthusaccessibleatthestatedlocationuntil atleastoneyearafterthelasttimeyoudistributeanOpaquecopy(directlyorthroughyouragents orretailers)ofthateditiontothepublic. Itisrequested,butnotrequired,thatyoucontacttheauthorsoftheDocumentwellbeforeredistribut- inganylargenumberofcopies,togivethemachancetoprovideyouwithanupdatedversionofthe Document. 4. MODIFICATIONS YoumaycopyanddistributeaModifiedVersionoftheDocumentundertheconditionsofsections2 and3above, providedthatyoureleasetheModifiedVersionunderpreciselythisLicense, withthe ModifiedVersionfillingtheroleoftheDocument,thuslicensingdistributionandmodificationofthe Modified Version to whoever possesses a copy of it. In addition, you must do these things in the ModifiedVersion: A. UseintheTitlePage(andonthecovers,ifany)atitledistinctfromthatoftheDocument,and fromthoseofpreviousversions(whichshould,iftherewereany,belistedintheHistorysectionof theDocument). Youmayusethesametitleasapreviousversioniftheoriginalpublisherofthat versiongivespermission. B.ListontheTitlePage,asauthors,oneormorepersonsorentities responsible for authorship of the modifications in the Modified Version, together with at least fiveoftheprincipalauthorsoftheDocument(allofitsprincipalauthors,ifithaslessthanfive). C.StateontheTitlepagethenameofthepublisheroftheModifiedVersion, asthepublisher. D.PreserveallthecopyrightnoticesoftheDocument. E.Addanappropriatecopyrightnotice foryourmodificationsadjacenttotheothercopyrightnotices. F.Include,immediatelyafterthe copyrightnotices,alicensenoticegivingthepublicpermissiontousetheModifiedVersionunder thetermsofthisLicense,intheformshownintheAddendumbelow. G.Preserveinthatlicense noticethefulllistsofInvariantSectionsandrequiredCoverTextsgivenintheDocument’slicense notice. H.IncludeanunalteredcopyofthisLicense. I.Preservethesectionentitled”History”, anditstitle,andaddtoitanitemstatingatleastthetitle,year,newauthors,andpublisherof theModifiedVersionasgivenontheTitlePage. Ifthereisnosectionentitled”History”inthe Document, createonestating thetitle, year, authors, and publisheroftheDocument asgiven on its Title Page, then add an item describing the Modified Version as stated in the previous sentence. J.Preservethenetworklocation,ifany,givenintheDocumentforpublicaccesstoa TransparentcopyoftheDocument,andlikewisethenetworklocationsgivenintheDocumentfor previousversionsitwasbasedon. Thesemaybeplacedinthe”History”section. Youmayomit anetworklocationforaworkthatwaspublishedatleastfouryearsbeforetheDocumentitself, oriftheoriginalpublisheroftheversionitreferstogivespermission. K.Inanysectionentitled ”Acknowledgements”or”Dedications”,preservethesection’stitle,andpreserveinthesection allthesubstanceandtoneofeachofthecontributoracknowledgementsand/ordedicationsgiven therein. L.PreservealltheInvariantSectionsoftheDocument, unalteredintheirtextandin theirtitles. Sectionnumbersortheequivalentarenotconsideredpartofthesectiontitles. M. Deleteanysectionentitled”Endorsements”. SuchasectionmaynotbeincludedintheModified Version. N.Donotretitleanyexistingsectionas”Endorsements”ortoconflictintitlewithany InvariantSection. IftheModifiedVersionincludesnewfront-mattersectionsorappendicesthatqualifyasSecondary SectionsandcontainnomaterialcopiedfromtheDocument,youmayatyouroptiondesignatesome orallofthesesectionsasinvariant. Todothis,addtheirtitlestothelistofInvariantSectionsinthe ModifiedVersion’slicensenotice. Thesetitlesmustbedistinctfromanyothersectiontitles.",
+    "word_start": 0,
+    "word_end": 137,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "e8d8a48252a3024ead5d236913e080f88b1499424a2676685ba8ce78d1cf1952",
+    "document_name": "LinuxCNC_Getting_Started.pdf",
+    "page_number": 37,
+    "chunk_index": 0,
+    "text": "GettingStartedV2.9.7-9-gd435482ad1,22Oct2025 33 / 34 You may add a section entitled ”Endorsements”, provided it contains nothing but endorsements of yourModifiedVersionbyvariousparties—forexample,statementsofpeerrevieworthatthetexthas beenapprovedbyanorganizationastheauthoritativedefinitionofastandard. YoumayaddapassageofuptofivewordsasaFront-CoverText,andapassageofupto25wordsas aBack-CoverText,totheendofthelistofCoverTextsintheModifiedVersion. Onlyonepassageof Front-CoverTextandoneofBack-CoverTextmaybeaddedby(orthrougharrangementsmadeby) anyoneentity. IftheDocumentalreadyincludesacovertextforthesamecover,previouslyaddedby youorbyarrangementmadebythesameentityyouareactingonbehalfof,youmaynotaddanother; butyoumayreplacetheoldone,onexplicitpermissionfromthepreviouspublisherthataddedthe oldone. Theauthor(s)andpublisher(s)oftheDocumentdonotbythisLicensegivepermissiontousetheir namesforpublicityforortoassertorimplyendorsementofanyModifiedVersion. 5. COMBINING DOCUMENTS YoumaycombinetheDocumentwithotherdocumentsreleasedunderthisLicense,undertheterms definedinsection4aboveformodifiedversions,providedthatyouincludeinthecombinationallofthe InvariantSectionsofalloftheoriginaldocuments,unmodified,andlistthemallasInvariantSections ofyourcombinedworkinitslicensenotice. ThecombinedworkneedonlycontainonecopyofthisLicense,andmultipleidenticalInvariantSec- tionsmaybereplacedwithasinglecopy. IftherearemultipleInvariantSectionswiththesamename butdifferentcontents,makethetitleofeachsuchsectionuniquebyaddingattheendofit,inparen- theses,thenameoftheoriginalauthororpublisherofthatsectionifknown,orelseauniquenumber. MakethesameadjustmenttothesectiontitlesinthelistofInvariantSectionsinthelicensenoticeof thecombinedwork. In the combination, you must combine any sections entitled ”History” in the various original docu- ments,formingonesectionentitled”History”;likewisecombineanysectionsentitled”Acknowledge- ments”,andanysectionsentitled”Dedications”.Youmustdeleteallsectionsentitled”Endorsements.” 6. COLLECTIONS OF DOCUMENTS YoumaymakeacollectionconsistingoftheDocumentandotherdocumentsreleasedunderthisLi- cense,andreplacetheindividualcopiesofthisLicenseinthevariousdocumentswithasinglecopy thatisincludedinthecollection,providedthatyoufollowtherulesofthisLicenseforverbatimcopying ofeachofthedocumentsinallotherrespects. You may extract a single document from such a collection, and distribute it individually under this License,providedyouinsertacopyofthisLicenseintotheextracteddocument,andfollowthisLicense inallotherrespectsregardingverbatimcopyingofthatdocument. 7. AGGREGATION WITH INDEPENDENT WORKS AcompilationoftheDocumentoritsderivativeswithotherseparateandindependentdocumentsor works,inoronavolumeofastorageordistributionmedium,doesnotasawholecountasaModified VersionoftheDocument,providednocompilationcopyrightisclaimedforthecompilation. Sucha compilationiscalledan”aggregate”,andthisLicensedoesnotapplytotheotherself-containedworks thuscompiledwiththeDocument,onaccountoftheirbeingthuscompiled,iftheyarenotthemselves derivativeworksoftheDocument. If the Cover Text requirement of section 3 is applicable to these copies of the Document, then if theDocumentislessthanonequarteroftheentireaggregate,theDocument’sCoverTextsmaybe placedoncoversthatsurroundonlytheDocumentwithintheaggregate. Otherwisetheymustappear oncoversaroundthewholeaggregate. 8. TRANSLATION Translationisconsideredakindofmodification,soyoumaydistributetranslationsoftheDocument underthetermsofsection4. ReplacingInvariantSectionswithtranslationsrequiresspecialpermis- sionfromtheircopyrightholders,butyoumayincludetranslationsofsomeorallInvariantSections in addition to the original versions of these Invariant Sections. You may include a translation of",
+    "word_start": 0,
+    "word_end": 144,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "a7ec932ac228a56f4cecd27b285963152128428d857726bec79fd04a7211faa0",
+    "document_name": "LinuxCNC_Getting_Started.pdf",
+    "page_number": 38,
+    "chunk_index": 0,
+    "text": "GettingStartedV2.9.7-9-gd435482ad1,22Oct2025 34 / 34 thisLicenseprovidedthatyoualsoincludetheoriginalEnglishversionofthisLicense. Incaseofa disagreement between the translation and the original English version of this License, the original Englishversionwillprevail. 9. TERMINATION You may not copy, modify, sublicense, or distribute the Document except as expressly provided for underthisLicense. Anyotherattempttocopy,modify,sublicenseordistributetheDocumentisvoid, andwillautomaticallyterminateyourrightsunderthisLicense. However,partieswhohavereceived copies,orrights,fromyouunderthisLicensewillnothavetheirlicensesterminatedsolongassuch partiesremaininfullcompliance. 10. FUTURE REVISIONS OF THIS LICENSE The Free Software Foundation may publish new, revised versions of the GNU Free Documentation Licensefromtimetotime. Suchnewversionswillbesimilarinspirittothepresentversion,butmay differindetailtoaddressnewproblemsorconcerns. Seehttps://www.gnu.org/copyleft/. EachversionoftheLicenseisgivenadistinguishingversionnumber. IftheDocumentspecifiesthat aparticularnumberedversionofthisLicense”oranylaterversion”appliestoit,youhavetheoption offollowingthetermsandconditionseitherofthatspecifiedversionorofanylaterversionthathas beenpublished(notasadraft)bytheFreeSoftwareFoundation. IftheDocumentdoesnotspecify aversionnumberofthisLicense,youmaychooseanyversioneverpublished(notasadraft)bythe FreeSoftwareFoundation. ADDENDUM:HowtousethisLicenseforyourdocuments TousethisLicenseinadocumentyouhavewritten,includeacopyoftheLicenseinthedocument andputthefollowingcopyrightandlicensenoticesjustafterthetitlepage: Copyright(c)YEARYOURNAME.Permissionisgrantedtocopy, distributeand/ormodifythisdoc- ument under the terms of the GNU Free Documentation License, Version 1.1 or any later version publishedbytheFreeSoftwareFoundation;withtheInvariantSectionsbeingLISTTHEIRTITLES, withtheFront-CoverTextsbeingLIST,andwiththeBack-CoverTextsbeingLIST.Acopyofthelicense isincludedinthesectionentitled”GNUFreeDocumentationLicense”. If you have no Invariant Sections, write ”with no Invariant Sections” instead of saying which ones areinvariant. IfyouhavenoFront-CoverTexts,write”noFront-CoverTexts”insteadof”Front-Cover TextsbeingLIST”;likewiseforBack-CoverTexts. Ifyourdocumentcontainsnontrivialexamplesofprogramcode,werecommendreleasingtheseexam- plesinparallelunderyourchoiceoffreesoftwarelicense,suchastheGNUGeneralPublicLicense, topermittheiruseinfreesoftware.",
+    "word_start": 0,
+    "word_end": 122,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "82484e43f5cea17d63234b664da21cedb2a6b5967ae7edef4b42849ad196f801",
+    "document_name": "LinuxCNC_Getting_Started_de.pdf",
+    "page_number": 2,
+    "chunk_index": 0,
+    "text": "ii Inhaltsverzeichnis 1 Über LinuxCNC 1 1.1 DieSoftware . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 1 1.2 DasBetriebssystem. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2 1.3 GettingHelp . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2 1.3.1 IRC. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2 1.3.2 Mailingliste. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2 1.3.3 Web-Forum",
+    "word_start": 0,
+    "word_end": 250,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "8d2116fd5aaa74c7284f92b39d9bddceb6eceff7e16103396b40456df5766d19",
+    "document_name": "LinuxCNC_Getting_Started_de.pdf",
+    "page_number": 2,
+    "chunk_index": 1,
+    "text": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 2 1.3.3 Web-Forum . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3 1.3.4 LinuxCNC-Wiki . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3 1.3.5 Fehlerberichte . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 3 2 System Requirements 4 2.1 Mindestanforderungen. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4 2.2 Kernel-undVersionsanforderungen . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+    "word_start": 210,
+    "word_end": 460,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "726864c01b8e1ba1182252cabeb59b93d09bd7202e76e1611460b03625b857b9",
+    "document_name": "LinuxCNC_Getting_Started_de.pdf",
+    "page_number": 2,
+    "chunk_index": 2,
+    "text": ". . . . . . . . . . 4 2.2 Kernel-undVersionsanforderungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5 2.2.1 Preempt-RTmitdemPaket linuxcnc-uspace . . . . . . . . . . . . . . . . . . . . . . . . 5 2.2.2 RTAImit linuxcnc-Paket . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5 2.2.3 Xenomaimit linuxcnc-uspace Paket . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5 2.2.4 RTAImit linuxcnc-uspace-Paket . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5 2.3 ProblematischeHardware. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5 2.3.1 Laptops . . . . . . . . . . . . . . . . . . . . . . .",
+    "word_start": 420,
+    "word_end": 670,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "585997b5226993987a361c564329a2a89f505c5688f04d098466d35b6b8e99d2",
+    "document_name": "LinuxCNC_Getting_Started_de.pdf",
+    "page_number": 2,
+    "chunk_index": 3,
+    "text": ". . . . . . . . . . . . . . 5 2.3.1 Laptops . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5 2.3.2 Videokarten . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6 3 Getting LinuxCNC 7 3.1 DasFestplattenabbild(engl.kurzimage)herunterladen . . . . . . . . . . . . . . . . . . . . 7 3.1.1 NormalesHerunterladen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7 3.1.2 Herunterladenmitzsync. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8 3.1.3 ÜberprüfendesAbbilds . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+    "word_start": 630,
+    "word_end": 880,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "35fac87b699caee47aec3611ba337c48e444092bf3d88a541b5383ee6b458f1b",
+    "document_name": "LinuxCNC_Getting_Started_de.pdf",
+    "page_number": 2,
+    "chunk_index": 4,
+    "text": ". . 8 3.1.3 ÜberprüfendesAbbilds . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8 3.2 SchreibendesAbbildsaufeinbootfähigesGerät . . . . . . . . . . . . . . . . . . . . . . . . . 9 3.2.1 RaspberryPiImage. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9 3.2.2 AMD-64(x86-64,PC)ImageusingGUItools . . . . . . . . . . . . . . . . . . . . . . . 9 3.2.3 Commandline-Linux . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9",
+    "word_start": 840,
+    "word_end": 1017,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "f4419773200dab4bf53baf212d443cf0f8711528fd9be820310fa185c56cc029",
+    "document_name": "LinuxCNC_Getting_Started_de.pdf",
+    "page_number": 3,
+    "chunk_index": 0,
+    "text": "iii 3.2.4 Commandline-MacOS . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9 3.3 TestenvonLinuxCNC . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10 3.4 LinuxCNCinstallieren . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11 3.5 UpdatestoLinuxCNC . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11 3.6 InstallProblems . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11 3.7 AlternateInstallMethods . . . . . . . . . . . . . . . . . . . . . . . . . . . .",
+    "word_start": 0,
+    "word_end": 250,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "59381c4b1eb3bd79312ccac052a7e445ea51f38b499a7dcd5e4d569b1221591c",
+    "document_name": "LinuxCNC_Getting_Started_de.pdf",
+    "page_number": 3,
+    "chunk_index": 1,
+    "text": ". . . . . . . . . 11 3.7 AlternateInstallMethods . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11 3.7.1 InstallingonDebianBookworm(withPreempt-RTkernel) . . . . . . . . . . . . . . . 12 3.7.2 InstallingonDebianBookworm(withexperimentalRTAIkernel) . . . . . . . . . . . 13 3.7.3 InstallingonRaspbian12 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 13 4 Running LinuxCNC 14 4.1 AufrufenvonLinuxCNC . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14 4.2 ConfigurationLauncher . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14 4.3 NächsteSchrittefürdieKonfiguration . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17 4.4 Simulator-Konfigurationen . .",
+    "word_start": 210,
+    "word_end": 460,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "01d25abf420dc1e8acf5e9e2e6f1c4bfad018c8f79b501aae736b4b387648d44",
+    "document_name": "LinuxCNC_Getting_Started_de.pdf",
+    "page_number": 3,
+    "chunk_index": 2,
+    "text": ". 14 4.3 NächsteSchrittefürdieKonfiguration . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17 4.4 Simulator-Konfigurationen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17 4.5 Konfigurationsressourcen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17 5 Updating LinuxCNC 19 5.1 UpgradeaufdieneueVersion . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 19 5.1.1 AptSourcesKonfiguration. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 20 5.1.2 UpgradeaufdieneueVersion . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 21 5.1.2.1 DebianBuster,BullseyeandBookworm . . . . . . . . . . . . . .",
+    "word_start": 420,
+    "word_end": 670,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "45a84d9000c0fd27a5faac07fa3b8f5b2d1d95ee778feced0d1d4f53d274bbf6",
+    "document_name": "LinuxCNC_Getting_Started_de.pdf",
+    "page_number": 3,
+    "chunk_index": 3,
+    "text": ". . . . . . . . . . . . . . . . . . . . . . . 21 5.1.2.1 DebianBuster,BullseyeandBookworm . . . . . . . . . . . . . . . . . . . . . 22 5.1.3 Ubuntu . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 22 5.2 AktualisierenohneNetzwerk . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 22 5.3 UpdatingConfigurationFilesfor2.9 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 23 5.3.1 Stricterhandlingofpluggableinterpreters . . . . . . . . . . . . . . . . . . . . . . . . 23 5.3.2 Canterp . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 23 5.4 UpdatingConfigurationFiles(for2.9.y)",
+    "word_start": 630,
+    "word_end": 880,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "55d0b66023c1136fd99be80a3a5d282ae0f4ab066fce988e7b2188f3e9381a0a",
+    "document_name": "LinuxCNC_Getting_Started_de.pdf",
+    "page_number": 3,
+    "chunk_index": 4,
+    "text": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 23 5.4 UpdatingConfigurationFiles(for2.9.y) . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 23 5.4.1 SpindlelimitsintheINI . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 23 5.5 NewHALcomponents . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 23 5.5.1 Non-Realtime . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 23 5.5.2 Echtzeit . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 24 5.6 NewDrivers",
+    "word_start": 840,
+    "word_end": 1090,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "bdd1d2612532f44d277a1b2d25028f532472f10aef51d0ab4f22ac6cedeec5d6",
+    "document_name": "LinuxCNC_Getting_Started_de.pdf",
+    "page_number": 3,
+    "chunk_index": 5,
+    "text": ". . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 24 5.6 NewDrivers . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 24 6 Glossar 25 7 Juristischer Abschnitt 31 7.1 Copyright-Bedingungen . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 31 7.2 GNUFreeDocumentationLicense . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 31",
+    "word_start": 1050,
+    "word_end": 1224,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "a6deaf77db1fffb323b60fb572c44f304ad0da6c0204e636012e96cd5c4bea48",
+    "document_name": "LinuxCNC_Getting_Started_de.pdf",
+    "page_number": 4,
+    "chunk_index": 0,
+    "text": "iv DasLinuxCNC-Team Dieses Handbuch ist noch in Arbeit. Wenn Sie beim Schreiben, Redigieren oder bei der grafischen Aufbereitunghelfenkönnen,wendenSiesichbitteaneinMitglieddesRedaktionsteamsoderschrei- ben Sie eine E-Mail (bevorzugt auf Englisch, aber nicht zwingend, es findet sich jemand) an emc- users@lists.sourceforge.net. Copyright©2000-2020LinuxCNC.org EswirddieErlaubniserteilt,diesesDokumentunterdenBedingungenderGNUFreeDocumentation License,Version1.1odereinerspäterenVersion,dievonderFreeSoftwareFoundationveröffentlicht wurde, zu kopieren, zu verbreiten und/oder zu verändern; ohne unveränderliche Abschnitte, ohne TexteaufderVorderseiteundohneTexteaufderRückseitedesUmschlags.EineKopiederLizenzist indemAbschnitt”GNUFreeDocumentationLicense”enthalten. WennSiedieLizenznichtfinden,könnenSieeineKopiebeiunsbestellen: Free Software Foundation, Inc. 51 Franklin Street Fifth Floor Boston, MA 02110-1301 USA. (MaßgeblichistdieenglischeSprachfassung,deswegenwurdesiehiernichtübersetzt,imFallvon VerständnisproblemensiehezurAnregunghttp://www.gnu.de/documents/gpl-3.0.de.htmlundlassen Siesichberaten) LINUX® ist das eingetragene Warenzeichen von Linus Torvalds in den USA und anderen Ländern. DieeingetrageneMarkeLinux®wirdimRahmeneinerUnterlizenzvonLMI,demexklusivenLizenz- nehmervonLinusTorvalds,demEigentümerderMarkeaufweltweiterBasis,verwendet. DasLinuxCNC-ProjektistnichtmitDebian®verbunden.Debian_isteineingetragenesWarenzeichen imBesitzvonSoftwareinthePublicInterest,Inc. DasLinuxCNC-ProjektistnichtmitUBUNTU®verbunden.UBUNTUisteineeingetrageneMarkeim BesitzvonCanonicalLimited.",
+    "word_start": 0,
+    "word_end": 89,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "2ecc22c792c044284230644b788a49e0783435d3b1e5887af024d81b140a81e0",
+    "document_name": "LinuxCNC_Getting_Started_de.pdf",
+    "page_number": 5,
+    "chunk_index": 0,
+    "text": "1 / 35 Kapitel 1 Über LinuxCNC 1.1 Die Software • LinuxCNC(EnhancedMachineControl)isteinSoftwaresystemzurComputersteuerungvonWerk- zeugmaschinenwieFräs-undDrehmaschinen,RoboternwiePumaundScaraundanderencompu- tergesteuertenMaschinenmitbiszu9Achsen. • LinuxCNC ist freie Software mit offenem Quellcode. Aktuelle Versionen von LinuxCNC sind voll- ständigunterderGNUGeneralPublicLicenseundLesserGNUGeneralPublicLicense(GPLund LGPL)lizenziert • LinuxCNCbietet: – einfachesEntdeckenundTestenohneInstallationmitderLiveCD – einfacheInstallationvonderLive-CD – benutzerfreundliche grafische Konfigurationsassistenten zum schnellen Erstellen einer maschi- nenspezifischenKonfiguration – direkt verfügbar als reguläre Pakete in den letzten Veröffentlichungen von Debian (seit Book- worm)undUbuntu(seitKineticKudu) – einegrafischeBenutzeroberfläche(GUI)(esstehensogarmehrereGUIszurAuswahl) – einToolzurErstellungeinergrafischenBenutzeroberfläche(Glade) – einInterpreterfür G-Code (dieProgrammiersprachefürRS-274-Werkzeugmaschinen) – einSystemzurBewegungsplanunginEchtzeitmitVorausschau – BetriebvonLow-Level-MaschinenelektronikwieSensorenundMotorantriebe – eineeinfachzubedienende Steckplatinen-SchichtfürdieschnelleErstellungeinereinzigartigen KonfigurationfürIhreMaschine – einemitLeiterdiagrammenprogrammierbareSoftware-SPS • Es bietet keine Zeichnungsfunktionen (CAD - Computer Aided Design) oder G-Code-Generierung ausderZeichnung(CAM-ComputerAutomatedManufacturing). • Erkannbiszu9AchsengleichzeitigbewegenundunterstützteineVielzahlvonSchnittstellen. • DieSteuerungkannechteServos(analogoderPWM)mitderFeedback-SchleifedurchdieLinuxCNC- SoftwareaufdemComputer,oderOpen-LoopmitSchritt-ServosoderSchrittmotorenbetreiben. • ZudenFunktionenderBewegungssteuerunggehören:Fräserradius-undLängenkompensation,auf einebestimmteToleranzbegrenzteBahnabweichung,Gewindedrehen,synchronisierteAchsenbe- wegung,adaptiverVorschub,VorschubübersteuerungdurchdenBedienerundkonstanteGeschwin- digkeitsregelung.",
+    "word_start": 0,
+    "word_end": 102,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "db87b20e28c3be67ec65dea35f3ba84396c13b620ddd75bd238f63c2f1e03bb0",
+    "document_name": "LinuxCNC_Getting_Started_de.pdf",
+    "page_number": 6,
+    "chunk_index": 0,
+    "text": "2 / 35 • Unterstützung für nicht-kartesische Bewegungssysteme wird über benutzerdefinierte Kinematik- modulebereitgestellt.ZudenverfügbarenArchitekturengehörenHexapoden(Stewart-Plattformen undähnlicheKonzepte)undSystememitDrehgelenkenfürdieBewegungwiePUMA-oderSCARA- Roboter. • LinuxCNCläuftaufLinuxmitEchtzeit-Erweiterungen. 1.2 Das Betriebssystem LinuxCNCistalsgebrauchsfertigePaketefürdieUbuntu-undDebian-Distributionenverfügbar. 1.3 Getting Help 1.3.1 IRC IRCstehtfürInternetRelayChat.EsisteineLive-VerbindungzuanderenLinuxCNC-Benutzern.Der LinuxCNCIRC-Kanalist#linuxcncauflibera.chat. DereinfachsteWeg,indenIRCzugelangen,istdieVerwendungdeseingebettetenClientsaufdieser Seite. Etwas IRC-Etikette • StellenSiegezielteFragen…VermeidenSieFragenwie„Kannmirjemandhelfen?“. • Wenn Sie wirklich neu auf diesem Gebiet sind, denken Sie ein wenig über Ihre Frage nach, bevorSiesietippen.StellenSiesicher,dassSiegenügendInformationengeben,damitjemand IhreFragelösenkann. • HabenSieetwasGeduld,wennSieaufeineAntwortwarten,dennmanchmaldauerteseine Weile,biseineAntwortformuliertwird,oderallesindmitderArbeitbeschäftigtoderso. • Richten Sie Ihr IRC-Konto mit Ihrem eindeutigen Namen ein, damit andere wissen, wer Sie sind. Wenn Sie den Java-Client verwenden, sollten Sie jedes Mal, wenn Sie sich anmelden, denselbenNamenverwenden.SokönnensichdieLeutemerken,werSiesind,undwennSie schoneinmaldabeiwaren,werdensichvieleandievergangenenDiskussionenerinnern,was fürbeideSeitenZeitspart. Dateien teilen DiegängigsteArt,DateienimIRCauszutauschen,bestehtdarin,dieDateiaufeinenderfolgen- denodereinenähnlichenDiensthochzuladenunddenLinkeinzufügen: • For text:https://pastebin.com/,http://pastie.org/,https://gist.github.com/ • For pictures:https://imagebin.org/,https://imgur.com/,https://bayimg.com/ • For files:https://filedropper.com/,https://filefactory.com/,https://1fichier.com/ 1.3.2 Mailingliste EineInternet-MailinglisteisteineMöglichkeit,Fragenzustellen,diejederaufdieserListesehenund nach Belieben beantworten kann. Auf einer Mailingliste können Sie Ihre Fragen besser stellen als imIRC,aberdieAntwortendauernlänger.Kurzgesagt:SiesendeneineNachrichtandieListeund erhaltenentwedertäglicheZusammenfassungenoderindividuelleAntworten,jenachdem,wieSieIhr Kontoeingerichtethaben. Sie können die Mailingliste emc-users abonnieren unter: https://lists.sourceforge.net/lists/listinfo/- emc-users",
+    "word_start": 0,
+    "word_end": 130,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "23f863eb069ccba8418f2cebe2a92f55e5a4655cc70b1983c1c5905371b122cd",
+    "document_name": "LinuxCNC_Getting_Started_de.pdf",
+    "page_number": 7,
+    "chunk_index": 0,
+    "text": "3 / 35 1.3.3 Web-Forum EinWebforumfindenSieunterhttps://forum.linuxcnc.orgoderüberdenLinkobenaufderHomepage vonlinuxcnc.org. Dieseistrechtaktiv,aberdieZielgruppeiststärkeraufdieBenutzerausgerichtetalsdieMailingliste. WennSiesicherseinwollen,dassIhreNachrichtvondenEntwicklerngesehenwird,solltenSiedie Mailinglistebevorzugen. 1.3.4 LinuxCNC-Wiki EineWiki-SiteisteinevonBenutzerngepflegteWebsite,dievonjedermannergänztundbearbeitet werdenkann. TheusermaintainedLinuxCNCWikisitecontainsawealthofinformationandtipsat:https://wiki.linuxcnc.org 1.3.5 Fehlerberichte ReportbugstotheLinuxCNCgithubbugtracker.",
+    "word_start": 0,
+    "word_end": 18,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "aeeed419851ce9e7277641ea2f3b1a50ae2f571cec8d3b496ca0bbcde004ed7d",
+    "document_name": "LinuxCNC_Getting_Started_de.pdf",
+    "page_number": 8,
+    "chunk_index": 0,
+    "text": "4 / 35 Kapitel 2 System Requirements 2.1 Mindestanforderungen TheminimumsystemtorunLinuxCNCandDebian/Ubuntumayvarydependingontheexactusage. Stepper systems in general require faster threads to generate step pulses than servo systems. You canusetheLiveCDtotestthesoftwarebeforecommittingtoapermanentinstallationonacomputer. KeepinmindthattheLatencyTestnumbersaremoreimportantthantheprocessorspeedforsoftware stepgeneration.MoreinformationontheLatencyTestishere.InadditionLinuxCNCneedstoberun onanoperatingsystemthatusesaspeciallymodifiedkernel,seeKernelandVersionRequirements. AdditionalinformationisontheLinuxCNCWikisite:HardwareRequirements LinuxCNCundDebianLinuxsollteeinigermaßengutaufeinemComputermitdenfolgendenminima- lenHardware-Spezifikationenlaufen.DieseZahlensindnichtdasabsoluteMinimum,sondernwird eineangemesseneLeistungfürdiemeistenStepper-Systemegeben. • 700MHzx86-Prozessor(1,2GHzx86-Prozessorempfohlen)oderRaspberryPi4oderbesser. • LinuxCNC2.8orlaterfromtheLiveCDexpectsa64-bitcapablesystem. • 512MBofRAM,4GBwithGUItoavoidsurprises • NoharddiskforLiveCD,8GBormoreforpermanentinstallation • Graphicscardcapableofatleast1024x768resolution,whichisnotusingtheNVidiaorATIfglrx proprietarydrivers.ModernonboardgraphicchipsetsseemtogenerallybeOK. • Internetconnection(notstrictlyneeded,butveryusefulforupdatesandforcommunicatingwith theLinuxCNCcommunity) MinimumhardwarerequirementschangeasLinuxdistributionsevolvesochecktheDebianwebsite fordetailsontheLiveCDyou’reusing.Olderhardwaremaybenefitfromselectinganolderversion oftheLiveCDwhenavailable. Ifyouplannottorelyonthedistributionofreadilyexecutableprograms(”binaries”)butaimatcon- tributingtothesourcetreeofLinuxCNC,thenthereisagoodchanceyouwantasecondcomputerto performthecompilation.EventhoughLinuxCNCandyourdevelopmentscouldlikelybeexecutedat thesametimewithrespecttodiskspace,RAMandevenCPUspeed,amachinethatisbusywillhave worselatencies,soyouareunlikelytocompileyoursourcetreeandproducechipsatthesametime.",
+    "word_start": 0,
+    "word_end": 55,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "15a1dce11e2368a5e610ee33cb44871a8bbcbebae6e4c38305f3e57b61b14db3",
+    "document_name": "LinuxCNC_Getting_Started_de.pdf",
+    "page_number": 9,
+    "chunk_index": 0,
+    "text": "5 / 35 2.2 Kernel- und Versionsanforderungen LinuxCNCrequiresakernelmodifiedforrealtimeusetocontrolrealmachinehardware.Itcan,howe- verrunonastandardkernelinsimulationmodeforpurposessuchascheckingG-code,testingconfig filesandlearningthesystem.ToworkwiththesekernelversionstherearetwoversionsofLinuxCNC distributed.Thepackagenamesare”linuxcnc”and”linuxcnc-uspace”. DieEchtzeit-Kerneloptionensindpreempt-rt,RTAIundXenomai. SiekönnendieKernel-VersionIhresSystemsmitdemfolgendenBefehlermitteln: uname -a WennSie(wieoben)-rt-imKernel-Namensehen,dannlaufenSiemitdempreempt-rtKernelundsoll- tendie”uspace”VersionvonLinuxCNCinstallieren.Siesolltenauchuspacefür”sim”-Konfigurationen aufNicht-Echtzeit-Kernelninstallieren Wenn Sie -rtai- im Kernel-Namen sehen, dann laufen Sie mit RTAI-Echtzeit. Siehe unten für die LinuxCNCVersionzuinstallieren. 2.2.1 Preempt-RT mit dem Paket linuxcnc-uspace Preempt-RTisthenewestoftherealtimesystems,andisalsotheversionthatisclosesttoamainline kernel.Preempt-RTkernelsareavailableasprecompiledpackagesfromthemainrepositories.The searchterm”PREEMPT_RT”willfindthem,andonecanbedownloadedandinstalledjustlikeany other package. Preempt-RT will generally have the best driver support and is the only option for systems using the Mesa ethernet-connected hardware driver cards. In general preempt-rt has the worstlatencyoftheavailablesystems,butthereareexceptions. 2.2.2 RTAI mit linuxcnc-Paket RTAI ist seit vielen Jahren die Hauptstütze der LinuxCNC-Distributionen. Es wird in der Regel die beste Echtzeit-Leistung in Bezug auf niedrige Latenz, aber möglicherweise schlechtere Peripherie- Unterstützung und nicht so viele Bildschirmauflösungen haben. Ein RTAI-Kernel ist im LinuxCNC- Paket-Repositoryverfügbar.WennSieausdemLive/Install-Imageinstallierthaben,wirdderWechsel zwischenKernelundLinuxCNC-Flavourin[Installing-RTAI]beschrieben. 2.2.3 Xenomai mit linuxcnc-uspace Paket Xenomaiwirdauch unterstützt,aber Siemüssen denKernelfindenoder bauenund LinuxCNCaus denQuellenkompilieren,umeszunutzen. 2.2.4 RTAI mit linuxcnc-uspace-Paket ItisalsopossibletorunLinuxCNCwithRTAIinuser-spacemode.AswithXenomaiyouwillneedto compilefromsourcetodothis. 2.3 Problematische Hardware 2.3.1 Laptops Laptopsarenotgenerallysuitedtorealtimesoftwarestepgeneration.AgainaLatencyTestrunfor anextendedtimewillgiveyoutheinfoyouneedtodeterminesuitability.",
+    "word_start": 0,
+    "word_end": 142,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "5bff57535ba376c45b0b4291d64b3a4c177a6a3593491dc7a3f9b66091710638",
+    "document_name": "LinuxCNC_Getting_Started_de.pdf",
+    "page_number": 10,
+    "chunk_index": 0,
+    "text": "6 / 35 2.3.2 Videokarten WennIhreInstallationmiteinerBildschirmauflösungvon800x600erscheint,erkenntDebianhöchst- wahrscheinlichIhreGrafikkarteoderIhrenMonitornicht.DieskannmanchmaldurchdieInstallation vonTreibernoderdieErstellung/BearbeitungvonXorg.conf-Dateienumgangenwerden.",
+    "word_start": 0,
+    "word_end": 8,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "11dee86dda7f5f5221eee9de07366b15f05a3857e699a92a6ef254ece6aeb823",
+    "document_name": "LinuxCNC_Getting_Started_de.pdf",
+    "page_number": 11,
+    "chunk_index": 0,
+    "text": "7 / 35 Kapitel 3 Getting LinuxCNC This section describes the recommended way to download and make a fresh install of LinuxCNC. TherearealsoAlternateInstallMethodsfortheadventurous.Ifyouhaveanexistinginstallthatyou wanttoupgrade,gototheUpdatingLinuxCNCsectioninstead. Anmerkung To operate machinery LinuxCNC requires a special kernel with real-time extensions. There are three possibilities here: preempt-rt, RTAI or Xenomai. In addition there are two versions of LinuxCNC which work with these kernels. See the table below for details. However for code testing and simulation it is possible to run the linuxcnc-uspace application on a stock kernel. FreshinstallsofLinuxCNCaremosteasilycreatedusingtheLive/InstallImage.ThisisahybridISO filesystemimagethatcanbewrittentoaUSBstoragedeviceoraDVDandusedtobootacomputer.At boottimeyouwillbegivenachoiceofbootingthe”Live”system(torunLinuxCNCwithoutmakingany permanentchangestoyourcomputer)orbootingtheInstaller(toinstallLinuxCNCanditsoperating systemontoyourcomputer’sharddrive). DerProzessessiehtgrobumrissenwiefolgtaus: 1. LadenSiedasLive/Installations-Imageherunter. 2. SchreibenSiedasImageaufeinUSB-SpeichergerätodereineDVD. 3. BootenSiedasLive-System,umLinuxCNCzutesten. 4. BootenSiedasInstallationsprogramm,umLinuxCNCzuinstallieren. 3.1 Das Festplattenabbild (engl. kurz image) herunterladen ThissectiondescribessomemethodsfordownloadingtheLive/Installimage. 3.1.1 Normales Herunterladen SoftwareforLinuxCNCtodownloadispresentedontheproject’sDownloadspage.Mostuserswillaim forthediskimageforIntel/AMDPCs,theURLwillresemblehttps://www.linuxcnc.org/iso/linuxcnc_2.9.4- amd64.hybrid.iso. FortheRaspberryPi,multipleimagesareprovidedtoaddressdifferencesbetweentheRPi4andRPi5.",
+    "word_start": 0,
+    "word_end": 111,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "10d09844e5af04d1c66a98646f0d83ee49f9dea928d34db6275bfd087d6d3b22",
+    "document_name": "LinuxCNC_Getting_Started_de.pdf",
+    "page_number": 12,
+    "chunk_index": 0,
+    "text": "8 / 35 Anmerkung Do not use the regular Raspbian distribution for LinuxCNC that may have shipped with your RPi starter kit - that will not have the real-time kernel and you cannot migrate from Raspbian to Debian’s kernel image. 3.1.2 Herunterladen mit zsync zsyncisadownloadapplicationthatefficientlyresumesinterrupteddownloadsandefficientlytrans- ferslargefileswithsmallmodifications(ifyouhaveanolderlocalcopy).Usezsyncifyouhavetrouble downloadingtheimageusingtheNormalDownloadmethod. zsyncunterLinux 1. InstallierenSiezsyncmitSynapticoderindemSieFolgendesineinemTerminal-Programmaus- führen sudo apt-get install zsync 2. FührenSiedanndiesenBefehlaus,umdieIsoaufIhrenComputerherunterzuladen zsync https://www.linuxcnc.org/iso/linuxcnc_2.9.4-amd64.hybrid.iso zsync unter Windows ThereisaWindowsportofzsync.Itworksasaconsoleapplicationandcan bedownloadedfromhttps://www.assembla.com/spaces/zsync-windows/documents. 3.1.3 Überprüfen des Abbilds (DieserSchrittistnichterforderlich,wennSiezsyncverwendethaben) 1. ÜberprüfenSienachdemHerunterladendiePrüfsummedesBildes,umdieIntegritätsicherzu- stellen. md5sum linuxcnc-2.9.4-amd64.iso oder sha256sum linuxcnc-2.9.4-amd64.iso 1. VergleichenSiedannmitdiesenPrüfsummen amd64 (PC) md5sum: 1815aceaac0e7861747aa34d61846e79 sha256sum: 08b3f59233e47c91cf1c9a85c41df48542c97b134efefa7446d3060c9a3e644b arm64 (Pi) md5sum: 4547e8a72433efb033f0a5cf166a5cd2 sha256sum: ff3ba9b8dfb93baf1e2232746655f8521a606bc0fab91bffc04ba74cc3be6bf0 Überprüfen Sie md5sum auf Windows oder Mac WindowsundMacOSXwerdennichtmiteinem md5sum-Programmausgeliefert,aberesgibtAlternativen.WeitereInformationenfindenSieunter: HowToMD5SUM",
+    "word_start": 0,
+    "word_end": 101,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "a89852bde0e98c2df03f4f5258a94791a46de0455494ac5f48f16456e9af486e",
+    "document_name": "LinuxCNC_Getting_Started_de.pdf",
+    "page_number": 13,
+    "chunk_index": 0,
+    "text": "9 / 35 3.2 Schreiben des Abbilds auf ein bootfähiges Gerät TheLinuxCNCLive/InstallISOImageisahybridISOimagewhichcanbewrittendirectlytoaUSB storagedevice(flashdrive)oraDVDandusedtobootacomputer.Theimageistoolargetofitona CD. 3.2.1 Raspberry Pi Image TheRaspberyPiimageisacompletesSDcardimageandshouldbewrittentoanSDcardwiththe [RaspberryPiImagerApp](https://www.raspberrypi.com/software/). 3.2.2 AMD-64 (x86-64, PC) Image using GUI tools Download and install [Balena Etcher](https://etcher.balena.io/#download-etcher) (Linux, Windows, Mac)andwritethedownloadedimagetoaUSBdrive. IfyourimagefailstobootthenpleasealsotryRufus.Itlooksmorecomplicatedbutseemstobemore compatiblewithvariousBIOSes. 3.2.3 Command line - Linux 1. SchließenSieeinUSB-Speichergerätan(z.B.einFlash-LaufwerkodereinGerätvomTypThumb Drive). 2. ErmittelnSiedieGerätedatei,diedemUSB-Flash-Laufwerkentspricht.DieseInformationfinden SieinderAusgabevon dmesg,nachdemSiedasGerätangeschlossenhaben. /proc/partitions kannebenfallshilfreichsein. 3. VerwendenSiedenBefehl dd,umdasImageaufIhrUSB-Speichergerätzuschreiben.WennIhr SpeichergerätzumBeispielals /dev/sde angezeigtwird,verwendenSiediesenBefehl: dd if=linuxcnc_2.9.4-amd64.hybrid.iso of=/dev/sde 3.2.4 Command line - MacOS 1. ÖffnenSieeinTerminalundgebenSieein diskutil list 2. SteckenSiedenUSB-StickeinundnotierenSiesichdenNamenderneuenFestplatte,dieange- zeigtwird,z.B./dev/disk5 3. unmounttheUSB.ThenumberfoundaboveshouldbesubstituedinplaceoftheN diskutil unmountDisk /dev/diskN 4. Transferthedatawithdd,asforLinuxabove.Notethatthedisknamehasanadded”r”atthe begining sudo dd if=linuxcnc_2.9.4-amd64.hybrid.iso of=/dev/rdiskN bs=1m 5. BittebeachtenSie,dassdieserVorgangsehrlangedauernkannunddassSiewährenddesVor- gangskeineRückmeldungerhalten.",
+    "word_start": 0,
+    "word_end": 89,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "602b88a2627f6874b5092bef8c68224b03477df3d4c8ef6b56896df3a668039e",
+    "document_name": "LinuxCNC_Getting_Started_de.pdf",
+    "page_number": 14,
+    "chunk_index": 0,
+    "text": "10 / 35 SchreibendesAbbildsaufeineDVDunterLinux 1. LegenSieeinenDVD-RohlinginIhrenBrennerein.EinFenster”CD/DVDCreator”oder”Disc-Typ auswählen”wirdangezeigt.SchließenSiees,dawiresnichtverwendenwerden. 2. SuchenSiedasheruntergeladeneBildimDateibrowser. 3. KlickenSiemitderrechtenMaustasteaufdieISO-Image-DateiundwählenSieWritetoDisc. 4. Wählen Sie die Schreibgeschwindigkeit. Es wird empfohlen, mit der niedrigstmöglichen Ge- schwindigkeitzuschreiben. 5. StartenSiedenBrennvorgang. 6. WenneinFenster”WählenSieeinenDateinamenfürdasDisk-Image”erscheint,wählenSieein- fachOK. SchreibendesAbbildsaufeineDVDunterWindows 1. LadenSie InfraRecorder,einkostenlosesundquelloffenesBildbrennprogramm,herunterund installierenSiees:http://infrarecorder.org/ 2. LegenSieeineleereCDindasLaufwerkeinundwählenSieNichtstunoderAbbrechen,wenn einDialogfeldfürdieautomatischeAusführungerscheint. 3. OpenInfraRecorder,andselectthe Actions menu,then Burn image. SchreibendesAbbildsaufeineDVDunterMacOSX 1. Die.iso-Dateiherunterladen 2. KlickenSiemitderrechtenMaustasteaufdieDateiimFinder-FensterundwählenSie”Aufeinen Datenträgerbrennen”(dieOptionzumBrennenaufeinenDatenträgerwirdnurangezeigt,wenn derComputerübereinoptischesLaufwerkverfügtoderangeschlossenist) 3.3 Testen von LinuxCNC Schalten Sie den Computer mit dem angeschlossenen USB-Speichergerät oder der DVD im DVD- LaufwerkausundschaltenSieihndannwiederein.DadurchwirdderComputervomLive/Installati- onsabbildgebootetunddieOptionLive-Bootgewählt. Anmerkung If the system does not boot from the DVD or USB stick, it may be necessary to change the boot order in the PC BIOS. SobaldderComputerhochgefahrenist,könnenSieLinuxCNCausprobieren,ohneeszuinstallieren. SiekönnenkeinebenutzerdefiniertenKonfigurationenerstellenoderänderndiemeistenSystemein- stellungenineinerLive-Sitzung,aberSiekönnen(undsollten)denLatenz-Testdurchführen. UmLinuxCNCauszuprobieren:WählenSieausdemMenüAnwendungen/CNCdenEintragLinuxCNC. EsöffnetsicheinDialogfeld,ausdemSieeinevonvielenBeispielkonfigurationenauswählenkönnen. AndiesemPunktistesnurwirklichsinnvoll,eine”sim”Konfigurationzuwählen.EinigederBeispiel- konfigurationenenthaltenaufdemBildschirm3DsimulierteMaschinen,suchenSienach”Vismach”, umdiesezusehen. Umfestzustellen,obIhrComputerfürdieErzeugungvonSoftware-Schrittimpulsengeeignetist,füh- renSiedenLatenztestwiefolgtaus:here. At the time of writing the Live Image is only available with the preempt-rt kernel and a matching LinuxCNC. On some hardware this might not offer good enough latency. There is an experimental versionavailableusingtheRTAIrealtimekernelwhichwilloftengivebetterlatency.",
+    "word_start": 0,
+    "word_end": 139,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "613b2cb7d576b78a4560744a466cab3fa08e9e22b48ee55fed30c4a7df0b11a3",
+    "document_name": "LinuxCNC_Getting_Started_de.pdf",
+    "page_number": 15,
+    "chunk_index": 0,
+    "text": "11 / 35 3.4 LinuxCNC installieren ToinstallLinuxCNCfromtheLiveCDselect Install (Graphical) atbootup. 3.5 Updates to LinuxCNC Mit der normalen Installation der Update-Manager wird Sie über Updates zu LinuxCNC, wenn Sie onlinegehenundermöglichenesIhnen,einfachzuaktualisieren,ohneLinuxKenntnisseerforderlich. EsistOK,allesaußerdemBetriebssystemzuaktualisieren,wenngefragt. Warnung Aktualisieren Sie das Betriebssystem nicht, wenn Sie dazu aufgefordert werden. Sie sollten jedoch Betriebssystem Aktualisierungen akzeptieren, insbesondere Sicherheitsaktualisierun- gen. 3.6 Install Problems InseltenenFällenkannesvorkommen,dassSiedasBIOSaufdieStandardeinstellungenzurücksetzen müssen,wennwährendderLive-CD-InstallationdieFestplattebeimBootennichterkanntwird. 3.7 Alternate Install Methods Theeasiest,preferredwaytoinstallLinuxCNCistousetheLive/InstallImageasdescribedabove.That methodisassimpleandreliableaswecanmakeit,andissuitablefornoviceusersandexperienced usersalike.However,thiswilltypicallyreplaceanyexistingoperatingsystem.Ifyouhavefilesonthe targetPCthatyouwanttokeep,thenuseoneofthemethodsdescribedinthissection. Zusätzlich werden für erfahrene Benutzer, die mit der Debian-Systemadministration vertraut sind (Installations-Imagesfinden,apt-Quellenmanipulieren,Kernel-Flavorsändernusw.),Neuinstallatio- nenaufdenfolgendenPlattformenunterstützt:(”amd64”bedeutet”64-bit”undistnichtspezifisch fürAMD-Prozessoren,esläuftaufjedem64-bitx86-System) Distribution Architektur Kernel Paket-Name Typische Verwendung Debian Bookworm amd64&arm64 preempt-rt linuxcnc-uspace Maschinensteuerung und-simulation Debian Bookworm amd64 RTAI linuxcnc machinecontrol DebianBullseye amd64 preempt-rt linuxcnc-uspace Maschinensteuerung und-simulation DebianBuster amd64&arm64 preempt-rt linuxcnc-uspace Maschinensteuerung und-simulation DebianBuster amd64 RTAI linuxcnc machinecontrol Jede(engl.any) Jede(engl.any) LinuxCNCdirekt nachder Installation linuxcnc-uspace simulationONLY",
+    "word_start": 0,
+    "word_end": 120,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "6a1c872af7d5f559fbd31f8e6ab5c698aa05291fb630ea3d7c0de79de8761b50",
+    "document_name": "LinuxCNC_Getting_Started_de.pdf",
+    "page_number": 16,
+    "chunk_index": 0,
+    "text": "12 / 35 Anmerkung LinuxCNC v2.9 is not supported on Debian 9 or older. Preempt-RT-Kernel The Preempt-rt kernels are available for Debian from the regular debian.org archive.Thepackageiscalled linux-image-rt-*.Simplyinstallthepackageinthesamewayasany otherpackagefromtheSynapticPackagemanagerorwithapt-getatthecommand-line. RTAI-Kernel DieRTAI-Kernelstehenimlinuxcnc.org-Debian-ArchivzumDownloadbereit.Dieapt- Quelleist: • DebianBookworm: deb http://linuxcnc.org bookworm base • DebianBullseye: deb http://linuxcnc.org bullseye base • DebianBuster: deb http://linuxcnc.org buster base LinuxCNCandtheRTAIkernelarenowonlyavailablefor64-bitOSesbutthereareveryfewsurviving systemsthatcannotruna64-bitOS. 3.7.1 Installing on Debian Bookworm (with Preempt-RT kernel) 1. Install Debian Bookworm (Debian 12), amd64 version. You can download the installer here: https://www.debian.org/distrib/ 2. Afterburningtheisoandbootingupifyoudon’twantGnomedesktopselect Advanced Options > Alternative desktop environments andpicktheoneyoulike.Thenselect Install or Graphical Install. Warnung Geben Sie kein root-Passwort ein, da sonst sudo deaktiviert ist und Sie die folgenden Schritte nicht ausführen können. 3. FührenSiedasFolgendeineinemTerminalaus,umdenRechneraufdenneuestenStandder Paketezubringen. sudo apt-get update sudo apt-get dist-upgrade Anmerkung It is possible to download a version of LinuxCNC directly from Debian but this will install an old pre- release version, and is not recommended at this time. 1. InstallthePreempt-RTkernelandmodules sudo apt-get install linux-image-rt-amd64 2. Re-boot,andselecttheLinux6.1.0-10-rt-amd64kernel.Theexactkernelversionmightbedif- ferent,lookforthe”-rt”suffix.Thismightbehiddeninthe”AdvancedoptionsforDebianBook- worm”sub-menuinGrub.Whenyoulogin,verifythat ̀PREEMPTRT ̀isreportedbythefollowing command.",
+    "word_start": 0,
+    "word_end": 158,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "260ee9581345ac910ecea9d111f0ffd3ac2c3efa09eb46bec4fafbbe93150fa4",
+    "document_name": "LinuxCNC_Getting_Started_de.pdf",
+    "page_number": 17,
+    "chunk_index": 0,
+    "text": "13 / 35 uname -v 3. ÖffnenSieMenüAnwendungen>System>SynapticPackageManager,suchenSienach linux- image und klicken Sie mit der rechten Maustaste auf das ursprüngliche Nicht-rt und wählen Sie”ZurvollständigenEntfernungmarkieren”.Neustarten.DamitwirddasSystemgezwungen, vom RT-Kernel zu booten. Wenn Sie es vorziehen, beide Kernel beizubehalten, müssen die an- derenKernelnichtgelöschtwerden,aberessindÄnderungenanderGrub-Boot-Konfiguration erforderlich,diedenRahmendiesesDokumentssprengen. 4. AddtheLinuxCNCArchiveSigningKeytoyouraptkeyringbydownloading[theLinuxCNCin- stallerscript](https://www.linuxcnc.org/linuxcnc-install.sh)Youwillneedtomakethescriptexe- cutabletorunit: chmod +x linuxcnc-install.sh Then you can run the installer: sudo ./linuxcnc-install.sh 3.7.2 Installing on Debian Bookworm (with experimental RTAI kernel) 1. ThiskernelandLinuxCNCversioncanbeinstalledontopoftheLiveDVDinstall,oralternatively onafreshInstallofDebianBookworm64-bitasdescribedabove. 2. YoucanaddtheLinuxCNCArchivesigningkeyandrepositoryinformationbydownloadingand runningtheinstallerscriptasdecribedabove.IfanRTAIkernelisdetecteditwillstopbefore installinganypackages. 3. AktualisierenSiediePaketlistevonlinuxcnc.org sudo apt-get update 4. RemovetheexistinguspaceversionofLinuxCNCandinstallthenewrealtimekernel,RTAIand thertaiversionoflinuxcnc. sudo apt-get purge linuxcnc-uspace sudo apt-get purge linuxcnc-doc* sudo apt-get install linuxcnc Rebootthemachine,ensuringthatthesystembootsfromthenew5.4.258-rtaikernel. 3.7.3 Installing on Raspbian 12 Don’t do that. The latencies are too bad with the default kernel and the PREEMPT_RT (the RT is important)kernelofDebiandoesnotbootonthePi(asof1/2024).Pleaserefertotheimagesprovided online.Youcancreatethemyourselffollowingthescriptsprovidedonline.",
+    "word_start": 0,
+    "word_end": 116,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "4802f7c9317058b8e4419e21d8d5d7e99f1aa54490be55f8726f076addef7976",
+    "document_name": "LinuxCNC_Getting_Started_de.pdf",
+    "page_number": 18,
+    "chunk_index": 0,
+    "text": "14 / 35 Kapitel 4 Running LinuxCNC 4.1 Aufrufen von LinuxCNC Nach der Installation startet LinuxCNC wie jedes andere Linux-Programm: Führen Sie es aus dem terminalaus,indemSiedenBefehl linuxcnc eingeben,oderwählenSieesimMenü Anwendungen -> CNC aus. 4.2 Configuration Launcher BeimStartenvonLinuxCNC(ausdemCNC-MenüodervonderKommandozeileohneAngabeeiner INI-Datei)startetderDialogKofigurations-Auswahl. ImDialogfeld”Konfigurationsauswahl”kannderBenutzereineseinervorhandenenKonfigurationen (MeineKonfigurationen)odereineneueKonfiguration(ausdenBeispielkonfigurationen)auswählen, dieinseinHome-Verzeichniskopiertwerdensoll.DiekopiertenKonfigurationenwerdenbeimnächs- tenAufrufderKonfigurationsauswahlunterMeineKonfigurationenangezeigt. DerKonfigurationsSelectorbieteteineAuswahlanKonfigurationen: • Meine Konfigurationen -Benutzerkonfigurationeninlinuxcnc/configsinIhremHome-Verzeichnis. • Beispielkonfigurationen -Beispielkonfigurationenwerden,wennausgewählt,nachlinuxcnc/configs kopiert.SobaldeineBeispielkonfigurationinIhrlokalesVerzeichniskopiertwurde,bietetderLaun- chersieals„MeineKonfigurationen“an.DieNamen,unterdenendieselokalenKonfigurationenan- gezeigtwerden,entsprechendenNamenderVerzeichnisseinnerhalbdesVerzeichnissesconfigs/: – sim -Konfigurationen,diesimulierteHardwareenthalten.DiesekönnenzumTestenoderLernen, wieLinuxCNCfunktioniert,verwendetwerden. – by_interface’-KonfigurationennachGUIgeordnet. – by_machine -KonfigurationenorganisiertnachMaschine. – apps -Anwendungen,diekeinStartenvonlinuxcncerfordern,aberzumTestenoderAusprobieren vonAnwendungenwiePyVCPoderGladeVCPnützlichseinkönnen. – attic -VeralteteoderhistorischeKonfigurationen. DieSimulationskonfigurationensindoftdernützlichsteAusgangspunktfürneueBenutzerundsind nachunterstütztenGUIsorganisiert: • axis -Tastatur-undMaus-GUI",
+    "word_start": 0,
+    "word_end": 73,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "0ad3f7b03acbcfd1efb12893809dd4784ba5153c9cb94decad47dcf276ec4952",
+    "document_name": "LinuxCNC_Getting_Started_de.pdf",
+    "page_number": 19,
+    "chunk_index": 0,
+    "text": "15 / 35 • craftsman -TouchScreenGUI(nolongermaintained???) • gmoccapy -Touchscreen-GUI • gscreen -Touchscreen-GUI • pyvcp_demo -PythonVirtualControlPanel • qtaxis -TouchScreenGUI,axislookalike • qtdragon -TouchScreenGUI • qtdragon_hd -TouchScreenGUI,highdefinition • qtplasmac -TouchScreenGUI,forplasmatables • qttouchy -TouchScreenGUI • tklinuxcnc -KeyboardandMouseGUI(nolongermaintained) • touchy -Touchscreen-GUI • woodpecker - Touch Screen GUI A GUI configuration directory may contain subdirectories with configurationsthatillustratespecialsituationsortheembeddingofotherapplications. Die by_interface-Konfigurationensindumgängige,unterstützteSchnittstellenherumorganisiert: • allgemeineMechatronik • mesa • parport • pico • pluto • servotogo • vigilant • vitalsystems Um diese Konfigurationen als Ausgangspunkt für ein System zu verwenden, kann entsprechende Hardwareerforderlichsein. Die by_machine-Konfigurationensindumvollständige,bekannteSystemeherumorganisiert: • boss • cooltool • scortboterIII • sherline • smithy • tormach FürdieVerwendungdieserKonfigurationenkanneinkomplettesSystemerforderlichsein. The apps items aretypicallyeither: 1. utilitiesthatdon’trequirestartinglinuxcnc",
+    "word_start": 0,
+    "word_end": 103,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "3e1846db15ba6b004395f434e97389574da0797ae563bc1cddb9da55c91f98b5",
+    "document_name": "LinuxCNC_Getting_Started_de.pdf",
+    "page_number": 20,
+    "chunk_index": 0,
+    "text": "16 / 35 2. demonstrationsofapplicationsthatcanbeusedwithlinuxcnc • info-erstellteineDateimitSysteminformationen,diefürdieProblemdiagnosenützlichsein können. • gladevcp-BeispielefürGladeVCP-Anwendungen. • halrun-StartethalrunineinemTerminal. • latency-AnwendungenzurUntersuchungderLatenz – latency-histogram-1-histogramforsingleservothread – latency-histogram-Histogram – latency-test-Standard-TestzurBestimmungderLatenz – latency-plot-Streifendiagramm • parport-AnwendungenzumTestenvonparport. • pyvcp-Beispielefürpyvcp-Anwendungen. • xhc-hb04–AnwendungenzumTesteneinesdrahtlosenUSB-MPGxhc-hb04 Anmerkung Im Verzeichnis Apps werden nur Anwendungen zum Kopieren in das Benutzerverzeichnis angeboten, die vom Benutzer sinnvollerweise geändert werden. Abbildung4.1:LinuxCNC-Konfigurationsauswahl",
+    "word_start": 0,
+    "word_end": 48,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "c9f71d94d8dbb0e5c3de309029014b51703fc3df04d9af8fd07bff72ac83fdce",
+    "document_name": "LinuxCNC_Getting_Started_de.pdf",
+    "page_number": 21,
+    "chunk_index": 0,
+    "text": "17 / 35 Klicken Sie auf eine der aufgelisteten Konfigurationen, um spezifische Informationen zu ihr anzu- zeigen. Doppelklicken Sie auf eine Konfiguration oder klicken Sie auf OK, um die Konfiguration zu starten. WählenSie”Desktop-Verknüpfungerstellen”undklickenSiedannauf”OK”,umeinSymbolaufdem Ubuntu-Desktophinzuzufügen,mitdemdieseKonfigurationdirektgestartetwird,ohnedassderBild- schirm”Konfigurationsauswahl”angezeigtwird. WennSieeineKonfigurationausdemAbschnittBeispielkonfigurationenauswählen,wirdautomatisch eineKopiedieserKonfigurationimVerzeichnis~/linuxcnc/configsabgelegt. 4.3 Nächste Schritte für die Konfiguration NachdemSiedieBeispielkonfigurationgefundenhaben,diedieselbeSchnittstellenhardwarewieIhr Rechner verwendet (oder eine Simulatorkonfiguration), und eine Kopie in Ihrem Home-Verzeichnis gespeicherthaben,könnenSiesieandieDetailsIhresRechnersanpassen.WeitereInformationenzur KonfigurationfindenSieimIntegrator-Handbuch. 4.4 Simulator-Konfigurationen Alle unter Beispielkonfigurationen/Sim aufgeführten Konfigurationen können auf jedem Computer ausgeführtwerden.EsistkeinespezielleHardwareerforderlichundEchtzeitunterstützungistnicht notwendig. Diese Konfigurationen sind nützlich, um einzelne Fähigkeiten oder Optionen zu untersuchen. Die Sim-Konfigurationen sind nach der in der Demonstration verwendeten grafischen Benutzeroberflä- che geordnet. Das Verzeichnis für die Achse enthält die meisten Auswahlmöglichkeiten und Unter- verzeichnisse,daessichumdieamhäufigstengetestetegrafischeBenutzeroberflächehandelt.Die Fähigkeiten,diemiteinerbestimmtengrafischenBenutzeroberflächedemonstriertwerden,sindmög- licherweiseauchinanderengrafischenBenutzeroberflächenverfügbar. 4.5 Konfigurationsressourcen Die Konfigurationsauswahl kopiert alle für eine Konfiguration benötigten Dateien in ein neues Un- terverzeichnisvon~/linuxcnc/configs(äquivalent:/home/username/linuxcnc/configs).Jedeserstellte VerzeichnisenthältmindestenseineINI-Datei(iniflename.ini),diezurBeschreibungeinerbestimmten Konfigurationverwendetwird. ZudenDateiressourceninnerhalbdeskopiertenVerzeichnissesgehöreninderRegeleineodermehre- reINI-Dateien(Dateiname.ini)fürzugehörigeKonfigurationenundeineWerkzeugtabellendatei(Tool- filename.tbl).DarüberhinauskönnendieRessourcenHAL-Dateien(Dateiname.hal,Dateiname.tcl),ei- neREADME-DateizurBeschreibungdesVerzeichnissesundkonfigurationsbezogeneInformationen in einer nach einer bestimmten Konfiguration benannten Textdatei (inifilename.txt) enthalten. Die beidenletztgenanntenDateienwerdenangezeigt,wennSiedieKonfigurationsauswahlverwenden. Die mitgelieferten Beispielkonfigurationen können den Parameter HALFILE (Dateiname.hal) in der Konfigurations-INI-Dateiangeben,dieimkopiertenVerzeichnisnichtvorhandensind,dasiesichin derHAL-DateibibliothekdesSystemsbefinden.DieseDateienkönnenindasBenutzerkonfigurations- verzeichniskopiertundnachBedarfvomBenutzerfürModifikationenoderTestsgeändertwerden. DadasBenutzerkonfigurationsverzeichnisbeiderSuchenachHAL-Dateienzuerstdurchsuchtwird, habenlokaleÄnderungendannVorrang. Der Konfigurationsselektor erstellt einen symbolischen Link im Benutzerkonfigurationsverzeichnis (namens hallib), der auf die System-HAL-Datei-Bibliothek verweist. Diese Verknüpfung vereinfacht",
+    "word_start": 0,
+    "word_end": 175,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "525fadc9c0a29c06c64d316982158a84367001fc903a02303f0e930d54c645db",
+    "document_name": "LinuxCNC_Getting_Started_de.pdf",
+    "page_number": 22,
+    "chunk_index": 0,
+    "text": "18 / 35 dasKopiereneinerBibliotheksdatei.ZumBeispiel,umdieBibliotheksdateicore_sim.halzukopieren, umlokaleÄnderungenvorzunehmen: cd ~/linuxcnc/configs/name_of_configuration cp hallib/core_sim.hal core_sim.hal",
+    "word_start": 0,
+    "word_end": 10,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "694fac227821f609fca192e0ce0f8ad78a81b8192521406c60be7bcfd47b8583",
+    "document_name": "LinuxCNC_Getting_Started_de.pdf",
+    "page_number": 23,
+    "chunk_index": 0,
+    "text": "19 / 35 Kapitel 5 Updating LinuxCNC UpdatingLinuxCNCtoanewminorrelease(ietoanewversioninthesamestableseries,forexample from2.9.1to2.9.2)isanautomaticprocessifyourPCisconnectedtotheinternet.Youwillseean updatepromptafteraminorreleasealongwithothersoftwareupdates.Ifyoudon’thaveaninternet connectiontoyourPCseeUpdatingwithoutNetwork. 5.1 Upgrade auf die neue Version ThissectiondescribeshowtoupgradeLinuxCNCfromversion2.8.xtoa2.9.yversion.Itassumesthat youhaveanexisting2.8installthatyouwanttoupdate. ToupgradeLinuxCNCfromaversionolderthan2.8,youhavetofirstupgradeyouroldinstallto2.8, thenfollowtheseinstructionstoupgradetothenewversion. Wenn Sie keine alte Version von LinuxCNC zu aktualisieren haben, dann sind Sie am besten aus macheneinefrischeInstallationderneuenVersion,wieimAbschnittLinuxCNCerhaltenbeschrieben. DarüberhinausistesunterUbuntuPreciseoderDebianWheezyeineÜberlegungwert,einBackup des”linuxcnc”-VerzeichnissesaufeinemWechselmediumvorzunehmenundeineNeuinstallaiondes neuesnBetriebsystemsundderLinuxCNCversiondurchzuführen,dadieseVersionendesOS2017 bzw.2018ausliefen.WennSieUbuntuLucidnutzen,dannwerdenSiediestunmüssen,daLucidnicht mehrvonLinuxCNCunterstütztwird(eswarEOLimJahr2013). Toupgrademajorversionslike2.8to2.9whenyouhaveanetworkconnectionatthemachineyouneed todisabletheoldlinuxcnc.orgaptsourcesinthefile/etc/apt/sources.listandaddanewlinuxcnc.org aptsourcefor2.9,thenupgradeLinuxCNC. DieDetailshängenvonderPlattformab,aufderSiearbeiten.ÖffnenSieeinterminalundgebenSie lsb_release -ic ein,umdieseInformationenherauszufinden: lsb_release -ic Distributor ID: Debian Codename: Buster You should be running on Debian Buster, Bullseye or Bookworm or Ubuntu 20.04 ”Focal Fossa” or newer.LinuxCNC2.9.ywillnotrunonolderdistributionsthanthese. Siemüssenauchprüfen,welcherEchtzeit-Kernelverwendetwird: uname -r 6.1.0-10-rt-amd64",
+    "word_start": 0,
+    "word_end": 78,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "86b639d55542d1b2f13330a27fe1e02d908bca892a763284271a9a0af91ae8f1",
+    "document_name": "LinuxCNC_Getting_Started_de.pdf",
+    "page_number": 24,
+    "chunk_index": 0,
+    "text": "20 / 35 WennSie(wieoben)-rt-imKernel-Namensehen,dannlaufenSiemitdempreempt-rtKernelundsoll- tendie”uspace”VersionvonLinuxCNCinstallieren.Siesolltenauchuspacefür”sim”-Konfigurationen aufNicht-Echtzeit-Kernelninstallieren Ifyousee -rtai- inthekernelnamethenyouarerunningRTAIrealtime.SeebelowfortheLinuxCNC versiontoinstall.RTAIpackagesareavailableforBookwormandBusterbutnotcurrentlyforBullseye. 5.1.1 Apt Sources Konfiguration • Openthe Software Sources window.Theprocessfordoingthisdiffersslightlyonthethreesup- portedplatforms: – Debian: ∗ Clickon Applications Menu,then System,then Synaptic Package Manager. ∗ Klicken Sie in Synaptic auf das Menü Einstellungen und dann auf Repositories, um das Fenster Softwarequellen zuöffnen. – UbuntuPrecise: ∗ KlickenSieaufdasSymbol”DashHome”obenlinks. ∗ GebenSieindasFeld”Suche”denBegriff”Software”einundklickenSiedannaufdasSymbol ”UbuntuSoftwareCenter”. ∗ KlickenSieimUbuntuSoftwareCenter-FensteraufdasMenü”Bearbeiten”unddannauf”Soft- warequellen…”,umdasFenster”Softwarequellen”zuöffnen. – UbuntuLucid: ∗ KlickenSieaufdasMenü”System”,dannauf”Verwaltung”unddannauf”SynapticPackage Manager”. ∗ Klicken Sie in Synaptic auf das Menü Einstellungen und dann auf Repositories, um das Fenster Softwarequellen zuöffnen. • WählenSieimFenster”Software-Quellen”dieRegisterkarte”AndereSoftware”. • LöschenoderdeaktivierenSieallealtenlinuxcnc.org-Einträge(lassenSieallenicht-linuxcnc.org- Zeilenunverändert). • KlickenSieaufdieSchaltfläche”Hinzufügen”undfügenSieeineneueapt-Zeilehinzu.DieZeile wirdaufdenverschiedenenPlattformenetwasandersaussehen: Tabelle5.1:TabularoverviewonvariantsoftheOperating Systemandthecorrespondingconfigurationoftherepo- sitory.TheconfigurationcanbeperformedintheGUIof thepackagemanagerorinthefile/etc/apt/sources.list. OS / Realtime Version Repository DebianBuster-preempt deb https://linuxcnc.org buster base 2.9-uspace Debian-Knacker-RTAI deb https://linuxcnc.org buster base 2.9-rt DebianBullseye-preempt deb https://linuxcnc.org bullseye base 2.9-uspace DebianBookworm-preempt deb https://linuxcnc.org bookworm base 2.9-uspace DebianBookworm-RTAI deb https://linuxcnc.org bookworm base 2.9-rt",
+    "word_start": 0,
+    "word_end": 128,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "e6332fbd10aea7ad889f986d9a296e192c18a747e10f5422c1fdadeec5b3e857",
+    "document_name": "LinuxCNC_Getting_Started_de.pdf",
+    "page_number": 25,
+    "chunk_index": 0,
+    "text": "21 / 35 Abbildung5.1:Figurewithascreenshotoftherepositoryconfigurationofthesynapticpackagema- nager. • KlickenSieimFenster”Softwarequellen”auf”Quellehinzufügen”unddannauf”Schließen”.Wenn einFensterangezeigtwird,dasSiedarüberinformiert,dassdieInformationenüberdieverfügbare Softwareveraltetsind,klickenSieaufdieSchaltfläche”Neuladen”. 5.1.2 Upgrade auf die neue Version DaIhrComputernunweiß,woerdieneueVersionderSoftwareerhält,müssenwirsienuninstallieren. DerProzessunterscheidetsichwiederumjenachPlattform.",
+    "word_start": 0,
+    "word_end": 17,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "678c411f3dcc01be535be1b9037b4ad95bbad371c5daa5f551eec3cca3b886c4",
+    "document_name": "LinuxCNC_Getting_Started_de.pdf",
+    "page_number": 26,
+    "chunk_index": 0,
+    "text": "22 / 35 5.1.2.1 Debian Buster, Bullseye and Bookworm DebianusestheSynapticPackageManager. • ÖffnenSieSynapticgemäßdenAnweisungeninFestlegenderaptsourcesoben. • KlickenSieaufdieSchaltfläche”Neuladen”. • VerwendenSiedieSuchfunktion,umnach linuxcnc zusuchen. • DasPaketheißt„linuxcnc“fürRTAI-Kernelund„linuxcnc-uspace“fürpreempt-rt. • Clickthecheckboxtomarkthenewlinuxcncandlinuxcnc-doc-*packagesforupgrade.Thepackage managermayselectanumberofadditionalpackagestobeinstalled,tosatisfydependenciesthat thenewlinuxcncpackagehas. • Clickthe Apply button,andletyourcomputerinstallthenewpackage.Theoldlinuxcncpackage willbeautomaticallyupgradedtothenewone. 5.1.3 Ubuntu • KlickenSieaufdasSymbol”DashHome”obenlinks. • GebenSieindasFeld”Suche”denBegriff”Update”einundklickenSiedannaufdasSymbol”Up- dateManager”. • KlickenSieaufdieSchaltfläche”Prüfen”,umdieListederverfügbarenPaketeaufzurufen. • Klicken Sie auf die Schaltfläche ”Updates installieren”, um die neuen Versionen aller Pakete zu installieren. 5.2 Aktualisieren ohne Netzwerk Toupdatewithoutanetworkconnectionyouneedtodownloadthe.debtheninstallitwithdpkg.The .debscanbefoundinhttps://linuxcnc.org/dists/. Sie müssen im obigen Link nach unten gehen, um das richtige Debian Paket (.deb Datei) für Ihre Installationzufinden.ÖffnenSieeinTerminalundgebenSie”lsb_release-ic”ein,umdenVersions- BezeichnerIhresBetriebssystemszufinden. > lsb_release -ic Distributor ID: Debian Codename: bullseye PicktheOSfromthelistthenpickthemajorversionyouwantlike2.9-rtforRTAIor2.9-rtpreemptor 2.9-uspaceforpreempt-rt. Wählen Sie als Nächstes den Computertyp aus, den Sie haben: binary-amd64 für jeden 64-Bit-x86, binary-i386für32-Bit,binary-armhf(32-Bit)oderbinary-arm64(64-Bit)fürRaspberryPi. Next pick the version you want from the bottom of the list like linuxcnc-uspace_2.8.0_amd64.deb (choosethelatestbydate).Downloadthedebandcopyittoyourhomedirectory.Youcanrenamethe filetosomethingabitshorterwiththefilemanagerlike linuxcnc_2.9.2.deb thenopenaterminaland installitwiththepackagemanagerwiththiscommand: sudo dpkg -i linuxcnc_2.9.2.deb",
+    "word_start": 0,
+    "word_end": 127,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "c03150e80f2d363ff3cb50c63f9546fcf7efff61581e750d196ab94332b5b063",
+    "document_name": "LinuxCNC_Getting_Started_de.pdf",
+    "page_number": 27,
+    "chunk_index": 0,
+    "text": "23 / 35 5.3 Updating Configuration Files for 2.9 5.3.1 Stricter handling of pluggable interpreters IfyoujustrunregularG-codeandyoudon’tknowwhatapluggableinterpreteris,thenthissection doesnotaffectyou. Aseldom-usedfeatureofLinuxCNCissupportforpluggableinterpreters,controlledbytheundocu- mented [TASK]INTERPRETER INIsetting. VersionsofLinuxCNCbefore2.9.0usedtohandleanincorrect [TASK]INTERPRETER settingbyauto- maticallyfallingbacktousingthedefaultG-codeinterpreter. Since2.9.0,anincorrect [TASK]INTERPRETER valuewillcauseLinuxCNCtorefusetostartup.Fixthis conditionbydeletingthe [TASK]INTERPRETER settingfromyourINIfile,sothatLinuxCNCwilluse thedefaultG-codeinterpreter. 5.3.2 Canterp IfyoujustrunregularG-codeandyoudon’tusethe canterp pluggableinterpreter,thenthissection doesnotaffectyou. Intheextremelyunlikelyeventthatyouareusing canterp,knowthatthemodulehasmovedfrom /usr/lib/libcanterp.so to /usr/lib/linuxcnc/canterp.so, and the [TASK]INTERPRETER setting correspondinglyneedstochangefrom libcanterp.so to canterp.so. 5.4 Updating Configuration Files (for 2.9.y) Nochangesshouldbenecessarytoconfigurationfileswhenmovingfrom2.8.xto2.9.y. 5.4.1 Spindle limits in the INI Itisnowpossibletoaddsettingstothe[SPINDLE]sectionoftheINIfile MAX_FORWARD_VELOCITY=20000Themaximumspindlespeed(inrpm) MIN_FORWARD_VELOCITY=3000Theminimumspindlespeed(inrpm) MAX_REVERSE_VELOCITY=20000ThissettingwilldefaulttoMAX_FORWARD_VELOCITYifomit- ted. MIN_REVERSE_VELOCITY=3000 ̀ThissettingisequivalenttoMIN_FORWARD_VELOCITYbutfor reversespindlerotation.ItwilldefaulttotheMIN_FORWARD_VELOCITYifomitted. INCREMENT=200Setsthestepsizeforspindlespeedincrement/decrementcommands.Thiscan haveadifferentvalueforeachspindle.ThissettingiseffectivewithAXISandTouchybutnotethat somecontrolscreensmayhandlethingsdifferently. HOME_SEARCH_VELOCITY=100-Acceptedbutcurrentlydoesnothing HOME_SEQUENCE=0-Acceptedbutcurrentlydoesnothing 5.5 New HAL components 5.5.1 Non-Realtime mdromqtt-publisherpi500_vfdpmx485-testqtplasmac-cfg2prefsqtplasmac-materialsqtplasmac-plasmac2qt qtplasmac-setupsim-torchsvd-ps_vfd",
+    "word_start": 0,
+    "word_end": 85,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "352bd36c40a1fef34d3f620178c33794e1a7edf3d45a66238af90c4866d4058b",
+    "document_name": "LinuxCNC_Getting_Started_de.pdf",
+    "page_number": 28,
+    "chunk_index": 0,
+    "text": "24 / 35 5.5.2 Echtzeit anglejog div2 enum filter_kalman flipflop hal_parport homecomp limit_axis mesa_uart millturn sca- led_s32_sumstofton 5.6 New Drivers A framework for controlling ModBus devices using the serial ports on many Mesa cards has been introduced.http://linuxcnc.org/docs/2.9/html/drivers/mesa_modbus.html AnewGPIOdriverforanyGPIOwhichissupportedbythegpiodlibraryisnowincluded:http://linuxcnc.org/- docs/2.9/html/drivers/hal_gpio.html",
+    "word_start": 0,
+    "word_end": 39,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "6d3856e47cd914f994f37de274e8c91af6b088970a912300d1a66f50c793872b",
+    "document_name": "LinuxCNC_Getting_Started_de.pdf",
+    "page_number": 29,
+    "chunk_index": 0,
+    "text": "25 / 35 Kapitel 6 Glossar EineAuflistungvonBegriffenundderenBedeutung.EinigeBegriffehabeneineallgemeineBedeutung undmehrerezusätzlicheBedeutungenfürBenutzer,InstallateureundEntwickler. Acme-Schraube Atypeoflead-screwthatusesanAcmethreadform.Acmethreadshavesomewhatlowerfriction andwearthansimpletriangularthreads,butball-screwsareloweryet.Mostmanualmachine toolsuseacmelead-screws. Achse Oneofthecomputercontrolledmovablepartsofthemachine.Foratypicalverticalmill,thetable istheXaxis,thesaddleistheYaxis,andthequillorkneeistheZaxis.Angularaxeslikerotary tablesarereferredtoasA,B,andC.AdditionallinearaxesrelativetothetoolarecalledU,V, andWrespectively. AXIS(GUI) OneoftheGraphicalUserInterfacesavailabletousersofLinuxCNC.Itfeaturesthemodernuse ofmenusandmousebuttonswhileautomatingandhidingsomeofthemoretraditionalLinuxCNC controls.Itistheonlyopen-sourceinterfacethatdisplaystheentiretoolpathassoonasafileis opened. GMOCCAPY (GUI) AGraphicalUserInterfacesavailabletousersofLinuxCNC.Itfeaturestheuseandfeelofan industrialcontrolandcanbeusedwithtouchscreen,mouseandkeyboard.Itsupportembedded tabsandhaldrivenusermessages,itoffersalotofhalbeenstobecontrolledwithhardware. GMOCCAPYishighlycustomizable. Umkehrspiel Theamountof”play”orlostmotionthatoccurswhendirectionisreversedinaleadscrew.or othermechanicalmotiondrivingsystem.Itcanresultfromnutsthatarelooseonleadscrews, slippageinbelts,cableslack,”wind-up”inrotarycouplings,andotherplaceswherethemecha- nical system is not ”tight”. Backlash will result in inaccurate motion, or in the case of motion causedbyexternalforces(thinkcuttingtoolpullingontheworkpiece)theresultcanbebroken cuttingtools.Thiscanhappenbecauseofthesuddenincreaseinchiploadonthecutterasthe workpieceispulledacrossthebacklashdistancebythecuttingtool. Umkehrspiel-Kompensation Anytechniquethatattemptstoreducetheeffectofbacklashwithoutactuallyremovingitfrom themechanicalsystem.Thisistypicallydoneinsoftwareinthecontroller.Thiscancorrectthe finalrestingplaceofthepartinmotionbutfailstosolveproblemsrelatedtodirectionchanges while in motion (think circular interpolation) and motion that is caused when external forces (thinkcuttingtoolpullingontheworkpiece)arethesourceofthemotion.",
+    "word_start": 0,
+    "word_end": 71,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "06f8d00922372bb31d6c1a1e44c6ff0b80884311752d40b5454fdad836c1deee",
+    "document_name": "LinuxCNC_Getting_Started_de.pdf",
+    "page_number": 30,
+    "chunk_index": 0,
+    "text": "26 / 35 Kugelumlaufspindel Atypeoflead-screwthatusessmallhardenedsteelballsbetweenthenutandscrewtoreduce friction.Ball-screwshaveverylowfrictionandbacklash,butareusuallyquiteexpensive. Kugelmutter Aspecialnutdesignedforusewithaball-screw.Itcontainsaninternalpassagetore-circulate theballsfromoneendofthescrewtotheother. CNC ComputerNumericalControl.Thegeneraltermusedtorefertocomputercontrolofmachinery. Insteadofahumanoperatorturningcrankstomoveacuttingtool,CNCusesacomputerand motorstomovethetool,basedonapartprogram. Comp Atoolusedtobuild,compileandinstallLinuxCNCHALcomponents. Konfiguration(n) EinVerzeichnis,daseineReihevonKonfigurationsdateienenthält.BenutzerdefinierteKonfigu- rationensindinderRegelindenBenutzerhome/linuxcnc/configsVerzeichnisgespeichert.Diese DateienenthaltenLinuxCNC’straditionelleINI-DateiundHAL-Dateien.EineKonfigurationkann auchmehrereallgemeineDateienenthalten,dieWerkzeuge,ParameterundNML-Verbindungen beschreiben. Konfiguration(v) DieAufgabe,LinuxCNCsoeinzustellen,dassesmitderHardwareeinerWerkzeugmaschineüber- einstimmt. Koordinatenmessmaschine ACoordinateMeasuringMachineisusedtomakemanyaccuratemeasurementsonparts.These machinescanbeusedtocreateCADdataforpartswherenodrawingscanbefound,whenahand- madeprototypeneedstobedigitizedformoldmaking,ortochecktheaccuracyofmachinedor moldedparts. Anzeigeeinheiten Thelinearandangularunitsusedforonscreendisplay. DRO ADigitalReadOutisasystemofposition-measuringdevicesattachedtotheslidesofamachi- netool,whichareconnectedtoanumericdisplayshowingthecurrentlocationofthetoolwith respecttosomereferenceposition.DROsareverypopularonhand-operatedmachinetoolsbe- causetheymeasurethetruetoolpositionwithoutbacklash,evenifthemachinehasveryloose Acmescrews.SomeDROsuselinearquadratureencoderstopickuppositioninformationfrom themachine,andsomeusemethodssimilartoaresolverwhichkeepsrollingover. EDM EDMisamethodofremovingmetalinhardordifficulttomachineortoughmetals,orwhere rotating tools would not be able to produce the desired shape in a cost-effective manner. An excellentexampleisrectangularpunchdies,wheresharpinternalcornersaredesired.Milling operationscannotgivesharpinternalcornerswithfinitediametertools.A wire EDMmachine canmakeinternalcornerswitharadiusonlyslightlylargerthanthewire’sradius.A sinker EDM canmakeinternalcornerswitharadiusonlyslightlylargerthantheradiusonthecornerofthe sinkingelectrode. EMC TheEnhancedMachineController.InitiallyaNISTproject.RenamedtoLinuxCNCin2012. EMCIO ThemodulewithinLinuxCNCthathandlesgeneralpurposeI/O,unrelatedtotheactualmotion oftheaxes.",
+    "word_start": 0,
+    "word_end": 70,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "cc95ec229446164b0351689632263dc6fdd230be3f82bdbfa11c29f2c2f5493a",
+    "document_name": "LinuxCNC_Getting_Started_de.pdf",
+    "page_number": 31,
+    "chunk_index": 0,
+    "text": "27 / 35 EMCMOT The module within LinuxCNC that handles the actual motion of the cutting tool. It runs as a real-timeprogramanddirectlycontrolsthemotors. Encoder Adevicetomeasureposition.Usuallyamechanical-opticaldevice,whichoutputsaquadrature signal.Thesignalcanbecountedbyspecialhardware,ordirectlybytheparportwithLinuxCNC. Vorschub Relativelyslow,controlledmotionofthetoolusedwhenmakingacut. Vorschubgeschwindigkeit Thespeedatwhichacuttingmotionoccurs.InautoorMDImode,feedrateiscommandedusing anFword.F10wouldmeantenmachineunitsperminute. Rückmeldung Amethod(e.g.,quadratureencodersignals)bywhichLinuxCNCreceivesinformationaboutthe positionofmotors. Vorschubgeschwindigkeit-Anpassung (engl. override) Amanual,operatorcontrolledchangeintherateatwhichthetoolmoveswhilecutting.Often usedtoallowtheoperatortoadjustfortoolsthatarealittledull,oranythingelsethatrequires thefeedratetobe”tweaked”. Gleitkommazahl EineZahl,dieeinenDezimalpunkthat,bsw.12.3.InHALwirdsie(engl.)alsFloatbezeichnet. G-Code The generic term used to refer to the most common part programming language. There are severaldialectsofG-code,LinuxCNCusesRS274/NGC. GUI GraphicalUserInterface. Allgemeines EineArtvonSchnittstellezurKommunikationzwischeneinemComputerundeinemMen- schen(indenmeistenFällen)überdieManipulationvonSymbolenundanderenElementen (Widgets)aufeinemComputerbildschirm. LinuxCNC EineAnwendung,diedemMaschinenbedienereinengrafischenBildschirmpräsentiertzur BedienungderMaschineunddesSteuerungsprogramms. HAL HardwareAbstractionLayer.Atthehighestlevel,itissimplyawaytoallowanumberofbuilding blocks to be loaded and interconnected to assemble a complex system. Many of the building blocksaredriversforhardwaredevices.However,HALcandomorethanjustconfigurehardware drivers. Pos1 Aspecificlocationinthemachine’sworkenvelopethatisusedtomakesurethecomputerand theactualmachinebothagreeonthetoolposition. INI-Datei AtextfilethatcontainsmostoftheinformationthatconfiguresLinuxCNCforaparticularma- chine. Instanz Onecanhaveaninstanceofaclassoraparticularobject.Theinstanceistheactualobjectcreated atruntime.Inprogrammerjargon,the”Lassie”objectisaninstanceofthe”Dog”class. Gelenk-Koordinaten Thesespecifytheanglesbetweentheindividualjointsofthemachine.SeealsoKinematics",
+    "word_start": 0,
+    "word_end": 97,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "4d3a437e12526c3e7ad00add7f6a54f107f2adaa2217ac175c651e078fcd6a79",
+    "document_name": "LinuxCNC_Getting_Started_de.pdf",
+    "page_number": 32,
+    "chunk_index": 0,
+    "text": "28 / 35 Jog (manuelle Bewegung) Manuallymovinganaxisofamachine.Joggingeithermovestheaxisafixedamountforeach key-press,ormovestheaxisataconstantspeedaslongasyouholddownthekey.Inmanual mode,jogspeedcanbesetfromthegraphicalinterface. Kernel-Space Code running inside the kernel, as opposed to code running in userspace. Some realtime sys- tems(likeRTAI)runrealtimecodeinthekernelandnon-realtimecodeinuserspace,whileother realtimesystems(likePreempt-RT)runbothrealtimeandnon-realtimecodeinuserspace. Kinematik Thepositionrelationshipbetweenworldcoordinatesandjointcoordinatesofamachine.There aretwotypesofkinematics.Forwardkinematicsisusedtocalculateworldcoordinatesfromjoint coordinates.Inversekinematicsisusedforexactlytheoppositepurpose.Notethatkinematics doesnottakeintoaccount,theforces,momentsetc.onthemachine.Itisforpositioningonly. Leitspindel Anscrewthatisrotatedbyamotortomoveatableorotherpartofamachine.Lead-screwsare usually either ball-screws or acme screws, although conventional triangular threaded screws maybeusedwhereaccuracyandlonglifearenotasimportantaslowcost. Maschineneinheiten Thelinearandangularunitsusedformachineconfiguration.Theseunitsarespecifiedandused intheINIfile.HALpinsandparametersarealsogenerallyinmachineunits. MDI Manual Data Input. This is a mode of operation where the controller executes single lines of G-codeastheyaretypedbytheoperator. NIST NationalInstituteofStandardsandTechnology.AnagencyoftheDepartmentofCommercein theUnitedStates. NML Neutral Message Language provides a mechanism for handling multiple types of messages in thesamebufferaswellassimplifyingtheinterfaceforencodinganddecodingbuffersinneutral formatandtheconfigurationmechanism. Versätze Anarbitraryamount,addedtothevalueofsomethingtomakeitequaltosomedesiredvalue. Forexample,G-codeprogramsareoftenwrittenaroundsomeconvenientpoint,suchasX0,Y0. FixtureoffsetscanbeusedtoshifttheactualexecutionpointofthatG-codeprogramtoproperly fitthetruelocationoftheviceandjaws.Tooloffsetscanbeusedtoshiftthe”uncorrected”length ofatooltoequalthattool’sactuallength. Werkstück Programm A description of a part, in a language that the controller can understand. For LinuxCNC, that languageisRS-274/NGC,commonlyknownasG-code. Programm-Einheiten Thelinearandangularunitsusedinapartprogram.Thelinearprogramunitsdonothaveto bethesameasthelinearmachineunits.SeeG20andG21formoreinformation.Theangular programunitsarealwaysmeasuredindegrees. Python General-purpose, very high-level programming language. Used in LinuxCNC for the Axis GUI, theStepConfconfigurationtool,andseveralG-codeprogrammingscripts. Schnell Fast,possiblylessprecisemotionofthetool,commonlyusedtomovebetweencuts.Ifthetool meetstheworkpieceorthefixturingduringarapid,itisprobablyabadthing!",
+    "word_start": 0,
+    "word_end": 132,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "4f69bc19f1a4c4734f1f6a7afd13ec455a58baa7ce2d88822aeea59323dd6c5f",
+    "document_name": "LinuxCNC_Getting_Started_de.pdf",
+    "page_number": 33,
+    "chunk_index": 0,
+    "text": "29 / 35 Schnellauf-Geschwindigkeit Thespeedatwhicharapidmotionoccurs.InautoorMDImode,rapidrateisusuallythemaximum speedofthemachine.ItisoftendesirabletolimittherapidratewhentestingaG-codeprogram forthefirsttime. Echtzeit Softwarethatisintendedtomeetverystricttimingdeadlines.OnLinux,inordertomeetthese requirementsitisnecessarytoinstallarealtimekernelsuchasRTAIorPreempt-RT,andbuild theLinuxCNCsoftwaretoruninthespecialreal-timeenvironment.Realtimesoftwarecanrun inthekernelorinuserspace,dependingonthefacilitiesofferedbythesystem. RTAI RealTimeApplicationInterface,seehttps://www.rtai.org/,thereal-timeextensionsforLinuxthat LinuxCNCcanusetoachievereal-timeperformance. RTLINUX Seehttps://en.wikipedia.org/wiki/RTLinux,anolderreal-timeextensionforLinuxthatLinuxCNC usedtousetoachievereal-timeperformance.Obsolete,replacedbyRTAI. RTAPI A portable interface to real-time operating systems including RTAI and POSIX pthreads with realtimeextensions. RS-274/NGC TheformalnameforthelanguageusedbyLinuxCNCpartprograms. Servomotor Generally,anymotorthatisusedwitherror-sensingfeedbacktocorrectthepositionofanac- tuator.Also,amotorwhichisspecially-designedtoprovideimprovedperformanceinsuchappli- cations. Servo Loop Acontrolloopusedtocontrolpositionorvelocityofanmotorequippedwithafeedbackdevice. Ganze Zahl mit Vorzeichen Awholenumberthatcanhaveapositiveornegativesign.InHALitisknownass32.(Asigned 32-bitintegerhasausablerangeof-2,147,483,647to+2,147,483,647.) Spindel Thepartofamachinetoolthatspinstodothecutting.Onamillordrill,thespindleholdsthe cuttingtool.Onalathe,thespindleholdstheworkpiece. Spindeldrehzahl-Anpassung Einemanuelle,vomBedienergesteuerteÄnderungderGeschwindigkeit,mitdersichdasWerk- zeugwährenddesSchneidensdreht.Oftverwendet,umdemBedienerzuermöglichen,fürRatter verursachtdurchdiecutter’sZähneanzupassen.SpindeldrehzahlOverridesetztvoraus,dassdie LinuxCNC-Softwaredafürkonfiguriertwurde,dieSpindeldrehzahlzusteuern. StepConf EinLinuxCNCKonfigurations-Assistent.EsistinderLage,vieleSchritt-und-RichtungBewegung BefehlbasierteMaschinenzubehandeln.ErschreibteinevollständigeKonfiguration,nachdem der Benutzer ein paar Fragen über den Computer und die LinuxCNC-ausführenden Maschine beantwortethat. Schrittmotor Atypeofmotorthatturnsinfixedsteps.Bycountingsteps,itispossibletodeterminehowfar themotorhasturned.Iftheloadexceedsthetorquecapabilityofthemotor,itwillskiponeor moresteps,causingpositionerrors. TASK (engl. für Aufgabe, auch Name des entsprechenden LinuxCNC Moduls) ThemodulewithinLinuxCNCthatcoordinatestheoverallexecutionandinterpretsthepartpro- gram.",
+    "word_start": 0,
+    "word_end": 88,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "99d936da5013a21af812853cdf09f4130fe0e6a3538718f3db83e396aad7b62a",
+    "document_name": "LinuxCNC_Getting_Started_de.pdf",
+    "page_number": 34,
+    "chunk_index": 0,
+    "text": "30 / 35 Tcl/Tk A scripting language and graphical widget toolkit with which several of LinuxCNCs GUIs and selectionwizardswerewritten. Traverse Bewegung Amoveinastraightlinefromthestartpointtotheendpoint. Einheiten See”MachineUnits”,”DisplayUnits”,or”ProgramUnits”. Ganzzahl ohne Vorzeichen Awholenumberthathasnosign.InHALitisknownasu32.(Anunsigned32-bitintegerhasa usablerangeofzeroto4,294,967,296.) Weltkoordinaten Thisistheabsoluteframeofreference.Itgivescoordinatesintermsofafixedreferenceframe thatisattachedtosomepoint(generallythebase)ofthemachinetool.",
+    "word_start": 0,
+    "word_end": 32,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "ff8a6020507c33da0273c44dae365ec2c9a75117d2d6de6ba5f0ca659ebd15ee",
+    "document_name": "LinuxCNC_Getting_Started_de.pdf",
+    "page_number": 35,
+    "chunk_index": 0,
+    "text": "31 / 35 Kapitel 7 Juristischer Abschnitt DieÜbersetzungendieserDateiimQuellbaumsindnichtrechtsverbindlich. 7.1 Copyright-Bedingungen Copyright (c) 2000-2022 LinuxCNC.org EswirddieErlaubniserteilt,diesesDokumentunterdenBedingungenderGNUFreeDocumentation License,Version1.1odereinerspäterenVersion,dievonderFreeSoftwareFoundationveröffentlicht wurde, zu kopieren, zu verbreiten und/oder zu verändern; ohne unveränderliche Abschnitte, ohne TexteaufderVorderseiteundohneTexteaufderRückseitedesUmschlags.EineKopiederLizenzist indemAbschnitt”GNUFreeDocumentationLicense”enthalten. 7.2 GNU Free Documentation License GNU Free Documentation License Version 1.1, March 2000 Copyright©2000FreeSoftwareFoundation,Inc.51FranklinStreet,FifthFloor,Boston,MA02110- 1301USA.Esistjedermanngestattet,wortwörtlicheKopiendiesesLizenzdokumentszukopierenund zuverbreiten,aberesistnichterlaubt,eszuverändern. 0. PREAMBLE DerZweckdieserLizenzistes,einHandbuch,einLehrbuchodereinanderesschriftlichesDokument ”frei”imSinnevonFreiheitzumachen:jedemdieeffektiveFreiheitzusichern,eszukopierenund weiterzugeben,mitoderohneModifikation,entwederkommerziellodernicht-kommerziell.Inzweiter LiniebewahrtdieseLizenzdemAutorunddemHerausgebereineMöglichkeit,Anerkennungfürihre Arbeitzuerhalten,währendsienichtfürdievonanderenvorgenommenenÄnderungenverantwortlich gemachtwerden. DieseLizenzisteineArt”Copyleft”,wasbedeutet,dassabgeleiteteWerkedesDokumentsselbstim gleichenSinnefreiseinmüssen.SieergänztdieGNUGeneralPublicLicense,dieeineCopyleft-Lizenz fürfreieSoftwareist. WirhabendieseLizenzentworfen,umsiefürHandbücherfürfreieSoftwarezuverwenden,weilfreie SoftwarefreieDokumentationbraucht:einfreiesProgrammsolltemitHandbücherngeliefertwerden, welche die gleichen Freiheiten bieten wie die Software. Aber diese Lizenz ist nicht auf Software- Handbücherbeschränkt;siekannfürjedestextlicheWerkverwendetwerden,unabhängigvomThema oder ob es als gedrucktes Buch veröffentlicht wird. Wir empfehlen diese Lizenz in erster Linie für Werke,derenZweckdieAnleitungoderdasNachschlagenist.",
+    "word_start": 0,
+    "word_end": 92,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "adf61b4be5b0d786ef812805fa2f16ebd2bf178b612e60d819878bb54c33397c",
+    "document_name": "LinuxCNC_Getting_Started_de.pdf",
+    "page_number": 36,
+    "chunk_index": 0,
+    "text": "32 / 35 1. APPLICABILITY AND DEFINITIONS DieseLizenzgiltfürjedesHandbuchoderandereWerk,daseinenHinweisdesUrheberrechtsinhabers enthält,derbesagt,dassesunterdenBedingungendieserLizenzverbreitetwerdendarf.Das”Doku- ment”,unten,beziehtsichaufeinsolchesHandbuchoderWerk.JedesMitgliedderÖffentlichkeitist einLizenznehmerundwirdals”Sie”angesprochen. Eine ”modifizierte Version” des Dokuments ist jedes Werk, welches das Dokument oder einen Teil davonenthält,entwederwortwörtlichkopiertodermitÄnderungenund/oderineineandereSprache übersetzt. Ein”sekundärerAbschnitt”isteinbenannterAnhangodereinvordererAbschnittdesDokuments,der sichausschließlichmitderBeziehungderHerausgeberoderAutorendesDokumentszumGesamt- themadesDokuments(oderzuverwandtenThemen)befasstundnichtsenthält,wasdirektindieses Gesamtthemafallenkönnte.(WenndasDokumentzumBeispielteilweiseeinLehrbuchderMathema- tikist,darfeinsekundärerAbschnittkeineMathematikerklären).DieBeziehungkönnteeineFrage deshistorischenZusammenhangsmitdemThemaodermitverwandtenThemenoderderrechtlichen, kommerziellen,philosophischen,ethischenoderpolitischenPositiondazusein. DieunveränderlichenAbschnitte”sindbestimmtesekundäreAbschnitte,derenTitelinderMitteilung, diebesagt,dassdasDokumentunterdieserLizenzfreigegebenist,alsdiederunveränderlichenAb- schnittebezeichnetwerden. Die ”Covertexte” sind bestimmte kurze Textpassagen, die als Front-Cover-Texte oder Back-Cover- TexteindemHinweisaufgeführtsind,derbesagt,dassdasDokumentunterdieserLizenzfreigegeben ist. Eine”transparente”KopiedesDokumentsisteinemaschinenlesbareKopie,dieineinemFormatdar- gestelltwird,dessenSpezifikationderAllgemeinheitzurVerfügungsteht,dessenInhaltdirektund unkompliziertmitallgemeinenTexteditorenoder(fürBilder,dieausPixelnbestehen)mitallgemei- nenMalprogrammenoder(fürZeichnungen)miteinemweitverbreitetenZeichnungseditorbetrach- tetundbearbeitetwerdenkann,unddiefürdieEingabeinTextformatiereroderfürdieautomatische Übersetzungin eine Vielzahlvon Formatengeeignet ist, die für die Eingabein Textformatiererge- eignet sind. Eine Kopie, die in einem ansonsten transparenten Dateiformat erstellt wurde, dessen Markupsogestaltetwurde,dasseinenachträglicheÄnderungdurchLeservereiteltodererschwert wird,istnichttransparent.EineKopie,dienicht”Transparent”ist,wirdals”Opak”bezeichnet. Geeignete Formate für transparente Kopien sind z. B. ASCII ohne Markup, Texinfo-Eingabeformat, LaTeX-Eingabeformat,SGMLoderXMLmiteineröffentlichzugänglichenDTDundstandardkonfor- meseinfachesHTML,dasfürdieBearbeitungdurchdenMenschenausgelegtist.Zudenundurch- sichtigenFormatengehörenPostScript,PDF,proprietäreFormate,dienurvonproprietärenTextver- arbeitungsprogrammengelesenundbearbeitetwerdenkönnen,SGMLoderXML,fürdieeineDTD und/oderdieVerarbeitungswerkzeugenichtallgemeinverfügbarsind,unddasmaschinellerzeugte HTML,dasvoneinigenTextverarbeitungsprogrammennurzuAusgabezweckenerzeugtwird. Die”Titelseite”bedeutetbeieinemgedrucktenBuchdieTitelseiteselbstsowiedieFolgeseiten,die benötigtwerden,umdasMaterial,dasnachdieserLizenzaufderTitelseiteerscheinensoll,lesbarzu halten.FürWerkeinFormaten,diekeinTitelblattalssolcheshaben,bedeutet”Titelblatt”denTextin derNähedesauffälligstenErscheinensdesWerktitels,derdemBeginndesTextesvorausgeht. 2. VERBATIM COPYING SiedürfendasDokumentinjedembeliebigenMediumkopierenundverbreiten,seieskommerziell oder nicht kommerziell, vorausgesetzt, dass diese Lizenz, die Urheberrechtsvermerke und der Li- zenzvermerk, der besagt, dass diese Lizenz für das Dokument gilt, in allen Kopien wiedergegeben werden,unddassSiekeineweiterenBedingungenzudenendieserLizenzhinzufügen.Siedürfenkei- netechnischenMaßnahmenanwenden,umdasLesenoderweitereKopierendervonIhnenerstellten oder verbreiteten Kopien zu behindern oder zu kontrollieren. Sie dürfen jedoch eine Vergütung im Austausch für Kopien annehmen. Wenn Sie eine ausreichend große Anzahl von Kopien verbreiten, müssenSieauchdieBedingungeninAbschnitt3einhalten. SiekönnenauchKopienunterdenobengenanntenBedingungenausleihenundöffentlichausstellen.",
+    "word_start": 0,
+    "word_end": 163,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "fd1fc172f8112a3d11e0b452a45406c3b7f4275f4eb594d73780d798ffa1ae0f",
+    "document_name": "LinuxCNC_Getting_Started_de.pdf",
+    "page_number": 37,
+    "chunk_index": 0,
+    "text": "33 / 35 3. COPYING IN QUANTITY WennSiemehrals100gedruckteExemplaredesDokumentsveröffentlichenundderLizenzhinweis desDokumentsUmschlagtexteverlangt,müssenSiedieExemplareinUmschlägeeinlegen,diedeut- lich und lesbar alle diese Umschlagtexte enthalten: Vorderseitentexte auf dem vorderen Umschlag undRückseitentexteaufdemhinterenUmschlag.AufbeidenUmschlägenmüssenSieaußerdemdeut- lichundleserlichalsVerlegerdieserExemplareausgewiesensein.DervordereUmschlagmussden vollständigenTitelenthalten,wobeialleWörterdesTitelsgleichmäßighervorgehobenundsichtbar seinmüssen.SiekönnendieUmschlägezusätzlichmitanderemMaterialversehen.KopienmitÄnde- rungen,diesichaufdieUmschlägebeschränken,könnenalswortgetreueKopienbehandeltwerden, solangederTiteldesDokumentserhaltenbleibtunddieseBedingungenerfülltsind. Iftherequiredtextsforeithercoveraretoovoluminoustofitlegibly,youshouldputthefirstones listed(asmanyasfitreasonably)ontheactualcover,andcontinuetherestontoadjacentpages. IfyoupublishordistributeOpaquecopiesoftheDocumentnumberingmorethan100,youmusteit- herincludeamachine-readableTransparentcopyalongwitheachOpaquecopy,orstateinorwith eachOpaquecopyapublicly-accessiblecomputer-networklocationcontainingacompleteTranspa- rentcopyoftheDocument,freeofaddedmaterial,whichthegeneralnetwork-usingpublichasaccess todownloadanonymouslyatnochargeusingpublic-standardnetworkprotocols.Ifyouusethelat- teroption,youmusttakereasonablyprudentsteps,whenyoubegindistributionofOpaquecopiesin quantity,toensurethatthisTransparentcopywillremainthusaccessibleatthestatedlocationuntil atleastoneyearafterthelasttimeyoudistributeanOpaquecopy(directlyorthroughyouragents orretailers)ofthateditiontothepublic. Itisrequested,butnotrequired,thatyoucontacttheauthorsoftheDocumentwellbeforeredistri- butinganylargenumberofcopies,togivethemachancetoprovideyouwithanupdatedversionof theDocument. 4. MODIFICATIONS You may copy and distribute a Modified Version of the Document under the conditions of sections 2 and 3 above, provided that you release the Modified Version under precisely this License, with theModifiedVersionfillingtheroleoftheDocument,thuslicensingdistributionandmodificationof theModifiedVersiontowhoeverpossessesacopyofit.Inaddition,youmustdothesethingsinthe ModifiedVersion: A. VerwendenSieaufderTitelseite(undaufdenUmschlägen,fallsvorhanden)einenTitel,dersich vondemdesDokumentsundvondenenfrühererVersionenunterscheidet(die,fallseswelche gab,imAbschnitt”Historie”desDokumentsaufgeführtseinsollten).SiekönnendenselbenTitel wieeinefrühereVersionverwenden,wennderursprünglicheHerausgeberdieserVersionseine Zustimmunggibt.B.FührenSieaufderTitelseitealsAutoreneineodermehrerePersonenoder Organisationen auf, die für die Urheberschaft der Änderungen in der geänderten Version ver- antwortlichsind,zusammenmitmindestensfünfderHauptautorendesDokuments(alleseine Hauptautoren, wenn es weniger als fünf hat). C. Geben Sie auf der Titelseite den Namen des HerausgebersdergeändertenVersionalsHerausgeberan.D.BehaltenSiealleUrheberrechts- vermerkedesDokumentsbei.E.FügenSieeinenangemessenenUrheberrechtsvermerkfürIhre Änderungen neben den anderen Urheberrechtsvermerken ein. F. Fügen Sie unmittelbar nach denUrheberrechtsvermerkeneinenLizenzhinweisein,welcherderÖffentlichkeitdieErlaubnis gibt,diemodifizierteVersionunterdenBedingungendieserLizenzzubenutzen,undzwarinder Form,dieimAnhanguntengezeigtwird.G.BehaltenSieindiesemLizenzhinweisdievollständi- genListenderunveränderlichenAbschnitteunddererforderlichenUmschlagtextebei,dieimLi- zenzhinweisdesDokumentsangegebensind.H.FügenSieeineunveränderteKopiedieserLizenz bei.I.BehaltenSiedenAbschnittmitdemTitelGeschichte”undseinenTitelbeiundfügenSie ihmeinenPunkthinzu,dermindestensdenTitel,dasJahr,dieneuenAutorenunddenHerausge- berdermodifiziertenVersionangibt,wieaufderTitelseiteangegeben.WenneskeinenAbschnitt mitdemTitel”Geschichte”indemDokumentgibt,erstellenSieeinen,derdenTitel,dasJahr, dieAutorenunddenHerausgeberdesDokumentsangibt,wieaufderTitelseiteangegeben,und fügenSiedanneinenPunkthinzu,derdiegeänderteVersionbeschreibt,wieimvorherigenSatz angegeben.J.BewahrenSiedenimDokumentangegebenenNetzwerkstandort,fallsvorhanden,",
+    "word_start": 0,
+    "word_end": 139,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "480d8c8f5b1784c23f38937f8cea59a1deae1c4b568bbddfd24754283ae68bb4",
+    "document_name": "LinuxCNC_Getting_Started_de.pdf",
+    "page_number": 38,
+    "chunk_index": 0,
+    "text": "34 / 35 fürdenöffentlichenZugangzueinertransparentenKopiedesDokumentsauf,undebensodieim DokumentangegebenenNetzwerkstandortefürfrühereVersionen,aufdenenesbasierte.Diese könnenimAbschnitt”Historie”abgelegtwerden.SiekönneneineNetzwerkadressefüreinWerk weglassen,dasmindestensvierJahrevordemDokumentselbstveröffentlichtwurde,oderwenn derursprünglicheHerausgeberderVersion,aufdieessichbezieht,dieErlaubnisgibt.K.Inje- demAbschnitt,dermit”Danksagungen”oder”Widmungen”betiteltist,bewahrenSiedenTitel desAbschnitts,undbewahrenSieindemAbschnittdengesamtenInhaltundTonderDanksa- gungenund/oderWidmungen,diedarinenthaltensind.L.BewahrenSiealleunveränderlichen AbschnittedesDokuments,unverändertinihremTextundinihrenTiteln.Abschnittsnummern oderdasÄquivalentwerdennichtalsTeilderAbschnittstitelbetrachtet.M.StreichenSiejeden AbschnittmitderÜberschrift”Vermerke”.EinsolcherAbschnittdarfnichtindiegeänderteFas- sungaufgenommenwerden.N.VorhandeneAbschnittedürfennichtin”Vermerke”umbenannt werdenoderimTitelmiteinemunveränderlichenAbschnittkollidieren. IftheModifiedVersionincludesnewfront-mattersectionsorappendicesthatqualifyasSecondary SectionsandcontainnomaterialcopiedfromtheDocument,youmayatyouroptiondesignatesome orallofthesesectionsasinvariant.Todothis,addtheirtitlestothelistofInvariantSectionsinthe ModifiedVersion’slicensenotice.Thesetitlesmustbedistinctfromanyothersectiontitles. You may add a section entitled ”Endorsements”, provided it contains nothing but endorsements of yourModifiedVersionbyvariousparties—forexample,statementsofpeerrevieworthatthetexthas beenapprovedbyanorganizationastheauthoritativedefinitionofastandard. YoumayaddapassageofuptofivewordsasaFront-CoverText,andapassageofupto25wordsas aBack-CoverText,totheendofthelistofCoverTextsintheModifiedVersion.Onlyonepassageof Front-CoverTextandoneofBack-CoverTextmaybeaddedby(orthrougharrangementsmadeby) anyoneentity.IftheDocumentalreadyincludesacovertextforthesamecover,previouslyaddedby youorbyarrangementmadebythesameentityyouareactingonbehalfof,youmaynotaddanother; butyoumayreplacetheoldone,onexplicitpermissionfromthepreviouspublisherthataddedthe oldone. Theauthor(s)andpublisher(s)oftheDocumentdonotbythisLicensegivepermissiontousetheir namesforpublicityforortoassertorimplyendorsementofanyModifiedVersion. 5. COMBINING DOCUMENTS YoumaycombinetheDocumentwithotherdocumentsreleasedunderthisLicense,undertheterms definedinsection4aboveformodifiedversions,providedthatyouincludeinthecombinationallofthe InvariantSectionsofalloftheoriginaldocuments,unmodified,andlistthemallasInvariantSections ofyourcombinedworkinitslicensenotice. ThecombinedworkneedonlycontainonecopyofthisLicense,andmultipleidenticalInvariantSec- tionsmaybereplacedwithasinglecopy.IftherearemultipleInvariantSectionswiththesamename butdifferentcontents,makethetitleofeachsuchsectionuniquebyaddingattheendofit,inparen- theses,thenameoftheoriginalauthororpublisherofthatsectionifknown,orelseauniquenumber. MakethesameadjustmenttothesectiontitlesinthelistofInvariantSectionsinthelicensenoticeof thecombinedwork. In the combination, you must combine any sections entitled ”History” in the various original docu- ments,formingonesectionentitled”History”;likewisecombineanysectionsentitled”Acknowledge- ments”,andanysectionsentitled”Dedications”.Youmustdeleteallsectionsentitled”Endorsements.” 6. COLLECTIONS OF DOCUMENTS YoumaymakeacollectionconsistingoftheDocumentandotherdocumentsreleasedunderthisLicen- se,andreplacetheindividualcopiesofthisLicenseinthevariousdocumentswithasinglecopythat isincludedinthecollection,providedthatyoufollowtherulesofthisLicenseforverbatimcopyingof eachofthedocumentsinallotherrespects. You may extract a single document from such a collection, and distribute it individually under this License,providedyouinsertacopyofthisLicenseintotheextracteddocument,andfollowthisLicense inallotherrespectsregardingverbatimcopyingofthatdocument.",
+    "word_start": 0,
+    "word_end": 101,
+    "strategy": "fixed"
+  },
+  {
+    "chunk_id": "519b7ec49e904dff946eab276eefaa2ded52b5600c557437cc4330fd78f9804e",
+    "document_name": "LinuxCNC_Getting_Started_de.pdf",
+    "page_number": 39,
+    "chunk_index": 0,
+    "text": "35 / 35 7. AGGREGATION WITH INDEPENDENT WORKS AcompilationoftheDocumentoritsderivativeswithotherseparateandindependentdocumentsor works,inoronavolumeofastorageordistributionmedium,doesnotasawholecountasaModified VersionoftheDocument,providednocompilationcopyrightisclaimedforthecompilation.Sucha compilationiscalledan”aggregate”,andthisLicensedoesnotapplytotheotherself-containedworks thuscompiledwiththeDocument,onaccountoftheirbeingthuscompiled,iftheyarenotthemselves derivativeworksoftheDocument. If the Cover Text requirement of section 3 is applicable to these copies of the Document, then if theDocumentislessthanonequarteroftheentireaggregate,theDocument’sCoverTextsmaybe placedoncoversthatsurroundonlytheDocumentwithintheaggregate.Otherwisetheymustappear oncoversaroundthewholeaggregate. 8. TRANSLATION Translationisconsideredakindofmodification,soyoumaydistributetranslationsoftheDocument underthetermsofsection4.ReplacingInvariantSectionswithtranslationsrequiresspecialpermis- sionfromtheircopyrightholders,butyoumayincludetranslationsofsomeorallInvariantSectionsin additiontotheoriginalversionsoftheseInvariantSections.YoumayincludeatranslationofthisLicen- seprovidedthatyoualsoincludetheoriginalEnglishversionofthisLicense.Incaseofadisagreement betweenthetranslationandtheoriginalEnglishversionofthisLicense,theoriginalEnglishversion willprevail. 9. TERMINATION You may not copy, modify, sublicense, or distribute the Document except as expressly provided for underthisLicense.Anyotherattempttocopy,modify,sublicenseordistributetheDocumentisvoid, andwillautomaticallyterminateyourrightsunderthisLicense.However,partieswhohavereceived copies,orrights,fromyouunderthisLicensewillnothavetheirlicensesterminatedsolongassuch partiesremaininfullcompliance. 10. FUTURE REVISIONS OF THIS LICENSE The Free Software Foundation may publish new, revised versions of the GNU Free Documentation Licensefromtimetotime.Suchnewversionswillbesimilarinspirittothepresentversion,butmay differindetailtoaddressnewproblemsorconcerns.Seehttps://www.gnu.org/copyleft/. EachversionoftheLicenseisgivenadistinguishingversionnumber.IftheDocumentspecifiesthat aparticularnumberedversionofthisLicense”oranylaterversion”appliestoit,youhavetheoption offollowingthetermsandconditionseitherofthatspecifiedversionorofanylaterversionthathas beenpublished(notasadraft)bytheFreeSoftwareFoundation.IftheDocumentdoesnotspecify aversionnumberofthisLicense,youmaychooseanyversioneverpublished(notasadraft)bythe FreeSoftwareFoundation. ADDENDUM:HowtousethisLicenseforyourdocuments TousethisLicenseinadocumentyouhavewritten,includeacopyoftheLicenseinthedocument andputthefollowingcopyrightandlicensenoticesjustafterthetitlepage: Copyright (c) YEAR YOUR NAME. Permission is granted to copy, distribute and/or modify this do- cument under the terms of the GNU Free Documentation License, Version 1.1 or any later version publishedbytheFreeSoftwareFoundation;withtheInvariantSectionsbeingLISTTHEIRTITLES, withtheFront-CoverTextsbeingLIST,andwiththeBack-CoverTextsbeingLIST.Acopyofthelicense isincludedinthesectionentitled”GNUFreeDocumentationLicense”. If you have no Invariant Sections, write ”with no Invariant Sections” instead of saying which ones areinvariant.IfyouhavenoFront-CoverTexts,write”noFront-CoverTexts”insteadof”Front-Cover TextsbeingLIST”;likewiseforBack-CoverTexts. Ifyourdocumentcontainsnontrivialexamplesofprogramcode,werecommendreleasingtheseex- amplesinparallelunderyourchoiceoffreesoftwarelicense,suchastheGNUGeneralPublicLicense, topermittheiruseinfreesoftware.",
+    "word_start": 0,
+    "word_end": 151,
+    "strategy": "fixed"
+  }
+]
