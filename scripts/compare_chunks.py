@@ -36,11 +36,11 @@ def main() -> None:
 
     if fixed_only:
         print("\nExample fixed-only chunk:")
-        print(sorted(fixed_only)[0][-1])
+        print(min(fixed_only)[-1])
 
     if sentence_only:
         print("\nExample sentence-only chunk:")
-        print(sorted(sentence_only)[0][-1])
+        print(min(sentence_only)[-1])``
 
 
 if __name__ == "__main__":
