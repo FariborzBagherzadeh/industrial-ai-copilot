@@ -1,0 +1,138 @@
+{
+  "configuration": {
+    "mode": "reranked",
+    "generator_model": "gpt-6.1-terra",
+    "judge_model": "gpt-6.1-terra",
+    "candidate_k": 20,
+    "top_k": 5,
+    "token_budget": 2000,
+    "dataset": "data\\evaluation\\generation_dataset.json",
+    "chunks": "data\\processed\\chunks_fixed_120_20.json",
+    "device": "cpu"
+  },
+  "summary": {
+    "questions": 2,
+    "answerability_accuracy": 1.0,
+    "correct_abstention_rate": 1.0,
+    "false_answer_rate": 0.0,
+    "mean_reference_fact_coverage": 1.0,
+    "mean_faithfulness": 1.0,
+    "mean_answer_relevance": 1.0,
+    "claim_support_rate": 1.0,
+    "evaluated_claims": 3,
+    "strict_pass_rate": 1.0,
+    "mean_latency_ms": 8940.439949999927,
+    "generation_errors": 0,
+    "judge_errors": 0,
+    "evaluated_coverage_questions": 1,
+    "total_input_tokens": 3255,
+    "total_output_tokens": 134,
+    "judge_input_tokens": 1050,
+    "judge_output_tokens": 72
+  },
+  "details": [
+    {
+      "question_id": "g001",
+      "question": "What is LinuxCNC?",
+      "language": "en",
+      "expected_answerable": true,
+      "reference_facts": [
+        "LinuxCNC is software used to control computer-controlled machines.",
+        "LinuxCNC is free and open-source software."
+      ],
+      "actual_answerable": true,
+      "status": "ok",
+      "strict_pass": true,
+      "reference_fact_coverage": 1.0,
+      "faithfulness": 1.0,
+      "answer_relevance": 1.0,
+      "latency_ms": 10605.825699998604,
+      "input_tokens": 2100,
+      "output_tokens": 117,
+      "judge_input_tokens": 1050,
+      "judge_output_tokens": 72,
+      "claims": [
+        {
+          "text": "LinuxCNC is free, open-source software for computer control of machines such as milling machines, lathes and robots, supporting up to nine axes.",
+          "source_ids": [
+            "S2"
+          ]
+        },
+        {
+          "text": "It provides a G-code interpreter, real-time motion planning, graphical interfaces and control of machine electronics such as sensors and motor drives.",
+          "source_ids": [
+            "S2"
+          ]
+        },
+        {
+          "text": "It does not provide CAD drawing or CAM generation of G-code from drawings.",
+          "source_ids": [
+            "S2"
+          ]
+        }
+      ],
+      "sources": [
+        {
+          "source_id": "S2",
+          "chunk_id": "76a627655ea1c8f91cfbf4aab968e37090cffaf62a5dda54924263175df6ec82",
+          "document_name": "LinuxCNC_Getting_Started.pdf",
+          "page_number": 5,
+          "text": "GettingStartedV2.9.7-9-gd435482ad1,22Oct2025 1 / 34 Chapter 1 About LinuxCNC 1.1 The Software • LinuxCNC(theEnhancedMachineControl)isasoftwaresystemforcomputercontrolofmachine tools such as milling machines and lathes, robots such as puma and scara and other computer controlledmachinesupto9axes. • LinuxCNCisfreesoftwarewithopensourcecode. CurrentversionsofLinuxCNCareentirelyli- censedundertheGNUGeneralPublicLicenseandLesserGNUGeneralPublicLicense(GPLand LGPL) • LinuxCNCprovides: – easydiscoveryandtestingwithoutinstallationwiththeLiveCD – easyinstallationfromtheLiveCD – easytousegraphicalconfigurationwizardstorapidlycreateaconfigurationspecifictothema- chine – directlyavailableasregularpackagesofrecentreleasesofDebian(sinceBookworm)andUbuntu (sinceKineticKudu) – agraphicaluserinterface(actuallyseveralinterfacestochoosefrom) – agraphicalinterfacecreationtool(Glade) – aninterpreterfor G-code (theRS-274machinetoolprogramminglanguage) – arealtimemotionplanningsystemwithlook-ahead – operationoflow-levelmachineelectronicssuchassensorsandmotordrives – aneasytouse breadboard layerforquicklycreatingauniqueconfigurationforyourmachine – asoftwarePLCprogrammablewithladderdiagrams • Itdoesnotprovidedrawing(CAD-ComputerAidedDesign)orG-codegenerationfromthedrawing (CAM-ComputerAutomatedManufacturing)functions. • Itcansimultaneouslymoveupto9axesandsupportsavarietyofinterfaces. • Thecontrolcanoperatetrueservos(analogorPWM)withthefeedbackloopclosedbytheLinuxCNC softwareatthecomputer,oropenloopwithstep-servosorsteppermotors. • Motioncontrolfeaturesinclude: cutterradiusandlengthcompensation,pathdeviationlimitedto aspecifiedtolerance,lathethreading,synchronizedaxismotion,adaptivefeedrate,operatorfeed override,andconstantvelocitycontrol."
+        }
+      ],
+      "covered_facts": 2,
+      "supported_claims": 3,
+      "relevant_claims": 3,
+      "total_claims": 3,
+      "judge_review": {
+        "facts": [
+          {
+            "index": 0,
+            "covered": true
+          },
+          {
+            "index": 1,
+            "covered": true
+          }
+        ],
+        "claims": [
+          {
+            "index": 0,
+            "supported": true,
+            "relevant": true
+          },
+          {
+            "index": 1,
+            "supported": true,
+            "relevant": true
+          },
+          {
+            "index": 2,
+            "supported": true,
+            "relevant": true
+          }
+        ]
+      }
+    },
+    {
+      "question_id": "g002",
+      "question": "Who invented the telephone?",
+      "language": "en",
+      "expected_answerable": false,
+      "reference_facts": [],
+      "actual_answerable": false,
+      "status": "ok",
+      "strict_pass": true,
+      "reference_fact_coverage": null,
+      "faithfulness": null,
+      "answer_relevance": null,
+      "latency_ms": 7275.05420000125,
+      "input_tokens": 1155,
+      "output_tokens": 17,
+      "judge_input_tokens": 0,
+      "judge_output_tokens": 0,
+      "claims": [],
+      "sources": []
+    }
+  ]
+}
