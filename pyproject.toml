@@ -12,6 +12,7 @@ dependencies = [
     "numpy>=2.5.5",
     "openai>=3.74.1",
     "pgvector>=0.5.1",
+    "prometheus-client>=0.27.0",
     "psycopg[binary]>=3.3.10",
     "pydantic>=2.14.4",
     "pypdf>=7.4.2",

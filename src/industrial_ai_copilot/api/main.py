@@ -28,6 +28,9 @@ from industrial_ai_copilot.api.service import (
     ServiceRuntime,
     build_runtime,
 )
+from industrial_ai_copilot.observability.http import (
+    install_metrics,
+)
 
 logger = logging.getLogger(__name__)
 
@@ -224,6 +227,7 @@ def create_app(
         finally:
             runtime.inference_slot.release()
 
+    install_metrics(app)
     return app
 
 

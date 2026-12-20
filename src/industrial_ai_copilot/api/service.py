@@ -9,6 +9,12 @@ from typing import Protocol
 from industrial_ai_copilot.chunking.storage import read_chunks
 from industrial_ai_copilot.database.connection import get_connection
 from industrial_ai_copilot.database.vector_store import PgVectorStore
+from industrial_ai_copilot.observability.instrumentation import (
+    InstrumentedPipeline,
+    TimedLLM,
+    TimedReranker,
+    TimedRetriever,
+)
 from industrial_ai_copilot.rag.llm import OpenAIProvider
 from industrial_ai_copilot.rag.models import RAGAnswer
 from industrial_ai_copilot.rag.pipeline import RAGPipeline
@@ -105,16 +111,16 @@ def build_runtime() -> Iterator[ServiceRuntime]:
         )
 
         pipeline = RAGPipeline(
-            retriever=hybrid,
-            reranker=reranker,
-            llm=llm,
+            retriever=TimedRetriever(hybrid),
+            reranker=TimedReranker(reranker),
+            llm=TimedLLM(llm),
             candidate_k=20,
             top_k=5,
             token_budget=2000,
         )
 
         yield ServiceRuntime(
-            pipeline=pipeline,
+            pipeline=InstrumentedPipeline(pipeline),
             check_ready=check_database,
             inference_slot=BoundedSemaphore(1),
         )
