@@ -40,7 +40,7 @@ def main() -> None:
 
     if sentence_only:
         print("\nExample sentence-only chunk:")
-        print(min(sentence_only)[-1])``
+        print(min(sentence_only)[-1])
 
 
 if __name__ == "__main__":
