@@ -19,6 +19,7 @@ dependencies = [
     "python-dotenv>=1.2.4",
     "sentence-transformers>=6.3.0",
     "tiktoken>=0.14.0",
+    "torch>=2.16.0",
     "uvicorn>=0.58.0",
 ]
 
