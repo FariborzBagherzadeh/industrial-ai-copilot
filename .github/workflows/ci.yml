@@ -79,13 +79,21 @@ jobs:
         run: npm run build
 
   docker:
-    name: Docker image builds
+    name: Build and publish Docker images
     runs-on: ubuntu-latest
     timeout-minutes: 30
 
     needs:
       - backend
       - frontend
+
+    permissions:
+      contents: read
+      packages: write
+
+    env:
+      IMAGE_PREFIX: ghcr.io/fariborzbagherzadeh/industrial-ai-copilot
+      IMAGE_TAG: sha-${{ github.sha }}
 
     steps:
       - name: Checkout repository
@@ -94,14 +102,41 @@ jobs:
       - name: Build backend image
         run: |
           docker build \
-            --tag industrial-ai-copilot-backend:ci \
+            --label "org.opencontainers.image.source=${{ github.server_url }}/${{ github.repository }}" \
+            --label "org.opencontainers.image.revision=${{ github.sha }}" \
+            --tag "$IMAGE_PREFIX-backend:$IMAGE_TAG" \
             .
 
       - name: Build frontend image
         run: |
           docker build \
-            --tag industrial-ai-copilot-frontend:ci \
+            --label "org.opencontainers.image.source=${{ github.server_url }}/${{ github.repository }}" \
+            --label "org.opencontainers.image.revision=${{ github.sha }}" \
+            --tag "$IMAGE_PREFIX-frontend:$IMAGE_TAG" \
             ./frontend
 
       - name: List built images
         run: docker image ls
+
+      - name: Log in to GitHub Container Registry
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        env:
+          GHCR_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          echo "$GHCR_TOKEN" | docker login ghcr.io \
+            --username "${{ github.actor }}" \
+            --password-stdin
+
+      - name: Push backend image
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: |
+          docker push "$IMAGE_PREFIX-backend:$IMAGE_TAG"
+
+      - name: Push frontend image
+        if: github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: |
+          docker push "$IMAGE_PREFIX-frontend:$IMAGE_TAG"
+
+      - name: Log out of registry
+        if: always() && github.event_name == 'push' && github.ref == 'refs/heads/main'
+        run: docker logout ghcr.io

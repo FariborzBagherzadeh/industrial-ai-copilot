@@ -1,0 +1,10 @@
+services:
+  backend:
+    build: !reset null
+
+    image: "ghcr.io/fariborzbagherzadeh/industrial-ai-copilot-backend:${IMAGE_TAG:?Set IMAGE_TAG}"
+
+  frontend:
+    build: !reset null
+
+    image: "ghcr.io/fariborzbagherzadeh/industrial-ai-copilot-frontend:${IMAGE_TAG:?Set IMAGE_TAG}"
