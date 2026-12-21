@@ -173,7 +173,7 @@ def evaluate_case(
 
     try:
         answer = pipeline.answer(case.question)
-    except Exception as exc:
+    except Exception as exc:  # noqa: BLE001
         record["status"] = "generation_error"
         record["error_type"] = type(exc).__name__
 
@@ -224,7 +224,7 @@ def evaluate_case(
 
         record["judge_review"] = judgment.review.model_dump()
 
-    except Exception as exc:
+    except Exception as exc:  # noqa: BLE001
         record["status"] = "judge_error"
         record["error_type"] = type(exc).__name__
 
